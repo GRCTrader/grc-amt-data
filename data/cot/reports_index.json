@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T10:01:24.255999-05:00",
+  "updated": "2026-11-29T10:01:51.775592-05:00",
   "reports": [
     {
       "market_code": "ES",
@@ -10,7 +10,65 @@
       "correction_note": null,
       "bias": "Bearish",
       "report_url": "data/cot/reports/es-2026-11-17.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-11-23",
+        "week_end": "2026-11-27",
+        "bias": "Bearish",
+        "days": [
+          {
+            "date": "2026-11-23",
+            "weekday": "Monday",
+            "open": 7023.0,
+            "high": 7313.25,
+            "low": 6992.0,
+            "close": 7254.5,
+            "direction": 1,
+            "narrative": "opened 7023, closed higher at 7254 (+232)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-11-24",
+            "weekday": "Tuesday",
+            "open": 7272.0,
+            "high": 7298.25,
+            "low": 7144.75,
+            "close": 7217.5,
+            "direction": -1,
+            "narrative": "opened 7272, pushed up to 7298, faded to close 7218 (-54)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-11-25",
+            "weekday": "Wednesday",
+            "open": 7212.5,
+            "high": 7224.0,
+            "low": 6982.5,
+            "close": 7195.75,
+            "direction": 0,
+            "narrative": "opened 7212, closed flat at 7196 (-17)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-11-27",
+            "weekday": "Friday",
+            "open": 7190.5,
+            "high": 7343.0,
+            "low": 7187.0,
+            "close": 7308.25,
+            "direction": 1,
+            "narrative": "opened 7190, closed higher at 7308 (+118)",
+            "bot_read": null
+          }
+        ],
+        "week_net_pct": 4.06,
+        "verdict": "incorrect",
+        "score": 10,
+        "components": {
+          "net_direction": 0,
+          "daily_agreement": 10
+        },
+        "review_text": "WHAT HAPPENED:\nThe engine generated a high-confidence bearish call, but ES rallied 4.06% on the week, propelled by strong upward moves on Monday and Friday.\n\nWHY IT MISSED:\nThe engine misinterpreted a significant reduction in commercial net short exposure (down 48,206 contracts) as part of a bearish program rather than net commercial covering. Furthermore, percentile readings sat at a neutral 57% rather than a bearish extreme, and the high-confidence rating incorrectly weighted a stale nodule from nearly two months prior (2026-10-06) without a fresh price trigger.\n\nSUGGESTED IMPROVEMENT:\nConsider reviewing the confidence scoring rules to downgrade bias to Low whenever the 6-month and 12-month percentiles are in the neutral 40% to 60% band and the referenced nodule is older than 30 days."
+      }
     },
     {
       "market_code": "NQ",
@@ -21,7 +79,85 @@
       "correction_note": null,
       "bias": "Bullish",
       "report_url": "data/cot/reports/nq-2026-11-17.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-11-23",
+        "week_end": "2026-11-27",
+        "bias": "Bullish",
+        "days": [
+          {
+            "date": "2026-11-23",
+            "weekday": "Monday",
+            "open": 25561.5,
+            "high": 27137.0,
+            "low": 25426.75,
+            "close": 26808.0,
+            "direction": 1,
+            "narrative": "opened 25562, closed higher at 26808 (+1246)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "range_expansion",
+              "model_correct": 0,
+              "detail": "Two-sided, range 26450-27137, close 26854"
+            }
+          },
+          {
+            "date": "2026-11-24",
+            "weekday": "Tuesday",
+            "open": 26888.0,
+            "high": 27036.0,
+            "low": 25998.0,
+            "close": 26275.75,
+            "direction": -1,
+            "narrative": "opened 26888, closed lower at 26276 (-612)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "trend_down",
+              "model_correct": 1,
+              "detail": "Accepted below VAL 26564, closed 26163 (low of range)"
+            }
+          },
+          {
+            "date": "2026-11-25",
+            "weekday": "Wednesday",
+            "open": 26279.5,
+            "high": 26350.75,
+            "low": 25027.5,
+            "close": 26100.25,
+            "direction": 0,
+            "narrative": "opened 26280, closed flat at 26100 (-179)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "trend_down",
+              "model_correct": 1,
+              "detail": "Accepted below VAL 26175, closed 25147 (low of range)"
+            }
+          },
+          {
+            "date": "2026-11-27",
+            "weekday": "Friday",
+            "open": 26068.5,
+            "high": 26868.75,
+            "low": 25997.5,
+            "close": 26765.0,
+            "direction": 1,
+            "narrative": "opened 26068, closed higher at 26765 (+696)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "range_expansion",
+              "model_correct": 0,
+              "detail": "Two-sided, range 26208-26618, close 26561"
+            }
+          }
+        ],
+        "week_net_pct": 4.71,
+        "verdict": "correct",
+        "score": 80,
+        "components": {
+          "net_direction": 60,
+          "daily_agreement": 20
+        },
+        "review_text": "WHAT HAPPENED:\nThe engine accurately predicted NQ net weekly bullish direction (+4.71%), but intra-week volatility led to two daily directional misses on high-expansion days.\n\nWHY IT MISSED:\nThe engine correctly flagged Low confidence because short-term commercial buying (+18,948 contracts WoW) was merely counter-trend hedging inside a broader net-short commercial sell program. Sitting at a middling 56th percentile without an extreme positioning reading or strong conviction signal, the engine struggled to map daily volatility regimes despite getting the macro weekly bias right.\n\nSUGGESTED IMPROVEMENT:\nConsider reviewing a rule change that automatically suppresses or neutralizes daily directional calls whenever a weekly bias relies on low-confidence counter-trend hedging below the 60th percentile of its multi-month range."
+      }
     },
     {
       "market_code": "ES",
