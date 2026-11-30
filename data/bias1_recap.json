@@ -1082,5 +1082,172 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "written_at": "2026-11-30T16:15:38-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "C"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "The strong short bias was immediately invalidated by price action above its threshold, and the plan's long trade, though contradictory to the bias, resulted in a full loss.",
+        "wanted": "The read wanted price to retrace post-09:40 ET toward NY AM KZ open or wick CE, show sell-side orderflow, then enter short targeting NY AM KZ low and overnight low.",
+        "happened": "Price traded above the short invalidation level from the open, and the plan's long leg was triggered (as per resolution) and subsequently stopped out, with the day closing net positive.",
+        "model_called": "B",
+        "model_actual": "range_expansion",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "The morning's primary short bias was entirely wrong, as the RTH closed net upward, and its invalidation criteria were met immediately at the open."
+      },
+      "day": {
+        "grade": "C",
+        "shape": "Two-sided reversal, closing higher.",
+        "reason": "Price initially swept lower in the AM after an early high, then reversed strongly from the NY AM low to expand and close significantly higher for the RTH."
+      },
+      "keep": [
+        "The 02:45 London read correctly anticipated a long direction and a raid above Asia high.",
+        "The 08:30 orderflow-alert identifying delta divergence at the low, indicating sellers were not behind the dip, correctly foreshadowed a rally."
+      ],
+      "messages": {
+        "right": [
+          "02:45 what a post said that the tape proved right",
+          "08:30 Delta divergence at the low \u2014 price made a new 30-minute low (26954.75) but cumulative delta is higher than at the last low (+14). Sellers are not behind it.",
+          "09:20 In control: buyers, passively."
+        ],
+        "wrong": [
+          "09:20 BIAS: SHORT",
+          "08:39 Buying outlier disrespected \u2014 the 08:34 bar (564 contracts, delta +222) was the biggest buy effort, and price just closed below its low 26933.25. Passive sellers absorbed it; buyers are trapped \u2192 reversal down, VWAP first."
+        ]
+      },
+      "lessons": [
+        "When the primary bias's (pre-open read) invalidation criteria are met immediately at or shortly after the open, the bias should be immediately marked as KILLED, stopping all trades on that side and favoring the counter-bias (as per `[KEPT: STRONGEST TELL WE HAVE]` principle).",
+        "If the BIAS 1 `pre-open read` presents a strong directional bias (e.g., short) while its own internal `Bias 1 order-flow read` indicates the opposite (e.g., buyers in control), this signals low confidence and indicates a 'stand aside' condition or a need for stronger confirmation before initiating a trade.",
+        "The system's historical rejection of the rule 'Never short below the Midnight Open: price below the opens demands long setups' (lesson rejected in 2026-11-25 review) should be re-evaluated, as following this rule for today's condition (NY AM open below Midnight open) would have correctly aligned with the day's net bullish direction."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read expressed a strong SHORT bias, expecting price to retrace post-09:40 ET toward the NY AM Killzone (KZ) open (26,957.75) or its wick CE (26,993.38), and then show sell-side orderflow for a short entry. The target was the NY AM KZ low (26,909.00) and overnight low (26,870.25). This short bias was explicitly invalidated by a 5-minute candle close above the NY AM KZ high at 26,978.25 ET. The London read, conversely, was LONG, anticipating a raid of buy-side liquidity above Asia high (27,166.25) before expanding higher into the NY open.\n\n## What actually happened\nThe RTH opened at 26,996.25, immediately above the short bias's invalidation threshold of 26,978.25. Price initially rallied to 27,100.0 by 09:35, then dropped to an NY AM low of 26,892.75 at 10:30. The plan's LONG leg, which had a trigger at 27,046.0, reportedly filled at 10:50 and was stopped out at 26,971.0, incurring a -1.00R loss. Following the NY AM low, the market strongly reversed, rallying consistently through the lunch session (reaching 27,238.0 by 13:15) and the NY PM session (high 27,239.5 at 15:50). The RTH closed at 27,085.0, a net gain of +88.75 points for the day, in a two-sided, upward-trending range.\n\n## How it went\nThe morning's primary short bias was entirely incorrect, directly contradicting the day's net upward movement. The invalidation criteria for the short bias (a 5-minute close above 26,978.25) were met at the 09:30 open itself (26,996.25), indicating an immediate failure of the read. While the plan also contained a long leg, its activation (as stated in the resolution) resulted in a full loss. The day's actual movement confirmed the initial London read for a long bias and expansion, rather than the primary short call. This was a clear failure of the read itself, not merely a misplacement of the plan's trigger or stop.\n\n## The day as a whole\nThe day exhibited a two-sided reversal pattern, with an early sweep lower in the NY AM session followed by a sustained rally into the close, resulting in a net bullish RTH. This shape, an initial manipulation followed by a strong expansion in the opposite direction, clearly contradicted the predicted `B` day-model (which was recorded as a miss, with `range_expansion` being the actual). In hindsight, Bias 1's short read was diametrically opposed to the market's true direction, while Bias 2's neutral stance allowed for more flexibility.\n\n## The posts today\nThe 02:45 London read correctly called for a \"LONG\" bias, anticipating upward structure and a raid of buy-side liquidity, which aligned with the day's eventual net upward movement and price exceeding Asia's high. The 08:30 orderflow-alert noting \"Delta divergence at the low\" and \"Sellers are not behind it\" was also correct, preceding a market rally. Conversely, the main 09:20 pre-open read's \"BIAS: SHORT\" was explicitly wrong. There was a significant contradiction within the Bias 1 communication, as the 09:20 \"pre-open read\" stated \"BIAS: SHORT\" while the accompanying \"Bias 1 order-flow read\" at the same time stated \"In control: buyers, passively.\" and the London read was \"LONG\". This internal conflict should have signaled caution.\n\n## What to do differently\n*   When the primary bias's (pre-open read) invalidation criteria are met immediately at or shortly after the open, the bias should be immediately marked as KILLED, stopping all trades on that side and favoring the counter-bias (as per `[KEPT: STRONGEST TELL WE HAVE]` principle).\n*   If the BIAS 1 `pre-open read` presents a strong directional bias (e.g., short) while its own internal `Bias 1 order-flow read` indicates the opposite (e.g., buyers in control), this signals low confidence and indicates a 'stand aside' condition or a need for stronger confirmation before initiating a trade.\n*   The system's historical rejection of the rule \"Never short below the Midnight Open: price below the opens demands long setups\" (lesson rejected in 2026-11-25 review) should be re-evaluated, as following this rule for today's condition (NY AM open below Midnight open) would have correctly aligned with the day's net bullish direction.",
+    "trade_11": {
+      "date": "2026-11-30",
+      "outcome": "open",
+      "side": "long",
+      "trigger": 27046.0,
+      "at": "10:50",
+      "r": 0.28,
+      "mfe_r": 0.6,
+      "mae_r": 0.34,
+      "label": "\u2796 the plan was still open at the bell",
+      "stop": 26971.0,
+      "target": 27166.25,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": 20.5,
+      "marked": true,
+      "usd": {
+        "1 MNQ": {
+          "gross": 41.0,
+          "net": 39.5
+        },
+        "5 MNQ": {
+          "gross": 205.0,
+          "net": 197.5
+        },
+        "1 NQ": {
+          "gross": 410.0,
+          "net": 405.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-11-30",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27046.0,
+      "at": "10:50",
+      "r": -1.0,
+      "mfe_r": 1.27,
+      "mae_r": 1.09,
+      "label": "\u274c the plan was stopped",
+      "stop": 26971.0,
+      "target": 27166.25,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-11-30",
+      "bars": 194,
+      "premarket": {
+        "open": 27052.0,
+        "high": 27073.0,
+        "low": 26870.25,
+        "close": 26996.75,
+        "at_high": "05:55",
+        "at_low": "08:35"
+      },
+      "am": {
+        "open": 26996.25,
+        "high": 27100.0,
+        "low": 26892.75,
+        "close": 27033.5,
+        "at_high": "09:35",
+        "at_low": "10:30"
+      },
+      "lunch": {
+        "open": 27034.0,
+        "high": 27238.0,
+        "low": 26964.0,
+        "close": 27174.25,
+        "at_high": "13:15",
+        "at_low": "11:40"
+      },
+      "pm": {
+        "open": 27174.5,
+        "high": 27239.5,
+        "low": 27073.5,
+        "close": 27085.0,
+        "at_high": "15:50",
+        "at_low": "15:10"
+      },
+      "rth": {
+        "open": 26996.25,
+        "high": 27239.5,
+        "low": 26892.75,
+        "close": 27085.0,
+        "at_high": "15:50",
+        "at_low": "10:30",
+        "net": 88.75,
+        "shape": "two-sided",
+        "close_in_range_pct": 55.4
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
