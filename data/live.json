@@ -1,93 +1,99 @@
 {
-  "asof": "2026-11-27 11:24 ET",
-  "slot": "11:01",
-  "price": 26551.5,
+  "asof": "2026-11-30 09:31 ET",
+  "slot": "09:31",
+  "price": 26998.25,
   "bias": "NEUTRAL",
   "scenarios": [
     {
-      "model": "range_expansion",
-      "probability": 38.0,
-      "base_rate": 37,
-      "drivers": [
-        "+ OVN range already expanded \u2014 boost; volatility historically clusters, not reverts to calm",
-        "+ high-vol regime \u2014 two-sided expansion is the modal outcome here",
-        "+ -GEX fuels expansion",
-        "+ price below gamma flip 26990 \u2014 momentum regime",
-        "\u2212 25 similar days: 48% historically",
-        "+ calibration: engine ran cold on this model (31% real vs 0% claimed)",
-        "calibrated: engine 86%; base rate 31%"
-      ],
-      "engine_probability": 86
-    },
-    {
       "model": "trend_up",
-      "probability": 30.8,
-      "base_rate": 38,
+      "probability": 35.3,
+      "base_rate": 44,
       "drivers": [
         "+ open above value",
         "+ already 100% long overnight \u2014 historically a continuation tell, not a fade",
-        "+ price below gamma flip 26990 \u2014 momentum regime (soft; unconfirmed live)",
-        "\u2212 25 similar days: 48% historically",
-        "+ calibration: engine ran cold on this model (24% real vs 0% claimed)",
-        "calibrated: engine 89%; base rate 13%"
+        "+ price below gamma flip 26945 \u2014 momentum regime (soft; unconfirmed live)",
+        "\u2212 25 similar days: 44% historically",
+        "+ calibration: engine ran cold on this model (23% real vs 0% claimed)",
+        "calibrated: engine 92%; base rate 13%"
       ],
-      "engine_probability": 89
+      "engine_probability": 92
+    },
+    {
+      "model": "range_expansion",
+      "probability": 28.0,
+      "base_rate": 23,
+      "drivers": [
+        "+ price below gamma flip 26945 \u2014 momentum regime",
+        "+ 25 similar days: 44% historically",
+        "+ calibration: engine ran cold on this model (32% real vs 0% claimed)",
+        "calibrated: engine 44%; base rate 32%"
+      ],
+      "engine_probability": 44
     },
     {
       "model": "rotational_balance",
-      "probability": 9.3,
-      "base_rate": 14,
+      "probability": 10.0,
+      "base_rate": 13,
       "drivers": [
         "\u2212 gap argues against balance",
-        "\u2212 price below gamma flip 26990 \u2014 fades lose fuel",
-        "\u2212 25 similar days: 0% historically",
+        "\u2212 price below gamma flip 26945 \u2014 fades lose fuel",
         "+ calibration: engine ran cold on this model (20% real vs 0% claimed)",
-        "calibrated: engine 19%; base rate 16%; engine runs hot on this one (0.67x)"
+        "calibrated: engine 18%; base rate 16%; engine runs hot on this one (0.67x)"
       ],
-      "engine_probability": 19
+      "engine_probability": 18
     },
     {
-      "model": "trend_down",
-      "probability": 6.1,
-      "engine_probability": null,
+      "model": "failed_auction",
+      "probability": 6.9,
+      "base_rate": 4,
       "drivers": [
-        "calibrated: engine did not rank it; base rate 16%; engine runs cold on this one (2.39x)"
+        "+ unswept liquidity to trap into",
+        "+ calibration: engine ran cold on this model (7% real vs 0% claimed)",
+        "calibrated: engine 8%; base rate 8%; engine runs cold on this one (1.44x)"
       ],
-      "base_rate": null
+      "engine_probability": 8
     }
   ],
   "invalidations": [
     {
-      "scenario": "range_expansion",
-      "status": "tripped",
+      "scenario": "trend_up",
+      "status": "armed",
       "condition": "close_below",
-      "level": 26485.0,
+      "level": 26285.0,
       "closes_needed": 2,
-      "meaning": "\u26a1 GAMMA: acceptance below the put wall 26485 \u2014 hedged floor becomes trapdoor, liquidation can ACCELERATE. Don't knife-catch; shorts get fuel."
+      "meaning": "trend_up dead \u2014 acceptance back below POC 26285.0"
     },
     {
-      "scenario": "range_expansion",
+      "scenario": "trend_up",
       "status": "armed",
-      "condition": "close_above",
-      "level": 28590.0,
+      "condition": "close_below",
+      "level": 26615.0,
       "closes_needed": 2,
-      "meaning": "\u26a1 GAMMA: acceptance above the call wall 28590 \u2014 hedged ceiling becomes launchpad, dealers chase upside. Don't fade acceptance; longs get fuel."
+      "meaning": "\u26a1 GAMMA: acceptance below the put wall 26615 \u2014 hedged floor becomes trapdoor, liquidation can ACCELERATE. Don't knife-catch; shorts get fuel."
+    },
+    {
+      "scenario": "trend_up",
+      "status": "near",
+      "condition": "close_above",
+      "level": 26945.0,
+      "closes_needed": 2,
+      "meaning": "\u26a1 GAMMA: acceptance above the call wall 26945 \u2014 hedged ceiling becomes launchpad, dealers chase upside. Don't fade acceptance; longs get fuel."
     },
     {
       "scenario": "wrong_if",
-      "status": "armed",
+      "status": "near",
       "condition": "close_above",
-      "level": 26990.0,
+      "level": 26978.25,
       "closes_needed": 2,
       "kind": "wrong_if",
-      "meaning": "09:16 read's wrong-if: Sustained acceptance and one-timeframing above gamma flip 26990 with continued buying pressure.",
+      "meaning": "09:16 read's wrong-if: Acceptance building above 26978.25 invalidates short scenarios; loss of 26868.75 (GBXH) invalidates long continuation reads.",
       "bias": "SHORT"
     }
   ],
   "gex": {
-    "total_gex_bn": -0.95,
-    "flip_nq": 26990,
-    "call_wall_nq": 28590,
-    "put_wall_nq": 26485
+    "total_gex_bn": -0.01,
+    "flip_nq": 26945,
+    "call_wall_nq": 26945,
+    "put_wall_nq": 26615
   }
 }
