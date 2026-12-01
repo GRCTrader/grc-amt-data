@@ -1249,5 +1249,174 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "written_at": "2026-12-01T16:15:32-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "B",
+        "reason": "The bullish bias and day-model were correct, but the plan's late breakout trigger for the long resulted in a stop-out while price delivered to the target.",
+        "wanted": "Price to hold above 27223.75 or retest 27156.12 with absorption, entering long targeting 27239.5 and 27421.75.",
+        "happened": "Price dipped to 27140.5 (within the anticipated retest zone) before rallying strongly to 27494.0 by 10:55, exceeding both targets.",
+        "model_called": "trend_up",
+        "model_actual": "trend_up",
+        "model_correct": true
+      },
+      "read": {
+        "grade": "A",
+        "reason": "The directional read of LONG and the predicted trend_up day-model were accurate for the session."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend day up",
+        "reason": "The market exhibited a strong, sustained trend up throughout the RTH session, closing near the daily high."
+      },
+      "keep": [
+        "The 09:19 Trader Card correctly identified the OVN VAL/PWH zone (27154.0/27137.0) as a retest area for absorption, aligning with the actual low of 27140.5 at 09:40.",
+        "The primary draw on liquidity at 27421.75 ET was achieved, with the market expanding toward and beyond it within the predicted 09:50\u201310:10 ET macro window."
+      ],
+      "messages": {
+        "right": [
+          "01:25: SMT Asia low: ES took it, NQ failed (bullish).",
+          "02:45: London read \u2014 LONG, setting up for a Judas swing sweep of sell-side stops before buyers re-engage.",
+          "08:37: Delta divergence at the low \u2014 price made a new 30-minute low (27209.00) but cumulative delta is higher.",
+          "09:19: Look for LONGS on a retest and passive absorption at OVN VAL 27154.0 / PWH 27137.0.",
+          "09:19: The 09:50\u201310:10 ET macro window is the expected delivery window for expansion toward 27,421.75 ET."
+        ],
+        "wrong": [
+          "02:05: 4H bias now BEARISH (ran the previous high and failed). Draw 27040.75.",
+          "05:05: SMT London high: NQ took it, ES failed (bearish).",
+          "05:45: SMT Asia high: ES took it, NQ failed (bearish).",
+          "08:52: Aggressive selling at Running leg VAL (12-01 06:00\u2192now) 27249.00 \u2014 -122 delta in one minute."
+        ]
+      },
+      "lessons": [
+        "The 09:16 frozen plan's `no-trade zone` [27154.0, 27239.5] directly contradicted the 09:19 Trader Card's guidance to `Look for LONGS on a retest` within that range, leading to a missed optimal entry for a strong long. Prioritize the `Trader Card DO` for early session entries over static triggers (REJECTED: Never short below the Midnight Open, REJECTED: Never short below the Midnight Open).",
+        "Contradictory HTF bias calls (4H bearish vs. London/NY AM bullish) and multiple bearish SMT alerts during an overall bullish trend indicate underlying absorption; in such cases, lean on order flow divergence and strong liquidity zones for directional confirmation, as seen with delta divergence at the low ([SMT], [HRLR vs LRLR])."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read established a `LONG` bias with an implied `trend_up` day-model, noting price was trading in premium ranges and above the previous week's high. The intermediate objective was the previous Globex day high (PDH) at 27239.50, with the primary draw on liquidity at today's NY AM high 27421.75. The frozen plan set a `LONG` trigger at a close beyond 27239.5 (PDH) with a 75-point stop at 27164.5, and a `SHORT` trigger below 27154.0 (OVN VAL). A `no-trade zone` was defined between 27154.0 and 27239.5. The 09:19 Trader Card advised `LONGS on a retest and passive absorption at OVN VAL 27154.0 / PWH 27137.0`. The 09:50\u201310:10 ET macro window was anticipated for expansion delivery. Invalidation for longs was a close below 27044.0 or 27036.75.\n\n## What actually happened\nPrice opened in NY AM at 27217.5. It immediately dipped, making the low of day at 27140.5 at 09:40 ET. This low was within the 09:19 Trader Card's identified retest zone (27154.0 / 27137.0). From this low, the market rallied aggressively. The frozen plan's `LONG` trigger at 27239.5 was met at 09:40 ET, but price quickly reversed to hit its stop at 27164.5 for a -1.00R loss. Despite this, the market continued its rally, reaching 27494.0 by 10:55 ET, which surpassed the primary draw on liquidity at 27421.75 within the predicted macro window. The rally continued through lunch and the NY PM session, closing the RTH at 27572.5, marking a net gain of +355.00 points and a clear `trend day up`.\n\n## How it went\nThe `LONG` directional bias and `trend_up` day-model were highly accurate for the session, correctly identifying the market's intent and overall shape ([D02 1st Stage: Consolidation Model], [D04 2nd & 3rd Stage: Expansion & Retracement]). The London read and NY AM Trader Card further reinforced this, highlighting the OVN VAL/PWH zone as a crucial retest area. However, the frozen plan's `LONG` entry trigger at 27239.5 was a breakout entry placed too high, after the ideal retest entry had already occurred from 27140.5. This resulted in a stop-out as price retested its initial move before continuing the trend. The `no-trade zone` [27154.0, 27239.5] created a critical conflict by encompassing the very retest zone the `Trader Card DO` correctly identified as the optimal long entry, preventing participation at the low of day. The `wrong if` condition was never triggered, correctly supporting the bullish bias ([REJECTED: Never short below the Midnight Open]).\n\n## The day as a whole\nThe day delivered a strong `trend day up` profile, with aggressive expansion from the 09:40 ET low, which was situated at a key `OVN VAL`/`PWH` level. The market efficiently ran through and beyond the forecasted primary draw on liquidity, maintaining a strong bullish trajectory throughout the RTH. The overall market behavior validated the `LONG` bias and the `trend_up` model, underscoring the importance of accurate liquidity targeting and efficient retracement entries in discount ([OTE]). Although Bias 2 had no graded record, the consistency of bullish signals from London and NY AM against conflicting bearish SMTs demonstrates the power of the core bias and early order flow confirmations.\n\n## The posts today\nSeveral posts accurately reflected the market's bullish intent: the 01:25 SMT alert for Asia low indicating bullishness, the 02:45 London read correctly forecasting a `LONG` day after a Judas swing, and the 08:37 and 09:18 delta divergences at lows signaling absorption. Crucially, the 09:19 Trader Card precisely identified the OVN VAL/PWH retest zone (27154.0 / 27137.0) for `LONGS`. The 09:19 timing window (09:50\u201310:10) also accurately predicted expansion toward the primary draw. Conversely, the 02:05 4H bias calling `BEARISH` was contradicted by the day's strong upward trend. Bearish SMT alerts at 05:05 and 05:45 also failed to align with the overall bullish narrative, as did the 08:52 aggressive selling, which was ultimately absorbed. A key contradiction arose between the 09:16 `frozen plan`'s `no-trade zone` and the 09:19 `Trader Card DO`'s call for `LONGS on a retest` within that very zone.\n\n## What to do differently\n*   The 09:16 frozen plan's `no-trade zone` must be reconciled with the `Trader Card DO` if the DO specifies an entry within that range. Prioritize the `Trader Card DO` for early session entries, especially when it targets a retest of key liquidity, as this aligns with the playbook's `Expansion-Retracement` model for entering in discount ([D04 2nd & 3rd Stage: Expansion & Retracement], [KEPT: ER NEEDS A CONFIRMED CLOSE AND NO ENTRY BEFORE 09:40]).\n*   When multiple contradictory HTF bias calls and SMT alerts are present, but LTF order flow (delta divergence) confirms absorption at a key `OVN VAL`/`PWH` level, trust the LTF confirmation and re-evaluate the HTF narrative. A `LRLR` condition from a `Mitigation Block` ([BRK], [mitigation]) or `IOFED` ([CM]) at such a level can lead to strong `LRLR` expansion, overriding perceived HTF bearishness ([HRLR vs LRLR], [SMT], [KEPT: STRONGEST TELL WE HAVE]).",
+    "trade_11": {
+      "date": "2026-12-01",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27239.5,
+      "at": "09:40",
+      "r": -1.0,
+      "mfe_r": 0.22,
+      "mae_r": 1.32,
+      "label": "\u274c the plan was stopped",
+      "stop": 27164.5,
+      "target": 27406.0,
+      "risk_pts": 75.0,
+      "trigger_name": "PDH / PD Globex H",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-01",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27239.5,
+      "at": "09:40",
+      "r": -1.0,
+      "mfe_r": 0.22,
+      "mae_r": 1.32,
+      "label": "\u274c the plan was stopped",
+      "stop": 27164.5,
+      "target": 27406.0,
+      "risk_pts": 75.0,
+      "trigger_name": "PDH / PD Globex H",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-01",
+      "bars": 194,
+      "premarket": {
+        "open": 27167.0,
+        "high": 27421.75,
+        "low": 27131.25,
+        "close": 27218.0,
+        "at_high": "06:45",
+        "at_low": "04:55"
+      },
+      "am": {
+        "open": 27217.5,
+        "high": 27494.0,
+        "low": 27140.5,
+        "close": 27446.25,
+        "at_high": "10:55",
+        "at_low": "09:40"
+      },
+      "lunch": {
+        "open": 27445.5,
+        "high": 27515.0,
+        "low": 27381.0,
+        "close": 27471.75,
+        "at_high": "12:50",
+        "at_low": "11:35"
+      },
+      "pm": {
+        "open": 27472.0,
+        "high": 27613.25,
+        "low": 27440.5,
+        "close": 27572.5,
+        "at_high": "15:45",
+        "at_low": "13:40"
+      },
+      "rth": {
+        "open": 27217.5,
+        "high": 27613.25,
+        "low": 27140.5,
+        "close": 27572.5,
+        "at_high": "15:45",
+        "at_low": "09:40",
+        "net": 355.0,
+        "shape": "trend up",
+        "close_in_range_pct": 91.4
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
