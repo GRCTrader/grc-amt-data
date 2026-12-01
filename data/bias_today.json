@@ -1,32 +1,72 @@
 {
   "meta": {
-    "status": "provisional",
-    "generated_at": "2026-12-01T09:16:01.219797-05:00",
+    "status": "ok",
+    "generated_at": "2026-12-01T09:34:19.989675-05:00",
     "inputs_blank": []
   },
   "engine": {
     "forecast": {
       "lon_high": {
         "label": "London High taken",
-        "probability": null,
-        "not_applicable": true,
-        "reason": "already beyond this level at the anchor (open above range)",
-        "confidence": "n/a"
+        "probability": 85.0,
+        "probability_raw": 83.1,
+        "models": {
+          "hierarchical": 84.3,
+          "logistic": 75.0,
+          "boosted_trees": 89.9
+        },
+        "model_agreement": 85.1,
+        "model_spread_pts": 14.9,
+        "confidence": "High",
+        "base_rate": 56.3,
+        "exact_condition_n": 144,
+        "evidence": [
+          {
+            "level": "L5",
+            "n": 3305,
+            "raw": 0.5634,
+            "shrunk": 0.5634
+          },
+          {
+            "level": "L4",
+            "n": 2180,
+            "raw": 0.6945,
+            "shrunk": 0.693
+          },
+          {
+            "level": "L3",
+            "n": 463,
+            "raw": 0.6587,
+            "shrunk": 0.6605
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.8472,
+            "shrunk": 0.8196
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.8472,
+            "shrunk": 0.8431
+          }
+        ]
       },
       "lon_low": {
         "label": "London Low taken",
-        "probability": 51.6,
-        "probability_raw": 50.2,
+        "probability": 58.9,
+        "probability_raw": 60.9,
         "models": {
-          "hierarchical": 35.4,
-          "logistic": 53.7,
-          "boosted_trees": 61.4
+          "hierarchical": 51.0,
+          "logistic": 67.7,
+          "boosted_trees": 64.0
         },
-        "model_agreement": 74.0,
-        "model_spread_pts": 26.0,
+        "model_agreement": 83.4,
+        "model_spread_pts": 16.6,
         "confidence": "Medium",
         "base_rate": 53.7,
-        "exact_condition_n": 285,
+        "exact_condition_n": 144,
         "evidence": [
           {
             "level": "L5",
@@ -36,53 +76,185 @@
           },
           {
             "level": "L4",
-            "n": 1411,
-            "raw": 0.3444,
-            "shrunk": 0.3478
+            "n": 2180,
+            "raw": 0.6619,
+            "shrunk": 0.6605
           },
           {
             "level": "L3",
-            "n": 285,
-            "raw": 0.3544,
-            "shrunk": 0.3539
+            "n": 463,
+            "raw": 0.6674,
+            "shrunk": 0.667
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.5069,
+            "shrunk": 0.5306
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.5069,
+            "shrunk": 0.5104
           }
         ]
       },
       "both": {
         "label": "Both London sides taken",
-        "probability": null,
-        "not_applicable": true,
-        "reason": "already beyond this level at the anchor (open above range)",
-        "confidence": "n/a"
+        "probability": 38.6,
+        "probability_raw": 38.8,
+        "models": {
+          "hierarchical": 36.8,
+          "logistic": 33.1,
+          "boosted_trees": 46.4
+        },
+        "model_agreement": 86.7,
+        "model_spread_pts": 13.3,
+        "confidence": "High",
+        "base_rate": 37.8,
+        "exact_condition_n": 144,
+        "evidence": [
+          {
+            "level": "L5",
+            "n": 2180,
+            "raw": 0.3775,
+            "shrunk": 0.3775
+          },
+          {
+            "level": "L4",
+            "n": 2180,
+            "raw": 0.3775,
+            "shrunk": 0.3775
+          },
+          {
+            "level": "L3",
+            "n": 463,
+            "raw": 0.3477,
+            "shrunk": 0.3493
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.3681,
+            "shrunk": 0.3653
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.3681,
+            "shrunk": 0.3676
+          }
+        ]
       },
       "neither": {
         "label": "Neither London side taken",
-        "probability": null,
-        "not_applicable": true,
-        "reason": "already beyond this level at the anchor (open above range)",
-        "confidence": "n/a"
+        "probability": 0.5,
+        "probability_raw": 1.8,
+        "models": {
+          "hierarchical": 1.4,
+          "logistic": 3.8,
+          "boosted_trees": 0.1
+        },
+        "model_agreement": 96.4,
+        "model_spread_pts": 3.6,
+        "confidence": "High",
+        "base_rate": 2.1,
+        "exact_condition_n": 144,
+        "evidence": [
+          {
+            "level": "L5",
+            "n": 2180,
+            "raw": 0.0211,
+            "shrunk": 0.0211
+          },
+          {
+            "level": "L4",
+            "n": 2180,
+            "raw": 0.0211,
+            "shrunk": 0.0211
+          },
+          {
+            "level": "L3",
+            "n": 463,
+            "raw": 0.0216,
+            "shrunk": 0.0216
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.0139,
+            "shrunk": 0.015
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.0139,
+            "shrunk": 0.0141
+          }
+        ]
       },
       "pdh": {
         "label": "Prior-day High taken",
-        "probability": null,
-        "not_applicable": true,
-        "reason": "already beyond this level at the anchor (open above range)",
-        "confidence": "n/a"
+        "probability": 89.6,
+        "probability_raw": 66.9,
+        "models": {
+          "hierarchical": 31.9,
+          "logistic": 77.1,
+          "boosted_trees": 91.6
+        },
+        "model_agreement": 40.3,
+        "model_spread_pts": 59.7,
+        "confidence": "Low",
+        "base_rate": 29.3,
+        "exact_condition_n": 94,
+        "evidence": [
+          {
+            "level": "L5",
+            "n": 3585,
+            "raw": 0.2926,
+            "shrunk": 0.2926
+          },
+          {
+            "level": "L4",
+            "n": 1750,
+            "raw": 0.3097,
+            "shrunk": 0.3095
+          },
+          {
+            "level": "L3",
+            "n": 361,
+            "raw": 0.313,
+            "shrunk": 0.3128
+          },
+          {
+            "level": "L2",
+            "n": 94,
+            "raw": 0.3191,
+            "shrunk": 0.3178
+          },
+          {
+            "level": "L1",
+            "n": 94,
+            "raw": 0.3191,
+            "shrunk": 0.3189
+          }
+        ]
       },
       "pdl": {
         "label": "Prior-day Low taken",
-        "probability": 4.6,
-        "probability_raw": 11.5,
+        "probability": 13.0,
+        "probability_raw": 16.6,
         "models": {
-          "hierarchical": 15.4,
-          "logistic": 6.8,
-          "boosted_trees": 12.2
+          "hierarchical": 27.5,
+          "logistic": 7.7,
+          "boosted_trees": 14.6
         },
-        "model_agreement": 91.4,
-        "model_spread_pts": 8.6,
-        "confidence": "High",
+        "model_agreement": 80.1,
+        "model_spread_pts": 19.9,
+        "confidence": "Medium",
         "base_rate": 23.7,
-        "exact_condition_n": 281,
+        "exact_condition_n": 138,
         "evidence": [
           {
             "level": "L5",
@@ -92,32 +264,44 @@
           },
           {
             "level": "L4",
-            "n": 1372,
-            "raw": 0.1611,
-            "shrunk": 0.1624
+            "n": 1908,
+            "raw": 0.2558,
+            "shrunk": 0.2555
           },
           {
             "level": "L3",
-            "n": 281,
-            "raw": 0.153,
-            "shrunk": 0.1538
+            "n": 406,
+            "raw": 0.2808,
+            "shrunk": 0.2793
+          },
+          {
+            "level": "L2",
+            "n": 138,
+            "raw": 0.2754,
+            "shrunk": 0.276
+          },
+          {
+            "level": "L1",
+            "n": 138,
+            "raw": 0.2754,
+            "shrunk": 0.2755
           }
         ]
       },
       "on_high": {
         "label": "Overnight High taken",
-        "probability": 56.1,
-        "probability_raw": 56.1,
+        "probability": 35.7,
+        "probability_raw": 43.3,
         "models": {
-          "hierarchical": 77.8,
-          "logistic": 46.9,
-          "boosted_trees": 43.6
+          "hierarchical": 65.7,
+          "logistic": 30.8,
+          "boosted_trees": 33.5
         },
-        "model_agreement": 65.8,
-        "model_spread_pts": 34.2,
+        "model_agreement": 65.1,
+        "model_spread_pts": 34.9,
         "confidence": "Medium",
         "base_rate": 55.3,
-        "exact_condition_n": 284,
+        "exact_condition_n": 144,
         "evidence": [
           {
             "level": "L5",
@@ -127,32 +311,44 @@
           },
           {
             "level": "L4",
-            "n": 1410,
-            "raw": 0.7794,
-            "shrunk": 0.7755
+            "n": 2180,
+            "raw": 0.5624,
+            "shrunk": 0.5623
           },
           {
             "level": "L3",
-            "n": 284,
-            "raw": 0.7782,
-            "shrunk": 0.778
+            "n": 463,
+            "raw": 0.5205,
+            "shrunk": 0.5227
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.6597,
+            "shrunk": 0.6394
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.6597,
+            "shrunk": 0.6567
           }
         ]
       },
       "on_low": {
         "label": "Overnight Low taken",
-        "probability": 29.3,
-        "probability_raw": 31.5,
+        "probability": 37.0,
+        "probability_raw": 41.1,
         "models": {
-          "hierarchical": 27.1,
-          "logistic": 30.0,
-          "boosted_trees": 37.5
+          "hierarchical": 41.8,
+          "logistic": 40.4,
+          "boosted_trees": 41.1
         },
-        "model_agreement": 89.6,
-        "model_spread_pts": 10.4,
+        "model_agreement": 98.6,
+        "model_spread_pts": 1.4,
         "confidence": "High",
         "base_rate": 49.0,
-        "exact_condition_n": 285,
+        "exact_condition_n": 144,
         "evidence": [
           {
             "level": "L5",
@@ -162,39 +358,91 @@
           },
           {
             "level": "L4",
-            "n": 1411,
-            "raw": 0.2743,
-            "shrunk": 0.278
+            "n": 2180,
+            "raw": 0.4894,
+            "shrunk": 0.4895
           },
           {
             "level": "L3",
-            "n": 285,
-            "raw": 0.2702,
-            "shrunk": 0.2708
+            "n": 463,
+            "raw": 0.4708,
+            "shrunk": 0.4718
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.4167,
+            "shrunk": 0.4248
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.4167,
+            "shrunk": 0.4179
           }
         ]
       },
       "first_high": {
         "label": "First side tagged = High",
-        "probability": null,
-        "not_applicable": true,
-        "reason": "already beyond this level at the anchor (open above range)",
-        "confidence": "n/a"
+        "probability": 90.5,
+        "probability_raw": 87.4,
+        "models": {
+          "hierarchical": 80.3,
+          "logistic": 88.6,
+          "boosted_trees": 93.3
+        },
+        "model_agreement": 87.0,
+        "model_spread_pts": 13.0,
+        "confidence": "High",
+        "base_rate": 51.3,
+        "exact_condition_n": 142,
+        "evidence": [
+          {
+            "level": "L5",
+            "n": 2134,
+            "raw": 0.5127,
+            "shrunk": 0.5127
+          },
+          {
+            "level": "L4",
+            "n": 2134,
+            "raw": 0.5127,
+            "shrunk": 0.5127
+          },
+          {
+            "level": "L3",
+            "n": 453,
+            "raw": 0.4923,
+            "shrunk": 0.4933
+          },
+          {
+            "level": "L2",
+            "n": 142,
+            "raw": 0.8099,
+            "shrunk": 0.7625
+          },
+          {
+            "level": "L1",
+            "n": 142,
+            "raw": 0.8099,
+            "shrunk": 0.8028
+          }
+        ]
       },
       "expand_up": {
         "label": "First expansion is UP",
-        "probability": 45.6,
-        "probability_raw": 43.3,
+        "probability": 46.3,
+        "probability_raw": 44.2,
         "models": {
-          "hierarchical": 45.8,
-          "logistic": 45.3,
-          "boosted_trees": 38.8
+          "hierarchical": 41.8,
+          "logistic": 50.5,
+          "boosted_trees": 40.4
         },
-        "model_agreement": 93.0,
-        "model_spread_pts": 7.0,
+        "model_agreement": 89.8,
+        "model_spread_pts": 10.2,
         "confidence": "High",
         "base_rate": 48.9,
-        "exact_condition_n": 264,
+        "exact_condition_n": 125,
         "evidence": [
           {
             "level": "L5",
@@ -204,32 +452,44 @@
           },
           {
             "level": "L4",
-            "n": 1287,
-            "raw": 0.4584,
-            "shrunk": 0.459
+            "n": 1956,
+            "raw": 0.4944,
+            "shrunk": 0.4943
           },
           {
             "level": "L3",
-            "n": 264,
-            "raw": 0.4583,
-            "shrunk": 0.4584
+            "n": 417,
+            "raw": 0.4964,
+            "shrunk": 0.4963
+          },
+          {
+            "level": "L2",
+            "n": 125,
+            "raw": 0.416,
+            "shrunk": 0.4294
+          },
+          {
+            "level": "L1",
+            "n": 125,
+            "raw": 0.416,
+            "shrunk": 0.4182
           }
         ]
       },
       "reversal": {
         "label": "First move reverses",
-        "probability": 8.1,
-        "probability_raw": 8.8,
+        "probability": 8.4,
+        "probability_raw": 9.1,
         "models": {
-          "hierarchical": 14.8,
-          "logistic": 3.9,
-          "boosted_trees": 7.6
+          "hierarchical": 16.0,
+          "logistic": 4.2,
+          "boosted_trees": 7.2
         },
-        "model_agreement": 89.1,
-        "model_spread_pts": 10.9,
+        "model_agreement": 88.3,
+        "model_spread_pts": 11.7,
         "confidence": "High",
         "base_rate": 16.2,
-        "exact_condition_n": 264,
+        "exact_condition_n": 125,
         "evidence": [
           {
             "level": "L5",
@@ -239,32 +499,44 @@
           },
           {
             "level": "L4",
-            "n": 1287,
-            "raw": 0.1523,
-            "shrunk": 0.1525
+            "n": 1956,
+            "raw": 0.1534,
+            "shrunk": 0.1535
           },
           {
             "level": "L3",
-            "n": 264,
-            "raw": 0.1477,
-            "shrunk": 0.1481
+            "n": 417,
+            "raw": 0.1463,
+            "shrunk": 0.1467
+          },
+          {
+            "level": "L2",
+            "n": 125,
+            "raw": 0.16,
+            "shrunk": 0.1578
+          },
+          {
+            "level": "L1",
+            "n": 125,
+            "raw": 0.16,
+            "shrunk": 0.1596
           }
         ]
       },
       "am_up": {
         "label": "NY AM closes above the 09:15 open",
-        "probability": 49.8,
-        "probability_raw": 48.4,
+        "probability": 51.0,
+        "probability_raw": 51.3,
         "models": {
-          "hierarchical": 47.5,
-          "logistic": 52.4,
-          "boosted_trees": 45.2
+          "hierarchical": 50.1,
+          "logistic": 56.8,
+          "boosted_trees": 47.1
         },
-        "model_agreement": 92.7,
-        "model_spread_pts": 7.3,
+        "model_agreement": 90.3,
+        "model_spread_pts": 9.7,
         "confidence": "High",
         "base_rate": 52.6,
-        "exact_condition_n": 285,
+        "exact_condition_n": 144,
         "evidence": [
           {
             "level": "L5",
@@ -274,50 +546,62 @@
           },
           {
             "level": "L4",
-            "n": 1411,
-            "raw": 0.4869,
-            "shrunk": 0.4876
+            "n": 2180,
+            "raw": 0.5413,
+            "shrunk": 0.5411
           },
           {
             "level": "L3",
-            "n": 285,
-            "raw": 0.4737,
-            "shrunk": 0.4748
+            "n": 463,
+            "raw": 0.5572,
+            "shrunk": 0.5564
+          },
+          {
+            "level": "L2",
+            "n": 144,
+            "raw": 0.5,
+            "shrunk": 0.5083
+          },
+          {
+            "level": "L1",
+            "n": 144,
+            "raw": 0.5,
+            "shrunk": 0.5012
           }
         ]
       },
       "_regression": {
         "exc_up_atr": {
           "label": "Expected upside excursion (ATR)",
-          "median": 0.2424,
-          "p75": 0.4315,
-          "p90": 0.6364,
-          "n": 1411,
-          "conditioned_on": "above_range"
+          "median": 0.2619,
+          "p75": 0.4493,
+          "p90": 0.6618,
+          "n": 2180,
+          "conditioned_on": "inside_range"
         },
         "exc_dn_atr": {
           "label": "Expected downside excursion (ATR)",
-          "median": 0.2929,
-          "p75": 0.5449,
-          "p90": 0.8261,
-          "n": 1411,
-          "conditioned_on": "above_range"
+          "median": 0.2613,
+          "p75": 0.474,
+          "p90": 0.7571,
+          "n": 2180,
+          "conditioned_on": "inside_range"
         },
         "range_atr": {
           "label": "Expected NY AM range (ATR)",
-          "median": 0.6251,
-          "p75": 0.8135,
-          "p90": 1.0891,
-          "n": 1411,
-          "conditioned_on": "above_range"
+          "median": 0.6031,
+          "p75": 0.7893,
+          "p90": 1.0594,
+          "n": 2180,
+          "conditioned_on": "inside_range"
         }
       },
       "_lean": {
         "lean_label": "UPSIDE LIQUIDITY FAVOURED",
         "favoured_side": "up",
-        "lean": 14.4,
-        "up_excess": 0.8,
-        "down_excess": -13.6,
+        "lean": 29.0,
+        "up_excess": 23.1,
+        "down_excess": -5.8,
         "basis": "mean EXCESS reach-probability (each pool vs its own base rate) of pools above minus pools below",
         "predicts_direction": false,
         "means": "which side's liquidity is more likely to be REACHED \u2014 this is a target-selection input, not a forecast of which way price closes",
@@ -339,9 +623,9 @@
         }
       },
       "_agreement": {
-        "mean_agreement": 85.1,
-        "min_agreement": 65.8,
-        "forecast_uncertainty": 14.9
+        "mean_agreement": 82.6,
+        "min_agreement": 40.3,
+        "forecast_uncertainty": 17.4
       }
     },
     "model_version": 3,
@@ -354,142 +638,142 @@
   "row": {
     "date": "2026-12-01",
     "weekday": "Tuesday",
-    "price_0900": 27240.0,
+    "price_0900": 27203.0,
     "london_range": 163.5,
     "on_range": 385.0,
     "atr14": 717.09,
-    "gap_vs_pdc": 181.0,
-    "gap_atr": 0.2524,
+    "gap_vs_pdc": 144.0,
+    "gap_atr": 0.2008,
     "on_range_vs_atr": 0.5369,
     "lon_range_vs_atr": 0.228,
     "regime": "high_vol_expansion",
     "atr_pctile": 0.914,
     "drift_atr_20d": -3.496,
-    "on_vwap": 27208.2,
+    "on_vwap": 27208.19,
     "naked_poc_count": 12,
     "lon_high": 27207.5,
-    "d_lon_high_pts": 32.5,
-    "d_lon_high_lonrng": 0.1988,
-    "d_lon_high_atr": 0.0453,
-    "above_lon_high": 1,
+    "d_lon_high_pts": -4.5,
+    "d_lon_high_lonrng": -0.0275,
+    "d_lon_high_atr": -0.0063,
+    "above_lon_high": 0,
     "lon_low": 27044.0,
-    "d_lon_low_pts": 196.0,
-    "d_lon_low_lonrng": 1.1988,
-    "d_lon_low_atr": 0.2733,
+    "d_lon_low_pts": 159.0,
+    "d_lon_low_lonrng": 0.9725,
+    "d_lon_low_atr": 0.2217,
     "above_lon_low": 1,
     "lon_mid": 27125.75,
-    "d_lon_mid_pts": 114.25,
-    "d_lon_mid_lonrng": 0.6988,
-    "d_lon_mid_atr": 0.1593,
+    "d_lon_mid_pts": 77.25,
+    "d_lon_mid_lonrng": 0.4725,
+    "d_lon_mid_atr": 0.1077,
     "above_lon_mid": 1,
     "lon_close": 27152.0,
-    "d_lon_close_pts": 88.0,
-    "d_lon_close_lonrng": 0.5382,
-    "d_lon_close_atr": 0.1227,
+    "d_lon_close_pts": 51.0,
+    "d_lon_close_lonrng": 0.3119,
+    "d_lon_close_atr": 0.0711,
     "above_lon_close": 1,
     "on_high": 27421.75,
-    "d_on_high_pts": -181.75,
-    "d_on_high_lonrng": -1.1116,
-    "d_on_high_atr": -0.2535,
+    "d_on_high_pts": -218.75,
+    "d_on_high_lonrng": -1.3379,
+    "d_on_high_atr": -0.3051,
     "above_on_high": 0,
     "on_low": 27036.75,
-    "d_on_low_pts": 203.25,
-    "d_on_low_lonrng": 1.2431,
-    "d_on_low_atr": 0.2834,
+    "d_on_low_pts": 166.25,
+    "d_on_low_lonrng": 1.0168,
+    "d_on_low_atr": 0.2318,
     "above_on_low": 1,
     "asia_high": 27317.5,
-    "d_asia_high_pts": -77.5,
-    "d_asia_high_lonrng": -0.474,
-    "d_asia_high_atr": -0.1081,
+    "d_asia_high_pts": -114.5,
+    "d_asia_high_lonrng": -0.7003,
+    "d_asia_high_atr": -0.1597,
     "above_asia_high": 0,
     "asia_low": 27036.75,
-    "d_asia_low_pts": 203.25,
-    "d_asia_low_lonrng": 1.2431,
-    "d_asia_low_atr": 0.2834,
+    "d_asia_low_pts": 166.25,
+    "d_asia_low_lonrng": 1.0168,
+    "d_asia_low_atr": 0.2318,
     "above_asia_low": 1,
     "pdh": 27239.5,
-    "d_pdh_pts": 0.5,
-    "d_pdh_lonrng": 0.0031,
-    "d_pdh_atr": 0.0007,
-    "above_pdh": 1,
+    "d_pdh_pts": -36.5,
+    "d_pdh_lonrng": -0.2232,
+    "d_pdh_atr": -0.0509,
+    "above_pdh": 0,
     "pdl": 26892.75,
-    "d_pdl_pts": 347.25,
-    "d_pdl_lonrng": 2.1239,
-    "d_pdl_atr": 0.4842,
+    "d_pdl_pts": 310.25,
+    "d_pdl_lonrng": 1.8976,
+    "d_pdl_atr": 0.4327,
     "above_pdl": 1,
     "pdc": 27059.0,
-    "d_pdc_pts": 181.0,
-    "d_pdc_lonrng": 1.107,
-    "d_pdc_atr": 0.2524,
+    "d_pdc_pts": 144.0,
+    "d_pdc_lonrng": 0.8807,
+    "d_pdc_atr": 0.2008,
     "above_pdc": 1,
     "pwh": 27239.5,
-    "d_pwh_pts": 0.5,
-    "d_pwh_lonrng": 0.0031,
-    "d_pwh_atr": 0.0007,
-    "above_pwh": 1,
+    "d_pwh_pts": -36.5,
+    "d_pwh_lonrng": -0.2232,
+    "d_pwh_atr": -0.0509,
+    "above_pwh": 0,
     "pwl": 25027.5,
-    "d_pwl_pts": 2212.5,
-    "d_pwl_lonrng": 13.5321,
-    "d_pwl_atr": 3.0854,
+    "d_pwl_pts": 2175.5,
+    "d_pwl_lonrng": 13.3058,
+    "d_pwl_atr": 3.0338,
     "above_pwl": 1,
     "prior_poc": 27018.45,
-    "d_prior_poc_pts": 221.55,
-    "d_prior_poc_lonrng": 1.3551,
-    "d_prior_poc_atr": 0.309,
+    "d_prior_poc_pts": 184.55,
+    "d_prior_poc_lonrng": 1.1288,
+    "d_prior_poc_atr": 0.2574,
     "above_prior_poc": 1,
     "prior_vah": 27148.48,
-    "d_prior_vah_pts": 91.52,
-    "d_prior_vah_lonrng": 0.5598,
-    "d_prior_vah_atr": 0.1276,
+    "d_prior_vah_pts": 54.52,
+    "d_prior_vah_lonrng": 0.3335,
+    "d_prior_vah_atr": 0.076,
     "above_prior_vah": 1,
     "prior_val": 26992.44,
-    "d_prior_val_pts": 247.56,
-    "d_prior_val_lonrng": 1.5141,
-    "d_prior_val_atr": 0.3452,
+    "d_prior_val_pts": 210.56,
+    "d_prior_val_lonrng": 1.2878,
+    "d_prior_val_atr": 0.2936,
     "above_prior_val": 1,
     "midnight_open": 27144.25,
-    "d_midnight_open_pts": 95.75,
-    "d_midnight_open_lonrng": 0.5856,
-    "d_midnight_open_atr": 0.1335,
+    "d_midnight_open_pts": 58.75,
+    "d_midnight_open_lonrng": 0.3593,
+    "d_midnight_open_atr": 0.0819,
     "above_midnight_open": 1,
     "daily_open": 27081.5,
-    "d_daily_open_pts": 158.5,
-    "d_daily_open_lonrng": 0.9694,
-    "d_daily_open_atr": 0.221,
+    "d_daily_open_pts": 121.5,
+    "d_daily_open_lonrng": 0.7431,
+    "d_daily_open_atr": 0.1694,
     "above_daily_open": 1,
     "on_poc": 27157.06,
-    "d_on_poc_pts": 82.94,
-    "d_on_poc_lonrng": 0.5073,
-    "d_on_poc_atr": 0.1157,
+    "d_on_poc_pts": 45.94,
+    "d_on_poc_lonrng": 0.281,
+    "d_on_poc_atr": 0.0641,
     "above_on_poc": 1,
     "on_vah": 27272.56,
-    "d_on_vah_pts": -32.56,
-    "d_on_vah_lonrng": -0.1992,
-    "d_on_vah_atr": -0.0454,
+    "d_on_vah_pts": -69.56,
+    "d_on_vah_lonrng": -0.4255,
+    "d_on_vah_atr": -0.097,
     "above_on_vah": 0,
     "on_val": 27080.06,
-    "d_on_val_pts": 159.94,
-    "d_on_val_lonrng": 0.9782,
-    "d_on_val_atr": 0.223,
+    "d_on_val_pts": 122.94,
+    "d_on_val_lonrng": 0.7519,
+    "d_on_val_atr": 0.1714,
     "above_on_val": 1,
-    "on_vwap_lvl": 27208.2,
-    "d_on_vwap_lvl_pts": 31.8,
-    "d_on_vwap_lvl_lonrng": 0.1945,
-    "d_on_vwap_lvl_atr": 0.0444,
-    "above_on_vwap_lvl": 1,
+    "on_vwap_lvl": 27208.19,
+    "d_on_vwap_lvl_pts": -5.19,
+    "d_on_vwap_lvl_lonrng": -0.0317,
+    "d_on_vwap_lvl_atr": -0.0072,
+    "above_on_vwap_lvl": 0,
     "naked_poc_above": 28609.45,
-    "d_naked_poc_above_pts": -1369.45,
-    "d_naked_poc_above_lonrng": -8.3758,
-    "d_naked_poc_above_atr": -1.9097,
+    "d_naked_poc_above_pts": -1406.45,
+    "d_naked_poc_above_lonrng": -8.6021,
+    "d_naked_poc_above_atr": -1.9613,
     "above_naked_poc_above": 0,
     "naked_poc_below": 27018.45,
-    "d_naked_poc_below_pts": 221.55,
-    "d_naked_poc_below_lonrng": 1.3551,
-    "d_naked_poc_below_atr": 0.309,
+    "d_naked_poc_below_pts": 184.55,
+    "d_naked_poc_below_lonrng": 1.1288,
+    "d_naked_poc_below_atr": 0.2574,
     "above_naked_poc_below": 1,
-    "lon_loc": 1.1988,
-    "open_state": "above_range",
-    "inside_third": null,
+    "lon_loc": 0.9725,
+    "open_state": "inside_range",
+    "inside_third": "upper_third",
     "vs_lon_close": "above_close",
     "vs_lon_mid": "above_mid",
     "asia_high_swept_by_0900": 1,
@@ -498,12 +782,12 @@
     "pdl_swept_by_0900": 0,
     "pwh_swept_by_0900": 1,
     "pwl_swept_by_0900": 0,
-    "unswept_above": 1,
+    "unswept_above": 4,
     "unswept_below": 4,
-    "unswept_count": 5,
-    "nearest_pool_above": 27317.5,
+    "unswept_count": 8,
+    "nearest_pool_above": 27207.5,
     "nearest_pool_below": 27044.0,
-    "d_nearest_pool_above_atr": 0.1081,
-    "d_nearest_pool_below_atr": 0.2733
+    "d_nearest_pool_above_atr": 0.0063,
+    "d_nearest_pool_below_atr": 0.2217
   }
 }
