@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-01 11:19:46 ET",
-  "asof_epoch": 1796141986,
+  "asof": "2026-12-01 11:24:50 ET",
+  "asof_epoch": 1796142290,
   "session_date": "2026-12-01",
   "price": {
-    "NQ": 27428.75,
-    "ES": 7406.0
+    "NQ": 27438.0,
+    "ES": 7406.75
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "New York AM",
       "start": "2026-12-01T06:00:00-05:00",
       "end": "2026-12-01T12:00:00-05:00",
-      "left_sec": 2413,
+      "left_sec": 2109,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -48,7 +48,7 @@
       "span": "block 4 of 4",
       "start": "2026-12-01T10:30:00-05:00",
       "end": "2026-12-01T12:00:00-05:00",
-      "left_sec": 2413,
+      "left_sec": 2109,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -59,21 +59,21 @@
       "span": "22.5 min",
       "start": "2026-12-01T11:15:00-05:00",
       "end": "2026-12-01T11:37:30-05:00",
-      "left_sec": 1063,
+      "left_sec": 759,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
     },
     {
       "level": "Nano",
-      "q": 0,
+      "q": 1,
       "span": "5.625 min",
-      "start": "2026-12-01T11:15:00-05:00",
-      "end": "2026-12-01T11:20:37.500000-05:00",
-      "left_sec": 50,
-      "phase": "Q1",
-      "phase_name": "Accumulation",
-      "phase_why": "Range builds. The market is loading, not going anywhere."
+      "start": "2026-12-01T11:20:37.500000-05:00",
+      "end": "2026-12-01T11:26:15-05:00",
+      "left_sec": 84,
+      "phase": "Q2",
+      "phase_name": "Manipulation",
+      "phase_why": "The Judas swing. Price runs the obvious stops."
     }
   ],
   "chains": [],
@@ -141,10 +141,10 @@
         "open": 27081.5,
         "high": 27494.0,
         "low": 27036.75,
-        "close": 27428.75,
+        "close": 27438.0,
         "n": 18,
         "start": "2026-11-30T18:00:00-05:00",
-        "end": "2026-12-01T11:19:46.854360-05:00"
+        "end": "2026-12-01T11:24:50.159938-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -179,10 +179,10 @@
         "open": 27296.75,
         "high": 27494.0,
         "low": 27140.5,
-        "close": 27428.75,
+        "close": 27438.0,
         "n": 6,
         "start": "2026-12-01T06:00:00-05:00",
-        "end": "2026-12-01T11:19:46.854360-05:00"
+        "end": "2026-12-01T11:24:50.159938-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -217,10 +217,10 @@
         "open": 27241.0,
         "high": 27494.0,
         "low": 27228.5,
-        "close": 27428.75,
-        "n": 49,
+        "close": 27438.0,
+        "n": 54,
         "start": "2026-12-01T10:30:00-05:00",
-        "end": "2026-12-01T11:19:46.854360-05:00"
+        "end": "2026-12-01T11:24:50.159938-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -254,11 +254,11 @@
       "cur": {
         "open": 27469.25,
         "high": 27484.5,
-        "low": 27420.5,
-        "close": 27428.75,
-        "n": 4,
+        "low": 27402.75,
+        "close": 27438.0,
+        "n": 9,
         "start": "2026-12-01T11:15:00-05:00",
-        "end": "2026-12-01T11:19:46.854360-05:00"
+        "end": "2026-12-01T11:24:50.159938-05:00"
       },
       "sweep": {
         "swept": null,
@@ -267,10 +267,11 @@
         "note": "still inside 27,374.00-27,494.00"
       },
       "ssmt": {
-        "type": null,
-        "note": "both markets did the same thing at this seam - no divergence",
-        "leader": null,
-        "filter_ok": null
+        "type": "bullish",
+        "note": "ES took the previous quarter low, NQ did not",
+        "leader": "ES",
+        "filter_ok": true,
+        "filter_note": "both below this quarter's open"
       },
       "shape": "X-AMD",
       "shape_why": "Q1 expanded 2.0x the usual range and closed 76% of the way in one direction - a reversal or continuation, not accumulation",
@@ -282,8 +283,8 @@
   },
   "gb": {
     "on": false,
-    "minute": 19,
-    "next_in_min": 10
+    "minute": 24,
+    "next_in_min": 5
   },
   "checklist": [
     {
@@ -308,7 +309,7 @@
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 10 min"
+      "detail": "next one in 5 min"
     },
     {
       "n": 5,
