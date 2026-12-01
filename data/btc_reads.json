@@ -1,23 +1,23 @@
 {
-  "asof": "2026-11-30 18:10 ET",
+  "asof": "2026-12-01 18:10 ET",
   "venue": "Binance USD-M perpetual (BTCUSDT)",
   "method": "The day runs 18:00\u219218:00 New York. Levels are the prior day's range and value area, plus Asia+London (18:00\u219209:30). The read is graded at 18:00 against the move from the read price.",
   "record": {
-    "graded": 48,
+    "graded": 49,
     "correct": 31,
-    "hit_rate": 64.6,
+    "hit_rate": 63.3,
     "by_bias": {
+      "LONG": {
+        "n": 13,
+        "correct": 4,
+        "hit_rate": 30.8,
+        "avg_move_pct": 1.28
+      },
       "NEUTRAL": {
         "n": 21,
         "correct": 15,
         "hit_rate": 71.4,
         "avg_move_pct": 0.87
-      },
-      "LONG": {
-        "n": 12,
-        "correct": 4,
-        "hit_rate": 33.3,
-        "avg_move_pct": 1.28
       },
       "SHORT": {
         "n": 15,
@@ -28,29 +28,92 @@
     },
     "sims": {
       "bias": {
-        "trades": 27,
+        "trades": 28,
         "no_trade": 21,
         "wins": 10,
-        "record": "10\u201317",
-        "total_r": 13.42,
-        "avg_r": 0.5,
-        "usd_per_coin": 2137.0,
-        "avg_pct": 0.1
+        "record": "10\u201318",
+        "total_r": 12.42,
+        "avg_r": 0.44,
+        "usd_per_coin": 1674.5,
+        "avg_pct": 0.07
       },
       "plan": {
-        "trades": 48,
+        "trades": 49,
         "no_trade": 0,
         "wins": 32,
-        "record": "32\u201316",
-        "total_r": 1.7,
-        "avg_r": 0.04,
-        "usd_per_coin": 1727.2,
-        "avg_pct": 0.05
+        "record": "32\u201317",
+        "total_r": 0.7,
+        "avg_r": 0.01,
+        "usd_per_coin": 1172.3,
+        "avg_pct": 0.03
       }
     }
   },
   "sim_note": "bias = take the side at the read price, stop at the nearest level the other way, target the next level along. plan = wait for a trigger to be accepted, then trade it from there. Both are 1 coin, no costs.",
   "reads": [
+    {
+      "date": "2026-12-01",
+      "posted_at": "2026-12-01T08:45:02.071540-05:00",
+      "price": 60650.0,
+      "bias": "LONG",
+      "location": "above prior value",
+      "note": "Trading +1.23% above yesterday's value area. Acceptance above 59,912 keeps the auction looking higher; a return inside says the move was a probe, not a decision.",
+      "levels": {
+        "prior_high": 60631.5,
+        "prior_low": 57831.0,
+        "vah": 59912.5,
+        "poc": 58887.5,
+        "val": 58562.5,
+        "ovn_high": 61479.0,
+        "ovn_low": 59205.6,
+        "adr_14": 2285.3,
+        "basis": -32.96
+      },
+      "up_level": 60742.4,
+      "dn_level": 60187.5,
+      "result": {
+        "status": "graded",
+        "bias": "LONG",
+        "correct": false,
+        "from_price": 60650.0,
+        "close": 59924.2,
+        "move": -725.8,
+        "move_pct": -1.2,
+        "high": 61294.5,
+        "low": 59614.2,
+        "up_pct": 1.06,
+        "down_pct": -1.71,
+        "trigger_first": "up",
+        "trigger_at": "2026-12-01T09:30:00-05:00",
+        "bars": 111,
+        "sim": {
+          "bias": {
+            "side": "long",
+            "entry": 60650.0,
+            "stop": 60187.5,
+            "target": 60985.0,
+            "exit": 60187.5,
+            "why": "stop",
+            "usd": -462.5,
+            "pct": -0.76,
+            "r": -1.0,
+            "at": "2026-12-01T09:35:00-05:00"
+          },
+          "plan": {
+            "side": "long",
+            "entry": 60742.4,
+            "stop": 60187.5,
+            "target": 60985.0,
+            "exit": 60187.5,
+            "why": "stop",
+            "usd": -554.9,
+            "pct": -0.91,
+            "r": -1.0,
+            "at": "2026-12-01T09:35:00-05:00"
+          }
+        }
+      }
+    },
     {
       "date": "2026-11-30",
       "posted_at": "2026-11-30T08:45:01.921509-05:00",
