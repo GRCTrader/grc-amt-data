@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-30T20:29",
-  "price": 27084.0,
+  "asof": "2026-11-30T20:39",
+  "price": 27095.25,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -17,24 +17,24 @@
       "context_bias": 1,
       "context_draw": 27239.5,
       "trade_bias": -1,
-      "trade_draw": 27077.0,
+      "trade_draw": 27080.5,
       "aligned": false,
       "in_zone": true,
       "manipulated": true,
-      "confirmed": true,
+      "confirmed": false,
       "confirm": {
-        "state": 1,
-        "swing_high": 27112.0,
-        "swing_low": 27083.25,
-        "break_t": "2026-11-30T20:23:00",
-        "broke": 27106.5,
-        "stop": 27081.5
+        "state": -1,
+        "swing_high": 27098.0,
+        "swing_low": 27045.75,
+        "break_t": "2026-11-30T20:30:00",
+        "broke": 27083.25,
+        "stop": 27111.75
       },
-      "step": "GO",
-      "now": "1m confirmed up through 27106.50. Target 27185.75, stop 27081.50",
+      "step": "LOOK",
+      "now": "Look for longs: wait for a 1m close above 27098.00",
       "target": 27185.75,
-      "stop": 27081.5,
-      "price": 27084.0
+      "stop": null,
+      "price": 27095.25
     },
     "1H": {
       "trade": "1H",
@@ -58,16 +58,16 @@
       "confirm": {
         "state": -1,
         "swing_high": 27137.25,
-        "swing_low": 27077.0,
-        "break_t": "2026-11-30T19:10:00",
-        "broke": 27142.0,
-        "stop": 27195.25
+        "swing_low": null,
+        "break_t": "2026-11-30T20:30:00",
+        "broke": 27077.0,
+        "stop": 27137.25
       },
       "step": "GO",
-      "now": "5m confirmed down through 27142.00. Target 27022.50, stop 27195.25",
+      "now": "5m confirmed down through 27077.00. Target 27022.50, stop 27137.25",
       "target": 27022.5,
-      "stop": 27195.25,
-      "price": 27084.0
+      "stop": 27137.25,
+      "price": 27095.25
     },
     "4H": {
       "trade": "4H",
@@ -100,7 +100,7 @@
       "now": "Look for longs: wait for a 15m close above 27229.75",
       "target": 27239.5,
       "stop": null,
-      "price": 27084.0
+      "price": 27095.25
     },
     "D": {
       "trade": "D",
@@ -133,7 +133,7 @@
       "now": "Look for shorts: wait for a 1H close below 27022.50",
       "target": 25027.5,
       "stop": null,
-      "price": 27084.0
+      "price": 27095.25
     }
   },
   "bias": {
@@ -190,18 +190,18 @@
       "t0": "2026-11-30T20:00:00",
       "prev_t0": "2026-11-30T19:00:00",
       "hi": 27137.25,
-      "lo": 27077.0
+      "lo": 27040.0
     },
     "15m": {
       "bias": -1,
-      "why": "ran the previous high and failed",
-      "draw": 27077.0,
-      "reached": false,
-      "open": 27110.0,
-      "t0": "2026-11-30T20:15:00",
-      "prev_t0": "2026-11-30T20:00:00",
-      "hi": 27112.0,
-      "lo": 27080.5
+      "why": "inside candle - keeps: ran the previous high and failed",
+      "draw": 27080.5,
+      "reached": true,
+      "open": 27082.75,
+      "t0": "2026-11-30T20:30:00",
+      "prev_t0": "2026-11-30T20:15:00",
+      "hi": 27107.0,
+      "lo": 27040.0
     }
   },
   "po3": {
@@ -226,7 +226,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 3.17,
+      "sd_now": 3.16,
       "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         28354.75,
@@ -259,7 +259,7 @@
         "-4.5": 27508.0,
         "-5": 27575.25
       },
-      "sd_now": 1.35,
+      "sd_now": 1.43,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27171.75,
@@ -292,7 +292,7 @@
         "-4.5": 28498.25,
         "-5": 28646.25
       },
-      "sd_now": -0.28,
+      "sd_now": -0.24,
       "read": "back through the leg start - not running",
       "zone_reacc": [
         27758.25,
@@ -325,7 +325,7 @@
         "-4.5": 26326.5,
         "-5": 26243.5
       },
-      "sd_now": -0.06,
+      "sd_now": -0.13,
       "read": "back through the leg start - not running",
       "zone_reacc": [
         26741.5,
@@ -340,48 +340,48 @@
     "1H": {
       "candle_t0": "2026-11-30T20:00:00",
       "which": "current",
-      "dir": 1,
-      "zero": 27125.0,
-      "one": 27077.0,
+      "dir": -1,
+      "zero": 27077.0,
+      "one": 27137.25,
       "open": 27120.0,
-      "erl": 27022.5,
+      "erl": 27239.5,
       "erl_taken": false,
       "levels": {
-        "-0.5": 27149.0,
-        "-1": 27173.0,
-        "-1.5": 27197.0,
-        "-2": 27221.0,
-        "-2.5": 27245.0,
-        "-3": 27269.0,
-        "-3.69": 27302.12,
-        "-4": 27317.0,
-        "-4.5": 27341.0,
-        "-5": 27365.0
+        "-0.5": 27046.88,
+        "-1": 27016.75,
+        "-1.5": 26986.62,
+        "-2": 26956.5,
+        "-2.5": 26926.38,
+        "-3": 26896.25,
+        "-3.69": 26854.68,
+        "-4": 26836.0,
+        "-4.5": 26805.88,
+        "-5": 26775.75
       },
-      "sd_now": -0.85,
+      "sd_now": -0.3,
       "read": "back through the leg start - not running",
       "zone_reacc": [
-        27221.0,
-        27245.0
+        26956.5,
+        26926.38
       ],
       "zone_max": [
-        27302.12,
-        27317.0
+        26854.68,
+        26836.0
       ],
       "read_on": "1-5m chart"
     }
   },
   "smt": [],
   "cvd": {
-    "cvd": -385,
-    "last30_price": -36.0,
-    "last30_cvd": 117,
+    "cvd": -246,
+    "last30_price": -23.0,
+    "last30_cvd": 342,
     "divergence": null
   },
   "qs": {
-    "digits": "233",
+    "digits": "241",
     "class": "other",
-    "next_s9": "20:32"
+    "next_s9": "20:49"
   },
   "dictionary": {
     "draw": {
@@ -441,5 +441,32 @@
       "meaning": "call wall / put wall / gamma flip from the options chain"
     }
   },
-  "updated": "2026-11-30T20:30-05:00"
+  "forward": {
+    "all": {
+      "n": 0,
+      "expectancy_R": null,
+      "win_pct": null,
+      "total_R": 0
+    },
+    "1H": {
+      "n": 0,
+      "expectancy_R": null,
+      "win_pct": null,
+      "total_R": 0
+    },
+    "4H": {
+      "n": 0,
+      "expectancy_R": null,
+      "win_pct": null,
+      "total_R": 0
+    },
+    "aligned": {
+      "n": 0,
+      "expectancy_R": null,
+      "win_pct": null,
+      "total_R": 0
+    },
+    "open": 1
+  },
+  "updated": "2026-11-30T20:40-05:00"
 }
