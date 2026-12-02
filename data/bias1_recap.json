@@ -1418,5 +1418,168 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "written_at": "2026-12-02T16:15:04-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "B"
+    },
+    "review": {
+      "bias1": {
+        "grade": "B",
+        "reason": "The short leg filled the OVN POC at 27417.00 and cleanly hit the OVN VAL target for +1.70R, while the read correctly identified the rotational balance inside value.",
+        "wanted": "A rotational move between value extremes as price operated inside the overnight range and London value.",
+        "happened": "Price opened inside value, probed higher toward the value area high before accepting the short trigger at the OVN POC and delivering directly to OVN VAL.",
+        "model_called": "rotational_balance",
+        "model_actual": "rotational_balance",
+        "model_correct": true
+      },
+      "read": {
+        "grade": "A",
+        "reason": "Correctly diagnosed the two-sided night, the migration of value lower, and the rotational boundaries that successfully contained the RTH session."
+      },
+      "day": {
+        "grade": "B",
+        "shape": "two-sided range",
+        "reason": "A clean rotational session that respected the overnight value area extremes, holding between 27239.00 and 27553.00."
+      },
+      "keep": [
+        "Using the OVN POC as the dividing line for the two-sided plan when trapped inside value.",
+        "Recognizing that price operating within the previous session's value warrants a rotational playbook over a directional trend."
+      ],
+      "messages": {
+        "right": [
+          "09:22 ET The morning brief correctly set the no-trade zone between 27,417.00 and 27,473.00, avoiding chop until the short trigger fired.",
+          "09:26 ET Bias 1 levels map correctly identified the OVN POC at 27,417 as the primary intraday magnet."
+        ],
+        "wrong": [
+          "02:45 ET London read called a LONG based on the Asia low sweep, but London failed to sustain higher prices before the NY open."
+        ]
+      },
+      "lessons": [
+        "When value migrates lower overnight inside a balanced regime, prioritize the short side of the value area over counter-trend long attempts.",
+        "Strictly respect the no-trade zone between value boundaries until an auction acceptance or rejection confirms the extension."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read evaluated the two-sided, leaning-lower profile from the overnight session, noting that price was trading inside London value and the previous session's range. It established a rotational framework, treating the OVN POC (27,417.00) and PD VAH (27,473.00) as the boundaries of a no-trade zone, looking for acceptance below value to trigger the short leg toward OVN VAL (27,322.00) and the overnight low, or a breakout above to target the settlement.\n\n## What actually happened\nAfter a pre-market session that probed up to 27,509.75, the market opened RTH at 27,382.00, squeezed up to test the upper boundary of value at 27,553.00 (09:55), and then rotated sharply lower. The short leg triggered precisely at the 27,417.00 OVN POC at 09:30, descending into the lower distribution and finding a low at 27,239.00 (10:25) before staging a robust lunch and afternoon recovery back to 27,480.75, ultimately closing the session at 27,415.75 near the middle of the day's range.\n\n## How it went\nThe read was excellent. By recognizing that price was trapped inside overlapping value areas following an overnight distribution down, the plan avoided chasing the early pre-market highs. The short trigger at the OVN POC captured the rotation back toward the lower value extreme, cleanly delivering +1.70R to the OVN VAL target before the market found responsive buyers and completed the balanced profile.\n\n## The day as a whole\nThe session took the shape of a classic two-sided rotational balance day. Rather than trending in one direction, it auctioned through the entire pre-market and overnight range, sweeping both extremes before closing right back where value historically resided. Bias 1 outperformed Bias 2 by sticking strictly to the rotational value framework rather than forcing a directional bias in a balanced monthly regime.\n\n## The posts today\nThe morning brief at 09:22 ET (`[09:22 #\u2600\ufe0f\u2502morning-brief]`) correctly isolated the value waist and established the precise 27,417.00 short trigger. In contrast, the London read at 02:45 ET (`[02:45 #\ud83c\uddec\ud83c\udde7\u2502london-room]`) anticipated a sustained London long off the Asia low sweep, which directly contradicted the broader overnight value migration that Bias 1 successfully traded against later in the morning.\n\n## What to do differently\n1. Maintain strict adherence to the value area boundaries when the profile opens inside prior value.\n2. Ensure London session biases are filtered through the lens of overnight value migration before execution.",
+    "trade_11": {
+      "date": "2026-12-02",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 27417.0,
+      "at": "09:30",
+      "r": 1.7,
+      "mfe_r": 1.94,
+      "mae_r": 0.75,
+      "label": "\u2705 the plan worked",
+      "stop": 27473.0,
+      "target": 27322.0,
+      "risk_pts": 56.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "PD VAH",
+      "points": 94.7,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 189.4,
+          "net": 187.9
+        },
+        "5 MNQ": {
+          "gross": 947.0,
+          "net": 939.5
+        },
+        "1 NQ": {
+          "gross": 1894.0,
+          "net": 1889.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-02",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 27417.0,
+      "at": "09:30",
+      "r": 1.7,
+      "mfe_r": 1.94,
+      "mae_r": 0.75,
+      "label": "\u2705 the plan worked",
+      "stop": 27473.0,
+      "target": 27322.0,
+      "risk_pts": 56.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "PD VAH",
+      "points": 94.7,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 189.4,
+          "net": 187.9
+        },
+        "5 MNQ": {
+          "gross": 947.0,
+          "net": 939.5
+        },
+        "1 NQ": {
+          "gross": 1894.0,
+          "net": 1889.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-02",
+      "bars": 194,
+      "premarket": {
+        "open": 27305.75,
+        "high": 27509.75,
+        "low": 27243.25,
+        "close": 27382.5,
+        "at_high": "08:40",
+        "at_low": "05:20"
+      },
+      "am": {
+        "open": 27382.0,
+        "high": 27553.0,
+        "low": 27239.0,
+        "close": 27384.5,
+        "at_high": "09:55",
+        "at_low": "10:25"
+      },
+      "lunch": {
+        "open": 27385.0,
+        "high": 27541.0,
+        "low": 27309.0,
+        "close": 27480.75,
+        "at_high": "12:55",
+        "at_low": "11:25"
+      },
+      "pm": {
+        "open": 27481.0,
+        "high": 27539.0,
+        "low": 27406.75,
+        "close": 27415.75,
+        "at_high": "15:10",
+        "at_low": "15:55"
+      },
+      "rth": {
+        "open": 27382.0,
+        "high": 27553.0,
+        "low": 27239.0,
+        "close": 27415.75,
+        "at_high": "09:55",
+        "at_low": "10:25",
+        "net": 33.75,
+        "shape": "two-sided",
+        "close_in_range_pct": 56.3
+      }
+    },
+    "called": {
+      "htf_bias": null,
+      "model": null
+    }
   }
 }
