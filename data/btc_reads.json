@@ -1,12 +1,18 @@
 {
-  "asof": "2026-12-01 18:10 ET",
+  "asof": "2026-12-02 18:10 ET",
   "venue": "Binance USD-M perpetual (BTCUSDT)",
   "method": "The day runs 18:00\u219218:00 New York. Levels are the prior day's range and value area, plus Asia+London (18:00\u219209:30). The read is graded at 18:00 against the move from the read price.",
   "record": {
-    "graded": 49,
-    "correct": 31,
-    "hit_rate": 63.3,
+    "graded": 50,
+    "correct": 32,
+    "hit_rate": 64.0,
     "by_bias": {
+      "SHORT": {
+        "n": 16,
+        "correct": 13,
+        "hit_rate": 81.2,
+        "avg_move_pct": 1.43
+      },
       "LONG": {
         "n": 13,
         "correct": 4,
@@ -18,39 +24,96 @@
         "correct": 15,
         "hit_rate": 71.4,
         "avg_move_pct": 0.87
-      },
-      "SHORT": {
-        "n": 15,
-        "correct": 12,
-        "hit_rate": 80.0,
-        "avg_move_pct": 1.43
       }
     },
     "sims": {
       "bias": {
-        "trades": 28,
+        "trades": 29,
         "no_trade": 21,
-        "wins": 10,
-        "record": "10\u201318",
-        "total_r": 12.42,
-        "avg_r": 0.44,
-        "usd_per_coin": 1674.5,
-        "avg_pct": 0.07
+        "wins": 11,
+        "record": "11\u201318",
+        "total_r": 14.67,
+        "avg_r": 0.51,
+        "usd_per_coin": 2004.0,
+        "avg_pct": 0.08
       },
       "plan": {
-        "trades": 49,
+        "trades": 50,
         "no_trade": 0,
-        "wins": 32,
-        "record": "32\u201317",
-        "total_r": 0.7,
-        "avg_r": 0.01,
-        "usd_per_coin": 1172.3,
+        "wins": 33,
+        "record": "33\u201317",
+        "total_r": 0.82,
+        "avg_r": 0.02,
+        "usd_per_coin": 1223.1,
         "avg_pct": 0.03
       }
     }
   },
   "sim_note": "bias = take the side at the read price, stop at the nearest level the other way, target the next level along. plan = wait for a trigger to be accepted, then trade it from there. Both are 1 coin, no costs.",
   "reads": [
+    {
+      "date": "2026-12-02",
+      "posted_at": "2026-12-02T08:45:01.644617-05:00",
+      "price": 59891.2,
+      "bias": "SHORT",
+      "location": "below prior value",
+      "note": "Trading -0.53% below yesterday's value area. Acceptance below 60,212 keeps sellers in control; a reclaim of it says the flush was absorbed.",
+      "levels": {
+        "prior_high": 61479.0,
+        "prior_low": 59205.6,
+        "vah": 61112.5,
+        "poc": 60462.5,
+        "val": 60212.5,
+        "ovn_high": 60732.7,
+        "ovn_low": 59475.1,
+        "adr_14": 2619.6,
+        "basis": -19.19
+      },
+      "up_level": 60037.5,
+      "dn_level": 59612.5,
+      "result": {
+        "status": "graded",
+        "bias": "SHORT",
+        "correct": true,
+        "from_price": 59891.2,
+        "close": 59074.4,
+        "move": -816.8,
+        "move_pct": -1.36,
+        "high": 60177.8,
+        "low": 58941.7,
+        "up_pct": 0.48,
+        "down_pct": -1.59,
+        "trigger_first": "down",
+        "trigger_at": "2026-12-02T09:05:00-05:00",
+        "bars": 111,
+        "sim": {
+          "bias": {
+            "side": "short",
+            "entry": 59891.2,
+            "stop": 60037.5,
+            "target": 59561.7,
+            "exit": 59561.7,
+            "why": "target",
+            "usd": 329.5,
+            "pct": 0.55,
+            "r": 2.25,
+            "at": "2026-12-02T09:05:00-05:00"
+          },
+          "plan": {
+            "side": "short",
+            "entry": 59612.5,
+            "stop": 60037.5,
+            "target": 59561.7,
+            "exit": 59561.7,
+            "why": "target",
+            "usd": 50.8,
+            "pct": 0.09,
+            "r": 0.12,
+            "at": "2026-12-02T09:10:00-05:00"
+          }
+        }
+      }
+    },
     {
       "date": "2026-12-01",
       "posted_at": "2026-12-01T08:45:02.071540-05:00",
