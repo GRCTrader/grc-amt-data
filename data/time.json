@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-02 03:17:00 ET",
-  "asof_epoch": 1796199420,
+  "asof": "2026-12-02 03:22:03 ET",
+  "asof_epoch": 1796199723,
   "session_date": "2026-12-02",
   "price": {
-    "NQ": 27342.0,
-    "ES": 7396.25
+    "NQ": 27319.75,
+    "ES": 7395.0
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "London",
       "start": "2026-12-02T00:00:00-05:00",
       "end": "2026-12-02T06:00:00-05:00",
-      "left_sec": 9779,
+      "left_sec": 9476,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -48,7 +48,7 @@
       "span": "block 3 of 4",
       "start": "2026-12-02T03:00:00-05:00",
       "end": "2026-12-02T04:30:00-05:00",
-      "left_sec": 4379,
+      "left_sec": 4076,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -59,7 +59,7 @@
       "span": "22.5 min",
       "start": "2026-12-02T03:00:00-05:00",
       "end": "2026-12-02T03:22:30-05:00",
-      "left_sec": 329,
+      "left_sec": 26,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
@@ -70,7 +70,7 @@
       "span": "5.625 min",
       "start": "2026-12-02T03:16:52.500000-05:00",
       "end": "2026-12-02T03:22:30-05:00",
-      "left_sec": 329,
+      "left_sec": 26,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -97,7 +97,7 @@
       "name": "true day open",
       "at": "2026-12-02T00:00:00-05:00",
       "px": 27323.25,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TSO",
@@ -117,10 +117,11 @@
   "opens_filter": {
     "above": [
       "TWO",
-      "TDO",
       "TSO"
     ],
-    "below": [],
+    "below": [
+      "TDO"
+    ],
     "known": 3,
     "buy_ok": false,
     "sell_ok": true
@@ -140,10 +141,10 @@
         "open": 27481.0,
         "high": 27544.25,
         "low": 27233.75,
-        "close": 27342.0,
+        "close": 27319.75,
         "n": 10,
         "start": "2026-12-01T18:00:00-05:00",
-        "end": "2026-12-02T03:17:00.223034-05:00"
+        "end": "2026-12-02T03:22:03.961133-05:00"
       },
       "sweep": {
         "swept": null,
@@ -178,10 +179,10 @@
         "open": 27323.25,
         "high": 27362.5,
         "low": 27233.75,
-        "close": 27342.0,
+        "close": 27319.75,
         "n": 4,
         "start": "2026-12-02T00:00:00-05:00",
-        "end": "2026-12-02T03:17:00.223034-05:00"
+        "end": "2026-12-02T03:22:03.961133-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -216,10 +217,10 @@
         "open": 27279.5,
         "high": 27360.75,
         "low": 27277.75,
-        "close": 27342.0,
-        "n": 16,
+        "close": 27319.75,
+        "n": 22,
         "start": "2026-12-02T03:00:00-05:00",
-        "end": "2026-12-02T03:17:00.223034-05:00"
+        "end": "2026-12-02T03:22:03.961133-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -254,10 +255,10 @@
         "open": 27279.5,
         "high": 27360.75,
         "low": 27277.75,
-        "close": 27342.0,
-        "n": 16,
+        "close": 27319.75,
+        "n": 22,
         "start": "2026-12-02T03:00:00-05:00",
-        "end": "2026-12-02T03:17:00.223034-05:00"
+        "end": "2026-12-02T03:22:03.961133-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -271,18 +272,18 @@
         "leader": null,
         "filter_ok": null
       },
-      "shape": "X-AMD",
-      "shape_why": "Q1 expanded 2.0x the usual range and closed 75% of the way in one direction - a reversal or continuation, not accumulation",
+      "shape": "AMD-X",
+      "shape_why": "Q1 ranged 2.0x the usual with 48% directional body - it behaved like accumulation",
       "quarter": "Q1",
-      "job": "X - reversal / continuation",
+      "job": "Accumulation",
       "start": "2026-12-02T03:00:00-05:00",
       "end": "2026-12-02T03:22:30-05:00"
     }
   },
   "gb": {
     "on": false,
-    "minute": 17,
-    "next_in_min": 12
+    "minute": 22,
+    "next_in_min": 7
   },
   "checklist": [
     {
@@ -301,13 +302,13 @@
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
       "ok": false,
-      "detail": "no divergence - both markets did the same thing at this seam - no divergence; price is above 3 and below 0 of 3 true opens"
+      "detail": "no divergence - both markets did the same thing at this seam - no divergence; price is above 2 and below 1 of 3 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 12 min"
+      "detail": "next one in 7 min"
     },
     {
       "n": 5,
