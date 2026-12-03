@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-03T06:39",
-  "price": 27141.0,
+  "asof": "2026-12-03T06:54",
+  "price": 27214.0,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -17,24 +17,24 @@
       "context_bias": 1,
       "context_draw": 27553.0,
       "trade_bias": -1,
-      "trade_draw": 27240.0,
+      "trade_draw": 27087.75,
       "aligned": false,
       "in_zone": true,
       "manipulated": true,
-      "confirmed": false,
+      "confirmed": true,
       "confirm": {
-        "state": -1,
-        "swing_high": 27179.0,
-        "swing_low": null,
-        "break_t": "2026-12-03T06:36:00",
-        "broke": 27145.0,
-        "stop": 27251.5
+        "state": 1,
+        "swing_high": null,
+        "swing_low": 27167.25,
+        "break_t": "2026-12-03T06:52:00",
+        "broke": 27202.25,
+        "stop": 27167.25
       },
-      "step": "LOOK",
-      "now": "Look for longs: wait for a 1m close above 27179.00",
+      "step": "GO",
+      "now": "1m confirmed up through 27202.25. Target 27328.50, stop 27167.25",
       "target": 27328.5,
-      "stop": null,
-      "price": 27141.0,
+      "stop": 27167.25,
+      "price": 27214.0,
       "bias_hi": 27274.0,
       "bias_lo": 27087.75
     },
@@ -60,7 +60,7 @@
       "confirm": {
         "state": -1,
         "swing_high": 27274.0,
-        "swing_low": null,
+        "swing_low": 27087.75,
         "break_t": "2026-12-03T06:30:00",
         "broke": 27231.5,
         "stop": 27274.0
@@ -69,7 +69,7 @@
       "now": "The 4H draw 27177.00 is reached - wait for the next 4H candle",
       "target": 27177.0,
       "stop": 27274.0,
-      "price": 27141.0,
+      "price": 27214.0,
       "bias_hi": 27274.0,
       "bias_lo": 27087.75
     },
@@ -104,7 +104,7 @@
       "now": "The Daily draw 27553.00 is reached - wait for the next Daily candle",
       "target": 27553.0,
       "stop": null,
-      "price": 27141.0,
+      "price": 27214.0,
       "bias_hi": 27610.75,
       "bias_lo": 27087.75
     },
@@ -139,7 +139,7 @@
       "now": "Look for shorts: wait for a 1H close below 27193.00",
       "target": 25027.5,
       "stop": null,
-      "price": 27141.0,
+      "price": 27214.0,
       "bias_hi": 27613.25,
       "bias_lo": 26768.25
     }
@@ -202,14 +202,14 @@
     },
     "15m": {
       "bias": -1,
-      "why": "ran the previous high and failed",
-      "draw": 27240.0,
-      "reached": true,
-      "open": 27246.5,
-      "t0": "2026-12-03T06:30:00",
-      "prev_t0": "2026-12-03T06:15:00",
-      "hi": 27251.5,
-      "lo": 27087.75
+      "why": "closed below the previous low",
+      "draw": 27087.75,
+      "reached": false,
+      "open": 27180.0,
+      "t0": "2026-12-03T06:45:00",
+      "prev_t0": "2026-12-03T06:30:00",
+      "hi": 27216.0,
+      "lo": 27167.25
     }
   },
   "po3": {
@@ -234,7 +234,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 3.12,
+      "sd_now": 3.05,
       "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         28354.75,
@@ -267,8 +267,8 @@
         "-4.5": 27508.0,
         "-5": 27575.25
       },
-      "sd_now": 1.77,
-      "read": "expansion running - next -2/-2.5 re-accumulation",
+      "sd_now": 2.31,
+      "read": "in -2/-2.5: re-accumulation, or the end if the draw is here",
       "zone_reacc": [
         27171.75,
         27239.0
@@ -300,7 +300,7 @@
         "-4.5": 27514.75,
         "-5": 27507.0
       },
-      "sd_now": 28.61,
+      "sd_now": 23.9,
       "read": "beyond -4: one-sided delivery - next obvious target",
       "zone_reacc": [
         27553.5,
@@ -333,8 +333,8 @@
         "-4.5": 26831.12,
         "-5": 26760.25
       },
-      "sd_now": 2.31,
-      "read": "in -2/-2.5: re-accumulation, or the end if the draw is here",
+      "sd_now": 1.8,
+      "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27185.5,
         27114.62
@@ -366,8 +366,8 @@
         "-4.5": 27040.25,
         "-5": 27019.0
       },
-      "sd_now": 2.13,
-      "read": "in -2/-2.5: re-accumulation, or the end if the draw is here",
+      "sd_now": 0.41,
+      "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27146.5,
         27125.25
@@ -388,14 +388,14 @@
     }
   ],
   "cvd": {
-    "cvd": 142,
-    "last30_price": -96.5,
-    "last30_cvd": 283,
+    "cvd": -37,
+    "last30_price": -41.75,
+    "last30_cvd": 72,
     "divergence": null
   },
   "qs": {
-    "digits": "124",
-    "class": "other",
+    "digits": "132",
+    "class": "S6",
     "next_s9": "07:24"
   },
   "dictionary": {
@@ -537,5 +537,5 @@
     },
     "open": 0
   },
-  "updated": "2026-12-03T06:40-05:00"
+  "updated": "2026-12-03T06:55-05:00"
 }
