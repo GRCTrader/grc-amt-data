@@ -1581,5 +1581,168 @@
       "htf_bias": null,
       "model": null
     }
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "written_at": "2026-12-03T16:17:52-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "The higher-timeframe read called for a SHORT bias, but price accepted above value, broke the overnight high, and trended straight up for a +282 point expansion day.",
+        "wanted": "Price to reject the NY AM open with passive selling absorption and rotate down toward the London low.",
+        "happened": "Price opened inside value, triggered the long leg at 27,338.00 at 09:35, and continued straight up to a high of 27,792.75.",
+        "model_called": "\u2014",
+        "model_actual": "trend_up",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "The directional bias was completely misaligned with the morning auction delivery, fading strong overnight accumulation and positive delta (+1,403)."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "Trend day up",
+        "reason": "A persistent, clean expansion day that pressed continuously higher through value, the settle, and overnight extremes, closing near the absolute high of the range."
+      },
+      "keep": [
+        "The 09:35 long trigger at the PD POC (27,338.00) captured the opening move, proving that the frozen plan's levels were mechanically precise even when the directional bias failed."
+      ],
+      "messages": {
+        "right": [
+          "03:55 Top-down alert noted SMT at the Asia low (ES took it, NQ failed \u2014 bullish), correctly flagging the underlying structural support before the open."
+        ],
+        "wrong": [
+          "09:20 NY AM brief called for a SHORT bias, selling the sweep of the London high while ignoring the positive overnight delta (+1,403) and the order flow shift."
+        ]
+      },
+      "lessons": [
+        "When overnight delta is heavily positive (+1,403) and price holds above the overnight POC, do not initiate a short bias against the immediate auction flow.",
+        "Respect the pre-open order flow alerts: the 08:51 selling outlier being disrespected signaled an immediate reversal up to VWAP.",
+        "If the counter-trend short bias fails to find passive selling absorption at the open, immediately stand aside rather than holding through a developing trend day up."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read called for a SHORT bias, operating on the premise that price would reject the NY AM open at 27,247.75 through passive selling absorption and rotate down toward the London low (27,207.25) and the NY AM session low (27,158.25). The frozen plan established a no-trade zone between 27,270.00 (PD VAL) and 27,338.00 (PD POC), with a long leg targeting a close beyond the PD POC up to the settle and overnight VAH, and a short leg targeting the PDL and overnight POC on a break below value. The pre-open read explicitly stated that price should not accept and hold above the NY AM open with sustained buying pressure.\n\n## What actually happened\nDuring the pre-market session (04:00\u201309:30 ET), price swept down to an overnight low of 27,012.00 before aggressively reversing, printing strong buying deltas and reclaiming value. At the 09:30 RTH open, price opened at 27,371.5, immediately triggering the long leg at 27,338.00 at 09:35. Rather than pausing or rotating downward, the market established sustained buying pressure, pushing through the settle (27,415.75) and acceptance above the VAH (27,473.0). By 11:00, price reached 27,613.0, hitting the target for a +1.14R gain (+77.02 pts) on the long trigger. The afternoon session continued the relentless expansion, driving to a high of 27,792.75 at 12:50 during the lunch macro, before consolidating and closing near the highs at 27,653.5 (+282.00 net points for the session).\n\n## How it went\nThis was a total directional failure on the higher-timeframe read. While the frozen plan's long trigger at 27,338.00 executed cleanly and captured +1.14R of immediate upside, the overarching 09:20 NY AM bias dictated a short trade off a London high sweep. The market completely ignored the short premise, treating the open as an immediate springboard for a trend day up. The error was not in the execution levels \u2014 the mechanical long trigger worked perfectly \u2014 but in the macro read that attempted to fade an auction exhibiting strong positive delta (+1,403), an overnight POC hold, and an SMT divergence at the Asia low (noted at 03:55). \n\n## The day as a whole\nThursday delivered a textbook trend day up, completely invalidating the morning's bearish thesis. Far from rolling over into the London low, price used the morning open to accumulate and expand continuously upward, pressing through every volume node, value area, and overnight deviation level to close at 67.7% of its daily range (27,653.5). The market spent the lunch hour expanding rather than reversing, proving the afternoon strength predicted by the pre-market order flow. Comparing Bias 1 with Bias 2, both suffered from the same flawed short directional bias, though Bias 1's frozen plan included a long trigger that salvaged a positive return (+1.14R) when price immediately broke above the value area.\n\n## The posts today\n- **Right:** At 03:55, the top-down alert noted *\u201cSMT Asia low: ES took it, NQ failed (bullish)\u201d*, which correctly identified the structural accumulation that underpinned the entire day's rally.\n- **Wrong:** At 09:20, the NY AM room published a rigid **SHORT** bias (*\u201cSell the sweep of London H 27,532.75... Target London L 27,207.25\u201d*), completely contradicting the positive overnight delta (+1,403) and the earlier SMT signal.\n- **Contradiction:** The 03:55 top-down alert flagged bullish SMT at the Asia low, yet the 09:20 morning brief and NY AM read completely discarded this structural clue in favor of chasing a counter-trend short setup.\n\n## What to do differently\n1. **Honor Overnight Delta and Structure:** When the overnight session accumulates positive delta (+1,403) and holds above the overnight POC, treat it as an active accumulation phase rather than a short setup.\n2. **Respect SMT Signals:** When SMT fires at the session low (ES taking liquidity while NQ fails), align the bias with the SMT rather than fading it.\n3. **Execute the Plan's Long Leg Decisively:** When price triggers the plan's long level immediately at the open, trust the mechanical trigger over the narrative bias.",
+    "trade_11": {
+      "date": "2026-12-03",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 27338.0,
+      "at": "09:35",
+      "r": 1.14,
+      "mfe_r": 1.65,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 27270.0,
+      "target": 27415.75,
+      "risk_pts": 68.0,
+      "trigger_name": "PD POC",
+      "stop_name": "PD VAL",
+      "points": 77.02,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 154.04,
+          "net": 152.54
+        },
+        "5 MNQ": {
+          "gross": 770.2,
+          "net": 762.7
+        },
+        "1 NQ": {
+          "gross": 1540.4,
+          "net": 1535.4
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-03",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 27338.0,
+      "at": "09:35",
+      "r": 1.14,
+      "mfe_r": 1.65,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 27270.0,
+      "target": 27415.75,
+      "risk_pts": 68.0,
+      "trigger_name": "PD POC",
+      "stop_name": "PD VAL",
+      "points": 77.02,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 154.04,
+          "net": 152.54
+        },
+        "5 MNQ": {
+          "gross": 770.2,
+          "net": 762.7
+        },
+        "1 NQ": {
+          "gross": 1540.4,
+          "net": 1535.4
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-03",
+      "bars": 194,
+      "premarket": {
+        "open": 27342.25,
+        "high": 27444.75,
+        "low": 27012.0,
+        "close": 27301.25,
+        "at_high": "04:10",
+        "at_low": "07:45"
+      },
+      "am": {
+        "open": 27371.5,
+        "high": 27635.0,
+        "low": 27361.75,
+        "close": 27613.0,
+        "at_high": "10:55",
+        "at_low": "09:35"
+      },
+      "lunch": {
+        "open": 27612.5,
+        "high": 27792.75,
+        "low": 27598.0,
+        "close": 27636.5,
+        "at_high": "12:50",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 27637.25,
+        "high": 27681.75,
+        "low": 27542.5,
+        "close": 27653.5,
+        "at_high": "15:10",
+        "at_low": "14:45"
+      },
+      "rth": {
+        "open": 27371.5,
+        "high": 27792.75,
+        "low": 27361.75,
+        "close": 27653.5,
+        "at_high": "12:50",
+        "at_low": "09:35",
+        "net": 282.0,
+        "shape": "trend up",
+        "close_in_range_pct": 67.7
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
