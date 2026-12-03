@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-03 10:20 ET",
+  "asof": "2026-12-03 10:39 ET",
   "models": [
     {
       "model": "pdhl",
@@ -8,32 +8,32 @@
       "tally": {
         "market": {
           "mode": "market",
-          "posted": 7,
-          "taken": 7,
+          "posted": 8,
+          "taken": 8,
           "no_trade": 0,
           "wins": 4,
-          "losses": 3,
-          "win_rate": 57.1,
-          "pts": 104.75,
-          "nq_usd": 2095.0,
-          "mnq_usd": 209.5,
-          "avg_pts": 14.96,
+          "losses": 4,
+          "win_rate": 50.0,
+          "pts": 61.25,
+          "nq_usd": 1225.0,
+          "mnq_usd": 122.5,
+          "avg_pts": 7.66,
           "best_pts": 72.25,
-          "worst_pts": -35.0,
-          "profit_factor": 2.61
+          "worst_pts": -43.5,
+          "profit_factor": 1.56
         },
         "retest": {
           "mode": "retest",
-          "posted": 7,
-          "taken": 4,
+          "posted": 8,
+          "taken": 5,
           "no_trade": 3,
           "wins": 0,
-          "losses": 4,
+          "losses": 5,
           "win_rate": 0.0,
-          "pts": -33.75,
-          "nq_usd": -675.0,
-          "mnq_usd": -67.5,
-          "avg_pts": -8.44,
+          "pts": -37.25,
+          "nq_usd": -745.0,
+          "mnq_usd": -74.5,
+          "avg_pts": -7.45,
           "best_pts": -2.5,
           "worst_pts": -13.75,
           "profit_factor": 0.0
@@ -42,7 +42,7 @@
       "setups": [
         {
           "level_key": "pdh",
-          "sim_version": null,
+          "sim_version": 4,
           "id": 14,
           "date": "2026-12-03",
           "posted_at": "2026-12-03T10:20:08.766984-05:00",
@@ -61,8 +61,232 @@
             "opposite previous-day extreme 27,239.00"
           ],
           "context": null,
-          "graded": false,
-          "result": null
+          "graded": true,
+          "result": {
+            "market": {
+              "status": "stop",
+              "side": "short",
+              "entry_mode": "market",
+              "entry": 27513.0,
+              "stop": 27556.5,
+              "targets": [
+                27431.25,
+                27239.0
+              ],
+              "targets_hit": [],
+              "notes": [],
+              "pts": -43.5,
+              "nq_usd": -870.0,
+              "mnq_usd": -87.0,
+              "mae_pts": 70.5,
+              "mfe_pts": 66.25,
+              "r_multiple": -1.0,
+              "risk_pts": 43.5,
+              "alert_px": 27523.5,
+              "targets_void": [],
+              "window_end": "2026-12-03 17:00:00-05:00",
+              "exit": 27556.5,
+              "exit_at": "2026-12-03 10:31:00-05:00"
+            },
+            "retest": {
+              "status": "stop",
+              "side": "short",
+              "entry_mode": "retest",
+              "entry": 27553.0,
+              "stop": 27556.5,
+              "targets": [
+                27431.25,
+                27239.0
+              ],
+              "targets_hit": [],
+              "notes": [],
+              "pts": -3.5,
+              "nq_usd": -70.0,
+              "mnq_usd": -7.0,
+              "mae_pts": 30.5,
+              "mfe_pts": 16.25,
+              "r_multiple": -1.0,
+              "risk_pts": 3.5,
+              "targets_void": [],
+              "window_end": "2026-12-03 17:00:00-05:00",
+              "fill_at": "2026-12-03 10:31:00-05:00",
+              "exit": 27556.5,
+              "exit_at": "2026-12-03 10:31:00-05:00"
+            },
+            "ladder": {
+              "market": {
+                "status": "stopped",
+                "entry_mode": "market",
+                "side": "short",
+                "entry": 27513.0,
+                "stop": 27556.5,
+                "step": 81.75,
+                "step_src": "T1",
+                "tps": [
+                  27431.25,
+                  27349.5,
+                  27267.75
+                ],
+                "legs": [
+                  3,
+                  3,
+                  2,
+                  2
+                ],
+                "reached": [
+                  false,
+                  false,
+                  false
+                ],
+                "reached_at": [
+                  null,
+                  null,
+                  null
+                ],
+                "mfe_px": 27446.75,
+                "mfe_pts": 66.25,
+                "mfe_steps": 0.81,
+                "mfe_at": "2026-12-03 10:24:00-05:00",
+                "mfe_r": 1.52,
+                "risk_pts": 43.5,
+                "nq": {
+                  "contracts": 1,
+                  "exit": 27556.5,
+                  "how": "stop",
+                  "pts": -43.5,
+                  "usd": -870.0
+                },
+                "mnq": {
+                  "contracts": 10,
+                  "legs": [
+                    {
+                      "n": 3,
+                      "leg": "TP1",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -43.5,
+                      "usd": -261.0
+                    },
+                    {
+                      "n": 3,
+                      "leg": "TP2",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -43.5,
+                      "usd": -261.0
+                    },
+                    {
+                      "n": 2,
+                      "leg": "TP3",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -43.5,
+                      "usd": -174.0
+                    },
+                    {
+                      "n": 2,
+                      "leg": "runner",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -43.5,
+                      "usd": -174.0
+                    }
+                  ],
+                  "usd": -870.0,
+                  "pts_avg": -43.5
+                },
+                "notes": [],
+                "alert_px": 27523.5,
+                "fill_at": "2026-12-03 10:21:00-05:00",
+                "exit_at": "2026-12-03 10:31:00-05:00"
+              },
+              "retest": {
+                "status": "stopped",
+                "entry_mode": "retest",
+                "side": "short",
+                "entry": 27553.0,
+                "stop": 27556.5,
+                "step": 121.75,
+                "step_src": "T1",
+                "tps": [
+                  27431.25,
+                  27309.5,
+                  27187.75
+                ],
+                "legs": [
+                  3,
+                  3,
+                  2,
+                  2
+                ],
+                "reached": [
+                  false,
+                  false,
+                  false
+                ],
+                "reached_at": [
+                  null,
+                  null,
+                  null
+                ],
+                "mfe_px": 27553.0,
+                "mfe_pts": -0.0,
+                "mfe_steps": -0.0,
+                "mfe_at": "2026-12-03 10:31:00-05:00",
+                "mfe_r": -0.0,
+                "risk_pts": 3.5,
+                "nq": {
+                  "contracts": 1,
+                  "exit": 27556.5,
+                  "how": "stop",
+                  "pts": -3.5,
+                  "usd": -70.0
+                },
+                "mnq": {
+                  "contracts": 10,
+                  "legs": [
+                    {
+                      "n": 3,
+                      "leg": "TP1",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -3.5,
+                      "usd": -21.0
+                    },
+                    {
+                      "n": 3,
+                      "leg": "TP2",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -3.5,
+                      "usd": -21.0
+                    },
+                    {
+                      "n": 2,
+                      "leg": "TP3",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -3.5,
+                      "usd": -14.0
+                    },
+                    {
+                      "n": 2,
+                      "leg": "runner",
+                      "exit": 27556.5,
+                      "how": "stop",
+                      "pts": -3.5,
+                      "usd": -14.0
+                    }
+                  ],
+                  "usd": -70.0,
+                  "pts_avg": -3.5
+                },
+                "notes": [],
+                "fill_at": "2026-12-03 10:31:00-05:00",
+                "exit_at": "2026-12-03 10:31:00-05:00"
+              }
+            }
+          }
         },
         {
           "level_key": "pdl",
