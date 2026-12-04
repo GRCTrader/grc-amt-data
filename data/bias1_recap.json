@@ -1744,5 +1744,171 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "written_at": "2026-12-04T16:15:51-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "A",
+        "reason": "The SHORT plan triggered at 09:45 below 27134.0 and delivered +1.13R (+84.25 pts) to target as market expanded into a trend down day.",
+        "wanted": "Price to sweep upper liquidity at 27,333.00 with seller absorption before expanding downward toward 27,193.00 and lower.",
+        "happened": "08:30 NFP news swept 27,333.00 exactly, 09:30 RTH opened at 27,176.75, popped to 27,306.75, and displaced down to 26,883.00 by 10:05.",
+        "model_called": "B",
+        "model_actual": "trend_down",
+        "model_correct": true,
+        "model_said": "A"
+      },
+      "read": {
+        "grade": "A",
+        "reason": "The pre-open read accurately identified seller absorption at 27,333.00 as the catalyst for a downward expansion."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend_down",
+        "reason": "Price accepted below prior VAL 27,350.00 and closed near the session low at 26,924.25 (-252.50 pts)."
+      },
+      "keep": [
+        "Identifying exact pre-market liquidity draws (27,333.00) for high-impact news sweeps.",
+        "Anchoring frozen breakout triggers beyond key volume nodes (OVN POC 27,134.0) to avoid opening whipsaws."
+      ],
+      "messages": {
+        "right": [
+          "08:45 NFP historical post noted 80% 60-min follow-through probability",
+          "09:00 Sigma alert hit +6.62R target on \u03c3 HV SHORT at 27,118.00"
+        ],
+        "wrong": [
+          "02:45 London room read called LONG bias which failed as London trended lower",
+          "04:31 London watch flagged a SHORT confirmation at Midnight Open as against the LONG read"
+        ]
+      },
+      "lessons": [
+        "Treat 08:30 NFP sweeps of exact pre-open draw targets as institutional distribution into news liquidity.",
+        "Do not force mean-reversion long setups when price opens at a deep gap below settlement on NFP Fridays.",
+        "Maintain trigger placement below overnight POC for clean continuation entries on high-volatility days."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe pre-open read framing hinged on HTF premium context (57% of the previous month range) paired with a 414.25-point discount gap relative to Thursday's 27,652.75 settlement. It established a rotational/neutral stance seeking two specific executions around key pools: an expansion upward to sweep the 27,333.00 NY AM high (with expected seller absorption at upper wick CE 27,266.25) to trigger shorts back toward 27,193.00, or a sweep of 27,207.25 / 27,193.00 with buyer absorption for longs toward 27,318.25. The frozen 09:16 plan set a two-sided breakout threshold outside a 161.25-point no-trade zone: LONG on a 5-minute close above PDL 27,295.25 targeting 27,350.00 / 27,508.00, and SHORT on a 5-minute close below OVN POC 27,134.00 targeting 27,049.00 (OVN VAL) and 27,012.00 (PD Globex L).\n\n## What actually happened\nDuring pre-market, the 08:30 ET Non-Farm Employment Change release (-6K miss) generated an immediate spike into the pre-open target at 27,333.00 to the tick. Institutional sellers met the move instantly: at 08:32 ET, aggressive selling prints (-458 delta at VWAP 27,238.00) capped the advance. At 09:30 ET, RTH opened at 27,176.75, made a brief 3-minute push to 27,306.75, and then began a severe displacement lower. At 09:45 ET, a 5-minute candle closed below 27,134.00 (OVN POC), triggering the frozen SHORT plan with a 75-point cap stop at 27,209.00. Price delivered low-resistance liquidity runs straight through the target levels, reaching 26,883.00 by 10:05 ET (+1.13R / +84.25 pts to plan target). A 11:30 lunch macro retracement pulled back to 27,172.25 (11:55 ET) before NY PM order flow resumed the trend down, printing a session low of 26,818.75 at 15:25 ET and closing at 26,924.25 (-252.50 pts).\n\n## How it went\nThe pre-open read was structurally accurate. It pinpointed 27,333.00 as the critical liquidity draw where smart money would distribute short into news-driven breakout traders (Vol 2 Class 1; NFP Protocol V79/V80). The predicted day-model (Scenario B / trend down) delivered as expected. Execution on the frozen plan was disciplined: by placing the SHORT trigger below OVN POC (27,134.00), the strategy avoided getting chopped inside the 09:30\u201309:40 opening noise and entered precisely as CSD momentum confirmed the breakdown.\n\n## The day as a whole\nThe session delivered a textbook NFP Trend Down / Sell-Off Day (Vol 1 Class 4; V52). Following the 09:30\u201310:05 ET initial expansion to 26,883.00, the market offered a classic 11:30 Lunch Macro Retracement (Vol 4 Class 4 / D16) back into the discount upper quadrant of the morning leg (27,172.25) before PM distribution drove price to new lows (26,818.75). Both Bias 1 and Bias 2 called for short delivery (Bias 2 called SHORT Plan B), reinforcing the playbook rule to prioritize high-conviction trades when both biases align.\n\n## The posts today\n- **Right:** \n  - `08:45 ET (#\u2600\ufe0f\u2502morning-brief)` Correctly identified that NFP initial 15-minute expansions historically hold through 60 minutes 80% of the time, signaling sustained follow-through.\n  - `09:00 ET (#\ud83d\udccf\u2502sigma-alerts)` Short signal from 27,316.63 hit its 27,118.00 target for +6.62R (+199 pts).\n  - `09:16 ET (#\u2600\ufe0f\u2502morning-brief)` Stat bias post accurately noted London made its low first (03:01 ET), predicting a 98% probability that the London high would be broken before RTH delivery.\n- **Wrong:**\n  - `02:45 ET (#\ud83c\uddec\ud83c\udde7\u2502london-room)` London read called a LONG bias, expecting trapped overnight sellers; London instead traded lower from 27,077.50 to 27,055.75.\n  - `05:01 ET (#\ud83c\uddec\ud83c\udde7\u2502london-room)` London recap logged a failed read (streak 0).\n- **Contradiction:**\n  - `02:45 ET` London Room established a LONG bias, but at `04:31 ET` the bot issued a SHORT confirmation alert at the Midnight Open (27,087.25), explicitly flagging it as \"against the read (LONG)\".\n\n## What to do differently\n1. **Treat 08:30 NFP sweeps of exact pre-open draw levels as news distribution:** When a pre-market news release drives price directly into an identified upper pool (27,333.00) and displays immediate negative delta (-458), treat it as institutional order pairing rather than a bullish breakout.\n2. **Do not fight deep settlement discount gaps with mean-reversion long reads:** When opening at a >400-point discount gap under heavy NFP news, respect HTF order flow rather than expecting early morning gap fills.\n3. **Anchor breakout triggers behind major volume nodes:** Retain the habit of placing plan entry triggers beyond key overnight structural levels (OVN POC 27,134.00) to ensure RTH displacement is locked in before entering.",
+    "trade_11": {
+      "date": "2026-12-04",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 27134.0,
+      "at": "09:45",
+      "r": 1.13,
+      "mfe_r": 1.76,
+      "mae_r": 0.72,
+      "label": "\u2705 the plan worked",
+      "stop": 27209.0,
+      "target": 27049.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 84.25,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 168.5,
+          "net": 167.0
+        },
+        "5 MNQ": {
+          "gross": 842.5,
+          "net": 835.0
+        },
+        "1 NQ": {
+          "gross": 1685.0,
+          "net": 1680.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-04",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 27134.0,
+      "at": "09:45",
+      "r": 1.13,
+      "mfe_r": 1.76,
+      "mae_r": 0.72,
+      "label": "\u2705 the plan worked",
+      "stop": 27209.0,
+      "target": 27049.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 84.25,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 168.5,
+          "net": 167.0
+        },
+        "5 MNQ": {
+          "gross": 842.5,
+          "net": 835.0
+        },
+        "1 NQ": {
+          "gross": 1685.0,
+          "net": 1680.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-04",
+      "bars": 194,
+      "premarket": {
+        "open": 27049.0,
+        "high": 27333.0,
+        "low": 27027.75,
+        "close": 27177.25,
+        "at_high": "08:30",
+        "at_low": "04:50"
+      },
+      "am": {
+        "open": 27176.75,
+        "high": 27306.75,
+        "low": 26883.0,
+        "close": 26942.25,
+        "at_high": "09:30",
+        "at_low": "10:05"
+      },
+      "lunch": {
+        "open": 26943.25,
+        "high": 27172.25,
+        "low": 26880.25,
+        "close": 26976.0,
+        "at_high": "11:55",
+        "at_low": "13:05"
+      },
+      "pm": {
+        "open": 26974.75,
+        "high": 27068.0,
+        "low": 26818.75,
+        "close": 26924.25,
+        "at_high": "14:35",
+        "at_low": "15:25"
+      },
+      "rth": {
+        "open": 27176.75,
+        "high": 27306.75,
+        "low": 26818.75,
+        "close": 26924.25,
+        "at_high": "09:30",
+        "at_low": "15:25",
+        "net": -252.5,
+        "shape": "trend down",
+        "close_in_range_pct": 21.6
+      }
+    },
+    "called": {
+      "htf_bias": "NEUTRAL",
+      "model": null
+    }
   }
 }
