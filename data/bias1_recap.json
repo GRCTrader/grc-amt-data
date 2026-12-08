@@ -2075,5 +2075,168 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "written_at": "2026-12-08T16:15:11-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "B",
+      "day": "C"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The long leg triggered at 09:35 and reached T1 for +0.71R (+31.45 pts), but the predicted day-model missed the actual mean-reversion profile.",
+        "wanted": "An immediate upside rotation toward prior-day high 26,679.00 with intermediate objective at today's NY AM KZ high 26,637.25.",
+        "happened": "Price opened at 26,574.5, ran up to 26,821.5 at 09:50, dropped to 26,495.0 at 10:40, and mean-reverted back to the POC 26,523.",
+        "model_called": "B",
+        "model_actual": "mean_reversion",
+        "model_correct": false,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "B",
+        "reason": "The neutral bias and the long trigger above 26,647.00 OVN POC caught the initial push, but failed to anticipate the aggressive range expansion and subsequent reversal."
+      },
+      "day": {
+        "grade": "C",
+        "shape": "two-sided range",
+        "reason": "Price swept the overnight lows, expanded aggressively higher to 26,821.5 by 09:50, collapsed to 26,482.0 during lunch, and rallied back into the afternoon."
+      },
+      "keep": [
+        "Using the OVN POC 26,647.00 as the long trigger captured the opening expansion cleanly.",
+        "Recognizing the SMT at the 09:15 15m swing low correctly flagged accumulation."
+      ],
+      "messages": {
+        "right": [
+          "05:05 \u00b7 Top-down identified NQ taking the London low while ES failed, flagging SMT bullish confirmation."
+        ],
+        "wrong": [
+          "09:16 \u00b7 Morning brief stated a 56% probability of closing above the 09:30 open, while price ultimately mean-reverted downward through the morning."
+        ]
+      },
+      "lessons": [
+        "When a morning read sees an SMT and overlapping value, take partials at T1 before lunch macro volatility reverses the move.",
+        "Respect the no-trade zone between 26,602.0 and 26,647.0 rather than forcing entries during early auction discovery."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read defined the regime as Monthly Balance with Weekly and Daily OTF Down, carrying a **NEUTRAL** bias. Price operated in the discount of the previous month (41%) and previous day (31%) ranges. The plan wanted an immediate upside rotation toward prior-day high 26,679.00 with an intermediate objective at today's NY AM KZ high 26,637.25, or a downside expansion through overnight London low 26,585.00. The frozen plan set a long trigger on a close beyond 26,647.00 OVN POC with a stop at 26,602.00 PD VAH, targeting 26,679.00 PDH and 26,731.00 OVN VAH.\n\n## What actually happened\nPre-market price drifted down from an early high of 26,742.5 at 04:05 to a low of 26,567.75 at 09:00. At 09:30 RTH open, price opened at 26,574.5, briefly probing lower before the long trigger at 26,647.00 filled at 09:35. Price expanded rapidly to a session high of 26,821.5 at 09:50 (reaching MFE 1.29R), before reversing sharply through the morning killzone to hit a low of 26,495.0 at 10:40 and a session low of 26,482.0 at 11:00. During the lunch macro, price retraced upward, reaching 26,730.25 by 13:10, and spent the NY PM session drifting between 26,634.25 and 26,758.25, closing at 26,716.0.\n\n## How it went\nThe read was partially correct in its directional mechanics: the long trigger at 26,647.00 executed at 09:35 and immediately delivered +0.71R (+31.45 pts) toward T1 (26,679.00 PDH, achieving 1.29R MFE). However, the predicted day-model missed the violent two-sided mean-reversion profile. While the trade captured the opening auction push as outlined by the Playbook 1 consolidation and opening price rules, the failure to lock full partials before 11:00 exposed the position to the steep ~300-point morning markdown that followed the 09:50 high.\n\n## The day as a whole\nThe session delivered a classic two-sided range day. After sweeping liquidity below the overnight range and flashing SMT at 09:15 against ES, NQ exploded upward into the 09:50 high before suffering a severe rejection during the late morning killzone down to 26,482.0. The afternoon session recovered entirely, completing a balanced mean-reversion auction back toward 26,716.0 (68.9% up the daily range). Compared to Bias 2 (which had no graded record), Bias 1 successfully triggered its long leg and captured positive R before the reversal, proving the value of the opening auction levels.\n\n## The posts today\nAt 05:05, the top-down channel correctly flagged SMT at the London low (NQ taking it while ES failed), providing bullish structural confirmation per Playbook 1 D12. Conversely, the 09:16 morning brief's statistical lean toward closing above the 09:30 open misjudged the magnitude of the subsequent 10:40 morning flush. \n\n## What to do differently\n1. Enforce strict pre-lunch partials: adhere to the rule to flatten or take maximum partials before the 11:00\u201311:30 lunch window when dealing with high-volatility expansion days.\n2. Monitor SMT divergences against ES not just for entry confirmation, but as a warning sign for exhaustion when price reaches standard deviation extensions near 09:50.",
+    "trade_11": {
+      "date": "2026-12-08",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 26647.0,
+      "at": "09:35",
+      "r": 0.71,
+      "mfe_r": 1.29,
+      "mae_r": 0.83,
+      "label": "\u2705 the plan worked",
+      "stop": 26602.0,
+      "target": 26679.0,
+      "risk_pts": 45.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "PD VAH",
+      "points": 31.45,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 62.9,
+          "net": 61.4
+        },
+        "5 MNQ": {
+          "gross": 314.5,
+          "net": 307.0
+        },
+        "1 NQ": {
+          "gross": 629.0,
+          "net": 624.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-08",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 26647.0,
+      "at": "09:35",
+      "r": 0.71,
+      "mfe_r": 1.29,
+      "mae_r": 0.83,
+      "label": "\u2705 the plan worked",
+      "stop": 26602.0,
+      "target": 26679.0,
+      "risk_pts": 45.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "PD VAH",
+      "points": 31.45,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 62.9,
+          "net": 61.4
+        },
+        "5 MNQ": {
+          "gross": 314.5,
+          "net": 307.0
+        },
+        "1 NQ": {
+          "gross": 629.0,
+          "net": 624.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-08",
+      "bars": 194,
+      "premarket": {
+        "open": 26681.75,
+        "high": 26742.5,
+        "low": 26567.75,
+        "close": 26573.75,
+        "at_high": "04:05",
+        "at_low": "09:00"
+      },
+      "am": {
+        "open": 26574.5,
+        "high": 26821.5,
+        "low": 26495.0,
+        "close": 26515.75,
+        "at_high": "09:50",
+        "at_low": "10:40"
+      },
+      "lunch": {
+        "open": 26515.5,
+        "high": 26730.25,
+        "low": 26482.0,
+        "close": 26664.0,
+        "at_high": "13:10",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 26664.25,
+        "high": 26758.25,
+        "low": 26634.25,
+        "close": 26716.0,
+        "at_high": "15:55",
+        "at_low": "14:35"
+      },
+      "rth": {
+        "open": 26574.5,
+        "high": 26821.5,
+        "low": 26482.0,
+        "close": 26716.0,
+        "at_high": "09:50",
+        "at_low": "11:00",
+        "net": 141.5,
+        "shape": "trend up",
+        "close_in_range_pct": 68.9
+      }
+    },
+    "called": {
+      "htf_bias": "NEUTRAL",
+      "model": null
+    }
   }
 }
