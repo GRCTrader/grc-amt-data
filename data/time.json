@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-09 04:25:55 ET",
-  "asof_epoch": 1796808355,
+  "asof": "2026-12-09 04:28:32 ET",
+  "asof_epoch": 1796808512,
   "session_date": "2026-12-09",
   "price": {
-    "NQ": 26440.0,
-    "ES": 7219.25
+    "NQ": 26416.0,
+    "ES": 7214.75
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "London",
       "start": "2026-12-09T00:00:00-05:00",
       "end": "2026-12-09T06:00:00-05:00",
-      "left_sec": 5644,
+      "left_sec": 5487,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -48,7 +48,7 @@
       "span": "block 3 of 4",
       "start": "2026-12-09T03:00:00-05:00",
       "end": "2026-12-09T04:30:00-05:00",
-      "left_sec": 244,
+      "left_sec": 87,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -59,7 +59,7 @@
       "span": "22.5 min",
       "start": "2026-12-09T04:07:30-05:00",
       "end": "2026-12-09T04:30:00-05:00",
-      "left_sec": 244,
+      "left_sec": 87,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -70,7 +70,7 @@
       "span": "5.625 min",
       "start": "2026-12-09T04:24:22.500000-05:00",
       "end": "2026-12-09T04:30:00-05:00",
-      "left_sec": 244,
+      "left_sec": 87,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -82,7 +82,7 @@
       "code": "TMO",
       "name": "true month open",
       "at": "2026-12-06T18:00:00-05:00",
-      "px": 26951.25,
+      "px": 26938.0,
       "side": "below"
     },
     {
@@ -97,14 +97,14 @@
       "name": "true day open",
       "at": "2026-12-09T00:00:00-05:00",
       "px": 26435.0,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TSO",
       "name": "true session open",
       "at": "2026-12-09T01:30:00-05:00",
       "px": 26439.5,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TMSO",
@@ -115,18 +115,17 @@
     }
   ],
   "opens_filter": {
-    "above": [
-      "TDO",
-      "TSO"
-    ],
+    "above": [],
     "below": [
       "TMO",
       "TWO",
+      "TDO",
+      "TSO",
       "TMSO"
     ],
     "known": 5,
     "buy_ok": true,
-    "sell_ok": true
+    "sell_ok": false
   },
   "detail": {
     "Weekly": {
@@ -143,10 +142,10 @@
         "open": 26692.75,
         "high": 26692.75,
         "low": 26385.75,
-        "close": 26440.0,
+        "close": 26416.0,
         "n": 11,
         "start": "2026-12-08T18:00:00-05:00",
-        "end": "2026-12-09T04:25:55.678280-05:00"
+        "end": "2026-12-09T04:28:32.333307-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -181,10 +180,10 @@
         "open": 26435.0,
         "high": 26528.0,
         "low": 26385.75,
-        "close": 26440.0,
+        "close": 26416.0,
         "n": 5,
         "start": "2026-12-09T00:00:00-05:00",
-        "end": "2026-12-09T04:25:55.678280-05:00"
+        "end": "2026-12-09T04:28:32.333307-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -218,11 +217,11 @@
       "cur": {
         "open": 26505.5,
         "high": 26519.0,
-        "low": 26438.0,
-        "close": 26440.0,
-        "n": 85,
+        "low": 26413.25,
+        "close": 26416.0,
+        "n": 88,
         "start": "2026-12-09T03:00:00-05:00",
-        "end": "2026-12-09T04:25:55.678280-05:00"
+        "end": "2026-12-09T04:28:32.333307-05:00"
       },
       "sweep": {
         "swept": null,
@@ -257,11 +256,11 @@
       "cur": {
         "open": 26510.75,
         "high": 26511.5,
-        "low": 26439.0,
-        "close": 26440.0,
-        "n": 17,
+        "low": 26413.25,
+        "close": 26416.0,
+        "n": 20,
         "start": "2026-12-09T04:07:30-05:00",
-        "end": "2026-12-09T04:25:55.678280-05:00"
+        "end": "2026-12-09T04:28:32.333307-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -285,8 +284,8 @@
   },
   "gb": {
     "on": false,
-    "minute": 25,
-    "next_in_min": 4
+    "minute": 28,
+    "next_in_min": 1
   },
   "checklist": [
     {
@@ -305,13 +304,13 @@
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
       "ok": false,
-      "detail": "bearish - ES took the previous quarter high, NQ did not; he wants BOTH above this quarter's open for a short; price is above 2 and below 3 of 5 true opens"
+      "detail": "bearish - ES took the previous quarter high, NQ did not; he wants BOTH above this quarter's open for a short; price is above 0 and below 5 of 5 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 4 min"
+      "detail": "next one in 1 min"
     },
     {
       "n": 5,
