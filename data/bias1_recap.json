@@ -2238,5 +2238,170 @@
       "htf_bias": "NEUTRAL",
       "model": null
     }
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "written_at": "2026-12-09T16:15:41-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "B",
+        "reason": "The directional read correctly identified the major bullish expansion to 26,951.25, but the 09:30 open market entry at 26,655.00 was stopped out during initial opening volatility (-1.00R).",
+        "wanted": "A bullish push out of monthly discount (26,574.00) targeting overnight high 26,692.75 and settle 26,719.75.",
+        "happened": "Price opened at 26,587.75, triggered the 26,655.00 long at 09:30, stopped out at 26,607.00, then expanded 360+ points to 26,951.25.",
+        "model_called": "C",
+        "model_actual": "short_covering",
+        "model_correct": false
+      },
+      "read": {
+        "grade": "A",
+        "reason": "The higher-timeframe and session directional read correctly called the massive bullish rotation out of monthly discount back into value."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend day up / short covering expansion",
+        "reason": "The market staged a massive 360-point trend day higher from 26,580.50 to 26,951.25, closing near the absolute high of the session."
+      },
+      "keep": [
+        "London 02:45 read correctly identified the Asia sell-side sweep as an accumulation setup for a bullish RTH rotation.",
+        "Monthly discount positioning (26,574.00) provided the macro anchor for the multi-hundred point upside expansion."
+      ],
+      "messages": {
+        "right": [
+          "00:20 Top-down noted bullish SMT at the Asia low (NQ took low, ES failed).",
+          "02:45 London read correctly called for a LONG mean-reversion rotation back into the prior day's profile."
+        ],
+        "wrong": [
+          "08:15 15m SMT alert called for short bias distribution right before a 360-point rally.",
+          "09:17 NQ Master Brief Trader Card instructed traders to look for SHORTS at RTH POC 26,727.00/Settle 26,719.75, directly contradicting the 09:16 LONG pre-open bias."
+        ]
+      },
+      "lessons": [
+        "Do not execute execution plan triggers at the exact 09:30 bell; require opening noise to settle or wait for a confirmed CSD past 09:40.",
+        "Do not fade strong HTF discount narrative setups based on LTF bearish SMTs pre-market.",
+        "Ensure the automated Trader Card execution instructions strictly match the 09:16 directional read to prevent contradictory plans."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe pre-open narrative called for a bullish expansion out of monthly discount (26,574.00) and below-value pricing. With price sitting in a 142.50-point discount gap relative to settle (26,716.50), the read sought a long entry on a dip into the NY AM KZ low (26,560.25) while holding bodies above the lower wick CE (26,516.88). The primary draws on liquidity were the NY AM high (26,634.75), Asia/ON high (26,692.75), and previous session settle (26,719.75).\n\n## What actually happened\nPrice opened RTH at 26,587.75, printing an immediate session low of 26,580.50 at 09:30. It spooled aggressively upward, triggering the frozen plan's LONG level at 26,655.00 right at the open. However, 09:30 opening noise whipped back down to 26,606.50, clipping the 26,607.00 stop (-1.00R, MAE 1.55R) before the real expansion took hold. Once clear of the open, the market underwent a relentless short-covering drive, tearing through ON high 26,692.75, settle 26,719.75, and Gamma Flip 26,870.00 to print a high of 26,951.25 at 10:10 ET. RTH closed near the extreme at 26,885.25 (+297.50 pts).\n\n## How it went\nThe higher-timeframe directional read was spot-on: the market delivered a classic Power of Three accumulation-to-distribution drive out of discount. However, the execution plan failed due to poor timing and entry location. Entering a limit/stop-market long at 26,655.00 at the exact 09:30 bell subjected the order to opening spread widening and initial bar wicks, stopping out the position before the 360-point leg unfolded. This was a Right Read / Bad Plan outcome (Grade B).\n\n## The day as a whole\nThe session delivered a textbook Trend Day Up driven by short covering ahead of PM FOMC events. The 09:50\u201310:10 macro window provided the final climax of the AM expansion, driving straight to 26,951.25. After 11:00, price consolidated high in the range, respecting the upper quadrant of the daily expansion. Bias 1 correctly nailed the macro long direction, while Bias 2 also captured the bullish bias.\n\n## The posts today\n- **Right (00:20 ET):** Top-down alert accurately flagged bullish SMT at the Asia low (NQ took 26,385.75, ES failed).\n- **Right (02:45 ET):** London read called for a LONG mean-reversion rotation into overhead liquidity.\n- **Wrong & Contradictory (08:15 ET & 09:00 ET):** Pre-market 15m/30m SMT alerts repeatedly broadcast short distribution bias signals right before a massive bullish trend day.\n- **Wrong & Contradictory (09:17 ET):** The Master Brief Trader Card instructed traders to \"Look for SHORTS on a retest and failure at RTH POC 26727.0\", directly contradicting the 09:16 Pre-Open Brief's LONG read.\n\n## What to do differently\n1. **Never enter at the 09:30 bell:** Do not place order triggers right at 26,655.00 at the open; require price to complete its opening 5-minute bar and print a CSD before entering.\n2. **Align Trader Card with Pre-Open Read:** Fix the generator script so the Trader Card does not output counter-trend SHORT directives when Bias 1 is explicitly LONG.\n3. **Filter LTF SMTs against HTF Discount:** Ignore pre-market bearish SMT alerts when price is trading in deep monthly discount with HTF directional alignment.",
+    "trade_11": {
+      "date": "2026-12-09",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 26655.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 2.46,
+      "mae_r": 1.55,
+      "label": "\u274c the plan was stopped",
+      "stop": 26607.0,
+      "target": 26692.75,
+      "risk_pts": 48.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "PD VAL",
+      "points": -48.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -97.0,
+          "net": -98.5
+        },
+        "5 MNQ": {
+          "gross": -485.0,
+          "net": -492.5
+        },
+        "1 NQ": {
+          "gross": -970.0,
+          "net": -975.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-09",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 26655.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 2.46,
+      "mae_r": 1.55,
+      "label": "\u274c the plan was stopped",
+      "stop": 26607.0,
+      "target": 26692.75,
+      "risk_pts": 48.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "PD VAL",
+      "points": -48.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -97.0,
+          "net": -98.5
+        },
+        "5 MNQ": {
+          "gross": -485.0,
+          "net": -492.5
+        },
+        "1 NQ": {
+          "gross": -970.0,
+          "net": -975.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-09",
+      "bars": 194,
+      "premarket": {
+        "open": 26507.0,
+        "high": 26665.25,
+        "low": 26409.25,
+        "close": 26589.0,
+        "at_high": "09:15",
+        "at_low": "04:25"
+      },
+      "am": {
+        "open": 26587.75,
+        "high": 26951.25,
+        "low": 26580.5,
+        "close": 26864.0,
+        "at_high": "10:10",
+        "at_low": "09:30"
+      },
+      "lunch": {
+        "open": 26864.5,
+        "high": 26918.25,
+        "low": 26721.5,
+        "close": 26780.25,
+        "at_high": "11:10",
+        "at_low": "12:55"
+      },
+      "pm": {
+        "open": 26781.0,
+        "high": 26897.5,
+        "low": 26370.5,
+        "close": 26885.25,
+        "at_high": "15:55",
+        "at_low": "15:20"
+      },
+      "rth": {
+        "open": 26587.75,
+        "high": 26951.25,
+        "low": 26370.5,
+        "close": 26885.25,
+        "at_high": "10:10",
+        "at_low": "15:20",
+        "net": 297.5,
+        "shape": "trend up",
+        "close_in_range_pct": 88.6
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
