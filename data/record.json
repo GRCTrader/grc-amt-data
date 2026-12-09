@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-08T16:58:27-05:00",
+  "generated": "2026-12-09T16:58:28-05:00",
   "summary": {
-    "net": 31672.61,
-    "days": 52,
-    "green": 41,
+    "net": 31876.61,
+    "days": 53,
+    "green": 42,
     "red": 9,
-    "trades": 172,
-    "win_pct": 60.5,
-    "avg_win": 471.56,
+    "trades": 173,
+    "win_pct": 60.7,
+    "avg_win": 469.01,
     "avg_loss": -255.43,
-    "pf": 2.82,
+    "pf": 2.84,
     "best_day": [
       "2026-07-31",
       3200.0
@@ -20,9 +20,9 @@
     ],
     "weekday": {
       "Wed": {
-        "days": 11,
-        "net": 1530.09,
-        "green": 7
+        "days": 12,
+        "net": 1734.09,
+        "green": 8
       },
       "Thu": {
         "days": 12,
@@ -51,8 +51,8 @@
         "net": 248.5
       },
       "Pre-market": {
-        "n": 1,
-        "net": 472.0
+        "n": 2,
+        "net": 676.0
       },
       "NY AM": {
         "n": 33,
@@ -121,8 +121,8 @@
         "net": 1050.0
       },
       "LFF05070315470003": {
-        "n": 31,
-        "net": 2105.0
+        "n": 32,
+        "net": 2309.0
       }
     },
     "equity": [
@@ -333,12 +333,16 @@
       [
         "2026-12-08",
         31672.61
+      ],
+      [
+        "2026-12-09",
+        31876.61
       ]
     ],
     "ny_read": {
       "right": 1,
       "wrong": 2,
-      "n": 6
+      "n": 7
     }
   },
   "days": {
@@ -6047,6 +6051,129 @@
           "trade1.png",
           "trade2.png",
           "trade3.png"
+        ]
+      }
+    },
+    "2026-12-09": {
+      "net": 204.0,
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "trades": [
+        {
+          "acct": "LFF05070315470003",
+          "broker": "lucid",
+          "inst": "MNQ",
+          "qty": 2,
+          "side": "LONG",
+          "entry": 26608.0,
+          "stop": 26579.0,
+          "exit": 26659.5,
+          "pnl": 204.0,
+          "r": 1.78,
+          "res": "win",
+          "in": "09:28",
+          "out": "09:30",
+          "session": "Pre-market",
+          "setup": null,
+          "why": null,
+          "notes": "auto-logged from lucid (MNQZ6) \u00b7 held 2min 32sec \u00b7 $206.00 gross less $2.00 costs \u00b7 first price of the first protective stop \u00b7 target 26,692.25"
+        }
+      ],
+      "reads": {
+        "ny": {
+          "bias": "LONG",
+          "do": "Buy the sweep of London H 26,528.00, not the open. Confirm: SMT vs ES + 1m shift up. Target Asia H 26,692.75.",
+          "inv": 26484.5,
+          "draw": 26692.75,
+          "win": "0945-1100"
+        },
+        "pm": {
+          "bias": "WAIT",
+          "do": "No side yet: let one pool get swept first. Trade the rejection back inside, never the break into it.",
+          "inv": null,
+          "draw": null,
+          "win": "1330-1500"
+        }
+      },
+      "grades": {
+        "london": {
+          "result": "right",
+          "first": "H"
+        },
+        "ny": {
+          "result": "no trigger",
+          "bias": "LONG",
+          "range": 370.75,
+          "moved": "up"
+        },
+        "bias2": {
+          "bias": "long",
+          "outcome": "no_trigger",
+          "correct": 0,
+          "grade": "A"
+        }
+      },
+      "journal": {
+        "net": 204.0,
+        "wins": 1,
+        "losses": 0,
+        "plan": [
+          0,
+          0
+        ],
+        "off": [
+          1,
+          204.0
+        ],
+        "sessions": {
+          "pre-market": [
+            1,
+            204.0
+          ]
+        },
+        "trades": [
+          {
+            "n": 1,
+            "side": "LONG",
+            "qty": 2,
+            "adds": 0,
+            "session": "pre-market",
+            "in": "09:28:14",
+            "out": "09:30:46",
+            "entry": 26608.0,
+            "exit": 26659.5,
+            "net": 204.0,
+            "stop": 26579.0,
+            "mfe": 79.25,
+            "mae": 27.5,
+            "plan": false,
+            "good": [],
+            "flags": [
+              "pre-market trade - no read covers it"
+            ]
+          }
+        ],
+        "leaks": [
+          {
+            "usd": 204.0,
+            "n": 1,
+            "what": "trades outside NY AM (no read)",
+            "fix": "Give London/pre-market trades their own written plan, or skip them."
+          }
+        ],
+        "keep": {
+          "n": 1,
+          "side": "LONG",
+          "at": "09:28",
+          "net": 204.0,
+          "why": []
+        },
+        "pics": [
+          "day_1H.png",
+          "day_15m.png",
+          "day_1m.png",
+          "trade1.png"
         ]
       }
     }
