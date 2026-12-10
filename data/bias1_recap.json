@@ -2403,5 +2403,168 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "written_at": "2026-12-10T16:15:09-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "The 09:16 read called for a short targeting the London low at 26,486.75, but the market opened straight into a violent continuation up to 27,030.75 before trending down over 1,000 points.",
+        "wanted": "Selling absorption at the 26,580.50\u201326,600.00 area to target the London low and prior-day low.",
+        "happened": "Price spiked to 27,030.75 in the morning killzone before breaking down in a massive trend day down.",
+        "model_called": "\u2014",
+        "model_actual": "trend_down",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "Completely missed the CPI release reaction and the early morning expansion to 27,030.75, reading the pre-market balance as a short setup when auction delivery was primed for a large directional move."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend day down",
+        "reason": "A massive 1,000+ point trend day down following the CPI release and morning high of day sweep."
+      },
+      "keep": [
+        "Recognized the prior-day low and London low as structural objectives for the broader session."
+      ],
+      "messages": {
+        "right": [
+          "06:10 \ud83c\uddec\ud83c\udde7 London HIGH taken first at 06:09 (26,680.00)"
+        ],
+        "wrong": [
+          "05:01 \ud83c\uddec\ud83c\udde7 London recap - NO CALL Read: NEUTRAL",
+          "08:45 \ud83d\udd3a SMT 08:45 (15m) \u00b7 Thu 03:45 swing low pointing to long confirmation while Bias 1 called for shorts"
+        ]
+      },
+      "lessons": [
+        "On high-impact CPI release days (08:30 ET), respect the potential for pre-market manipulation spikes to take session highs before structural delivery.",
+        "When Bias 1 and automated SMT signals contradict the pre-market direction, re-evaluate short biases sitting inside monthly/daily discount zones."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe 09:16 read called for a **SHORT** bias, looking for selling absorption in the 26,580.50\u201326,600.00 area to target a sweep of the London low at 26,486.75 and the prior-day low at 26,370.50. It relied on price sitting in the discount of the monthly and daily ranges, with an invalidation level at a sustained 5-minute close above the London high of 26,680.00.\n\n## What actually happened\nPre-market price drifted around 26,537.00 to 26,587.75 ahead of the 08:30 ET Core CPI release. At 08:30, the release triggered an immediate high-impact expansion. NY AM opened at 26,948.75 and violently drove upward to print the high of the day at 27,030.75 by 09:55 ET, completely invalidating the morning short bias. Following that morning expansion and liquidity sweep, the market reversed sharply, forming a massive trend day down that breached the prior-day low and cascaded all the way down to a low of 25,968.50 by 15:55 ET, closing the RTH session at 26,004.25.\n\n## How it went\nThis was a total failure of the read and the plan. The directional call was fundamentally wrong for the morning session: instead of finding resistance and dropping to the London low, price exploded higher through the 26,680.00 invalidation level by nearly 350 points to 27,030.75. While the market did eventually put in a massive trend day down later in the session, the frozen plan's short triggers and stops were structurally overrun during the CPI release window.\n\n## The day as a whole\nThe session delivered a classic high-impact news profile: a sharp morning manipulation sweep of liquidity above the overnight range, followed by an aggressive, unidirectional expansion downward that re-priced the index over 1,000 handles from high to low. It was a textbook trend day down disguised by a volatile CPI open. Bias 1 completely missed the initial upside auction and was caught on the wrong side of the morning delivery.\n\n## The posts today\nThe London room read at 02:45 ET correctly identified an exceptionally wide 734.25-point Asian range and rotational balance, but posted a \"NEUTRAL\" stance. At 06:10 ET, the bot correctly flagged that the London high (26,680.00) was taken first. However, conflicting signals appeared at 08:45 ET with an SMT long confirmation contradicting the morning short bias.\n\n## What to do differently\n1. Treat high-impact CPI release mornings as a distinct regime where pre-market structural levels are routinely purged before the true trend establishes.\n2. Enforce strict no-trade windows around 08:30 ET news drops rather than attempting to lean on static pre-market limit plans.",
+    "trade_11": {
+      "date": "2026-12-10",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 26576.0,
+      "at": "09:45",
+      "r": 1.24,
+      "mfe_r": 5.68,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 26501.0,
+      "target": 26669.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": 92.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 185.0,
+          "net": 183.5
+        },
+        "5 MNQ": {
+          "gross": 925.0,
+          "net": 917.5
+        },
+        "1 NQ": {
+          "gross": 1850.0,
+          "net": 1845.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-10",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 26576.0,
+      "at": "09:45",
+      "r": 1.24,
+      "mfe_r": 5.68,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 26501.0,
+      "target": 26669.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": 92.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 185.0,
+          "net": 183.5
+        },
+        "5 MNQ": {
+          "gross": 925.0,
+          "net": 917.5
+        },
+        "1 NQ": {
+          "gross": 1850.0,
+          "net": 1845.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-10",
+      "bars": 191,
+      "premarket": {
+        "open": 26537.0,
+        "high": 26840.0,
+        "low": 26477.5,
+        "close": 26587.75,
+        "at_high": "08:30",
+        "at_low": "09:15"
+      },
+      "am": {
+        "open": 26948.75,
+        "high": 27030.75,
+        "low": 26352.0,
+        "close": 26359.0,
+        "at_high": "09:55",
+        "at_low": "10:55"
+      },
+      "lunch": {
+        "open": 26357.0,
+        "high": 26456.0,
+        "low": 26082.5,
+        "close": 26103.75,
+        "at_high": "11:10",
+        "at_low": "13:25"
+      },
+      "pm": {
+        "open": 26102.25,
+        "high": 26183.0,
+        "low": 25968.5,
+        "close": 26004.25,
+        "at_high": "14:30",
+        "at_low": "15:55"
+      },
+      "rth": {
+        "open": 26948.75,
+        "high": 27030.75,
+        "low": 25968.5,
+        "close": 26004.25,
+        "at_high": "09:55",
+        "at_low": "15:55",
+        "net": -944.5,
+        "shape": "trend down",
+        "close_in_range_pct": 3.4
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
