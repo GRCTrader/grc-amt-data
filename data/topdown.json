@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-11T01:29",
-  "price": 25772.0,
+  "asof": "2026-12-11T01:44",
+  "price": 25843.25,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -16,26 +16,26 @@
       "open": 25804.5,
       "context_bias": -1,
       "context_draw": 25881.5,
-      "trade_bias": -1,
-      "trade_draw": 25759.75,
+      "trade_bias": 1,
+      "trade_draw": 25789.5,
       "aligned": false,
-      "in_zone": true,
+      "in_zone": false,
       "manipulated": true,
-      "confirmed": false,
+      "confirmed": true,
       "confirm": {
-        "state": -1,
-        "swing_high": 25784.25,
-        "swing_low": 25759.0,
-        "break_t": "2026-12-11T01:10:00",
-        "broke": 25790.75,
-        "stop": 25813.0
+        "state": 1,
+        "swing_high": 25820.75,
+        "swing_low": 25796.75,
+        "break_t": "2026-12-11T01:30:00",
+        "broke": 25784.25,
+        "stop": 25759.0
       },
-      "step": "LOOK",
-      "now": "Look for longs: wait for a 1m close above 25784.25",
+      "step": "GO",
+      "now": "1m confirmed up through 25784.25. Target 25866.25, stop 25759.00",
       "target": 25866.25,
-      "stop": null,
-      "price": 25772.0,
-      "bias_hi": 25816.0,
+      "stop": 25759.0,
+      "price": 25843.25,
+      "bias_hi": 25845.0,
       "bias_lo": 25758.0
     },
     "1H": {
@@ -60,7 +60,7 @@
       "confirm": {
         "state": -1,
         "swing_high": 25816.0,
-        "swing_low": null,
+        "swing_low": 25758.0,
         "break_t": "2026-12-11T01:10:00",
         "broke": 25785.0,
         "stop": 25821.5
@@ -69,7 +69,7 @@
       "now": "5m confirmed down through 25785.00. Target 25724.75, stop 25821.50",
       "target": 25724.75,
       "stop": 25821.5,
-      "price": 25772.0,
+      "price": 25843.25,
       "bias_hi": 25918.25,
       "bias_lo": 25751.0
     },
@@ -104,7 +104,7 @@
       "now": "The Daily draw 25881.50 is reached - wait for the next Daily candle",
       "target": 25881.5,
       "stop": 25891.0,
-      "price": 25772.0,
+      "price": 25843.25,
       "bias_hi": 26012.25,
       "bias_lo": 25724.75
     },
@@ -139,7 +139,7 @@
       "now": "The Weekly draw 26768.25 is reached - wait for the next Weekly candle",
       "target": 26768.25,
       "stop": 27030.75,
-      "price": 25772.0,
+      "price": 25843.25,
       "bias_hi": 27120.0,
       "bias_lo": 25724.75
     }
@@ -197,19 +197,19 @@
       "open": 25804.5,
       "t0": "2026-12-11T01:00:00",
       "prev_t0": "2026-12-11T00:00:00",
-      "hi": 25816.0,
+      "hi": 25845.0,
       "lo": 25758.0
     },
     "15m": {
-      "bias": -1,
-      "why": "closed below the previous low",
-      "draw": 25759.75,
+      "bias": 1,
+      "why": "ran the previous low and held",
+      "draw": 25789.5,
       "reached": true,
-      "open": 25773.0,
-      "t0": "2026-12-11T01:15:00",
-      "prev_t0": "2026-12-11T01:00:00",
-      "hi": 25789.5,
-      "lo": 25758.0
+      "open": 25772.75,
+      "t0": "2026-12-11T01:30:00",
+      "prev_t0": "2026-12-11T01:15:00",
+      "hi": 25845.0,
+      "lo": 25762.75
     }
   },
   "po3": {
@@ -234,7 +234,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 4.38,
+      "sd_now": 4.31,
       "read": "beyond -4: one-sided delivery - next obvious target",
       "zone_reacc": [
         28354.75,
@@ -267,8 +267,8 @@
         "-4.5": 25681.75,
         "-5": 25551.0
       },
-      "sd_now": 4.15,
-      "read": "beyond -4: one-sided delivery - next obvious target",
+      "sd_now": 3.88,
+      "read": "MAX EXPANSION ZONE - look for the reversal (SMT + lower-timeframe shift)",
       "zone_reacc": [
         26335.5,
         26204.75
@@ -300,8 +300,8 @@
         "-4.5": 25523.88,
         "-5": 25492.75
       },
-      "sd_now": 0.51,
-      "read": "expansion running - next -2/-2.5 re-accumulation",
+      "sd_now": -0.63,
+      "read": "back through the leg start - not running",
       "zone_reacc": [
         25679.5,
         25648.38
@@ -333,8 +333,8 @@
         "-4.5": 25866.5,
         "-5": 25877.0
       },
-      "sd_now": 0.0,
-      "read": "expansion running - next -2/-2.5 re-accumulation",
+      "sd_now": 3.39,
+      "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         25814.0,
         25824.5
@@ -348,47 +348,47 @@
     "1H": {
       "candle_t0": "2026-12-11T01:00:00",
       "which": "current",
-      "dir": -1,
-      "zero": 25796.5,
-      "one": 25816.0,
+      "dir": 1,
+      "zero": 25816.0,
+      "one": 25758.0,
       "open": 25804.5,
-      "erl": 25933.25,
+      "erl": 25724.75,
       "erl_taken": false,
       "levels": {
-        "-0.5": 25786.75,
-        "-1": 25777.0,
-        "-1.5": 25767.25,
-        "-2": 25757.5,
-        "-2.5": 25747.75,
-        "-3": 25738.0,
-        "-3.69": 25724.54,
-        "-4": 25718.5,
-        "-4.5": 25708.75,
-        "-5": 25699.0
+        "-0.5": 25845.0,
+        "-1": 25874.0,
+        "-1.5": 25903.0,
+        "-2": 25932.0,
+        "-2.5": 25961.0,
+        "-3": 25990.0,
+        "-3.69": 26030.02,
+        "-4": 26048.0,
+        "-4.5": 26077.0,
+        "-5": 26106.0
       },
-      "sd_now": 1.26,
+      "sd_now": 0.47,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
-        25757.5,
-        25747.75
+        25932.0,
+        25961.0
       ],
       "zone_max": [
-        25724.54,
-        25718.5
+        26030.02,
+        26048.0
       ],
       "read_on": "1-5m chart"
     }
   },
   "smt": [],
   "cvd": {
-    "cvd": -665,
-    "last30_price": -32.5,
-    "last30_cvd": 223,
-    "divergence": null
+    "cvd": -1045,
+    "last30_price": 70.25,
+    "last30_cvd": -393,
+    "divergence": "bearish: new 30-min high, CVD falling"
   },
   "qs": {
-    "digits": "144",
-    "class": "S9",
+    "digits": "213",
+    "class": "S6",
     "next_s9": "02:32"
   },
   "dictionary": {
@@ -505,16 +505,16 @@
   },
   "forward": {
     "all": {
-      "n": 56,
-      "expectancy_R": -0.13,
-      "win_pct": 44.6,
-      "total_R": -7.2
+      "n": 57,
+      "expectancy_R": -0.14,
+      "win_pct": 43.9,
+      "total_R": -8.2
     },
     "1H": {
-      "n": 41,
-      "expectancy_R": 0.04,
-      "win_pct": 53.7,
-      "total_R": 1.7
+      "n": 42,
+      "expectancy_R": 0.02,
+      "win_pct": 52.4,
+      "total_R": 0.7
     },
     "4H": {
       "n": 15,
@@ -528,7 +528,7 @@
       "win_pct": 64.3,
       "total_R": 2.3
     },
-    "open": 2
+    "open": 1
   },
-  "updated": "2026-12-11T01:30-05:00"
+  "updated": "2026-12-11T01:45-05:00"
 }
