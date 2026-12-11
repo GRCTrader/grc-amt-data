@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-11T12:39",
-  "price": 26407.0,
+  "asof": "2026-12-11T12:54",
+  "price": 26457.25,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -17,24 +17,24 @@
       "context_bias": -1,
       "context_draw": 25881.5,
       "trade_bias": 1,
-      "trade_draw": 26453.0,
+      "trade_draw": 26445.0,
       "aligned": false,
-      "in_zone": true,
+      "in_zone": false,
       "manipulated": true,
-      "confirmed": false,
+      "confirmed": true,
       "confirm": {
-        "state": -1,
-        "swing_high": 26429.75,
-        "swing_low": 26389.0,
-        "break_t": "2026-12-11T12:24:00",
-        "broke": 26386.5,
-        "stop": 26426.25
+        "state": 1,
+        "swing_high": null,
+        "swing_low": 26404.75,
+        "break_t": "2026-12-11T12:52:00",
+        "broke": 26449.75,
+        "stop": 26404.75
       },
-      "step": "LOOK",
-      "now": "Look for longs: wait for a 1m close above 26429.75",
+      "step": "GO",
+      "now": "1m confirmed up through 26449.75. Target 26520.75, stop 26404.75",
       "target": 26520.75,
-      "stop": null,
-      "price": 26407.0,
+      "stop": 26404.75,
+      "price": 26457.25,
       "bias_hi": 26475.75,
       "bias_lo": 26359.25
     },
@@ -60,7 +60,7 @@
       "confirm": {
         "state": 1,
         "swing_high": 26475.75,
-        "swing_low": 26338.5,
+        "swing_low": 26359.25,
         "break_t": "2026-12-11T10:50:00",
         "broke": 26287.75,
         "stop": 26032.75
@@ -69,7 +69,7 @@
       "now": "The 4H draw 25965.00 is reached - wait for the next 4H candle",
       "target": 25965.0,
       "stop": null,
-      "price": 26407.0,
+      "price": 26457.25,
       "bias_hi": 26520.75,
       "bias_lo": 25961.0
     },
@@ -104,7 +104,7 @@
       "now": "The Daily draw 25881.50 is reached - wait for the next Daily candle",
       "target": 25881.5,
       "stop": null,
-      "price": 26407.0,
+      "price": 26457.25,
       "bias_hi": 26520.75,
       "bias_lo": 25638.25
     },
@@ -139,7 +139,7 @@
       "now": "The Weekly draw 26768.25 is reached - wait for the next Weekly candle",
       "target": 26768.25,
       "stop": null,
-      "price": 26407.0,
+      "price": 26457.25,
       "bias_hi": 27120.0,
       "bias_lo": 25638.25
     }
@@ -202,14 +202,14 @@
     },
     "15m": {
       "bias": 1,
-      "why": "ran the previous low and held",
-      "draw": 26453.0,
-      "reached": false,
-      "open": 26397.5,
-      "t0": "2026-12-11T12:30:00",
-      "prev_t0": "2026-12-11T12:15:00",
-      "hi": 26429.75,
-      "lo": 26388.5
+      "why": "inside candle - keeps: ran the previous low and held",
+      "draw": 26445.0,
+      "reached": true,
+      "open": 26439.0,
+      "t0": "2026-12-11T12:45:00",
+      "prev_t0": "2026-12-11T12:30:00",
+      "hi": 26464.75,
+      "lo": 26404.75
     }
   },
   "po3": {
@@ -234,7 +234,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 3.79,
+      "sd_now": 3.75,
       "read": "MAX EXPANSION ZONE - look for the reversal (SMT + lower-timeframe shift)",
       "zone_reacc": [
         28354.75,
@@ -267,7 +267,7 @@
         "-4.5": 25681.75,
         "-5": 25551.0
       },
-      "sd_now": 1.73,
+      "sd_now": 1.53,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         26335.5,
@@ -300,8 +300,8 @@
         "-4.5": 26892.25,
         "-5": 27006.25
       },
-      "sd_now": 2.37,
-      "read": "in -2/-2.5: re-accumulation, or the end if the draw is here",
+      "sd_now": 2.59,
+      "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         26322.25,
         26436.25
@@ -333,7 +333,7 @@
         "-4.5": 26745.12,
         "-5": 26845.75
       },
-      "sd_now": 2.82,
+      "sd_now": 3.07,
       "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         26242.0,
@@ -366,7 +366,7 @@
         "-4.5": 25874.88,
         "-5": 25820.25
       },
-      "sd_now": -0.37,
+      "sd_now": -0.83,
       "read": "back through the leg start - not running",
       "zone_reacc": [
         26148.0,
@@ -381,14 +381,14 @@
   },
   "smt": [],
   "cvd": {
-    "cvd": -4388,
-    "last30_price": -58.0,
-    "last30_cvd": -23,
-    "divergence": null
+    "cvd": -4929,
+    "last30_price": 81.75,
+    "last30_cvd": -785,
+    "divergence": "bearish: new 30-min high, CVD falling"
   },
   "qs": {
-    "digits": "124",
-    "class": "other",
+    "digits": "132",
+    "class": "S6",
     "next_s9": "13:24"
   },
   "dictionary": {
@@ -530,7 +530,7 @@
     },
     "open": 0
   },
-  "updated": "2026-12-11T12:40-05:00",
+  "updated": "2026-12-11T12:55-05:00",
   "gex": {
     "flip_nq": 26640,
     "call_wall_nq": 27500,
