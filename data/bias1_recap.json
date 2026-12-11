@@ -2566,5 +2566,167 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "written_at": "2026-12-11T16:15:08-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "C"
+    },
+    "review": {
+      "bias1": {
+        "grade": "D",
+        "reason": "The short bias was completely invalidated by a strong one-way short-covering rally that took out higher liquidity.",
+        "wanted": "Price to rally toward the NY AM KZ open or high and show absorption for a drop to the prior-day low.",
+        "happened": "Price opened near 26,041.5, briefly dipped to 25,961.0, and then relentlessly trended upward to a high of 26,520.75.",
+        "model_called": "B",
+        "model_actual": "short_covering",
+        "model_correct": false,
+        "model_said": "D"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "The directional read called for a continuation lower into monthly discount targets while the actual tape was busy printing a major trend day up."
+      },
+      "day": {
+        "grade": "C",
+        "shape": "trend day up",
+        "reason": "A powerful one-way expansion that recovered +276 points and closed near the upper quadrant of the range."
+      },
+      "keep": [
+        "Using clear invalidation rules to prevent a runaway loss on a failed short bias."
+      ],
+      "messages": {
+        "right": [
+          "07:35 Top-down \u00b7 NQ 26084.00 \u00b7 1H PO3 at max expansion (-4.00 SD) pointing to a possible inflection point."
+        ],
+        "wrong": [
+          "09:16 Bias 1 brief \u00b7 Short bias targeting the prior-day low at 25,965.00."
+        ]
+      },
+      "lessons": [
+        "When higher timeframes show a shift to bullish (e.g., 4H close above previous high), immediately stand aside from multi-session short plans.",
+        "Never trust a short expansion setup when structural cues like SMT and daily reversals indicate strong structural absorption."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read outlined a clear SHORT bias, noting that price was trading deeply in the monthly discount at 27% of the range. It looked for price to drift up toward the NY AM Killzone open (26,102.50) or high (26,124.75) to find orderflow absorption or exhaustion, before delivering downward toward the primary draw on liquidity at the prior-day low of 25,965.00. The plan established a SHORT trigger on a break below the OVN POC at 26,042.00, targeting the daily settlement and the PDL, backed by a 75-point cap stop at 26,117.00.\n\n## What actually happened\nPrice opened the RTH session at 26,041.50, immediately triggering the short leg at 09:35 ET. It offered a brief initial drawdown down to a low of 25,961.00 at 10:00 ET (achieving MFE of 1.01R and touching T1/T2 objectives briefly), but this low served as the springboard for a powerful reversal. Instead of continuing lower, the market reversed sharply, printing an aggressive short-covering expansion. It broke through the opening prices and value areas, climbed through lunch to a high of 26,520.75 at 11:30 ET, and ultimately spent the afternoon consolidating near the highs to close at 26,317.5, gaining +276 points on the session.\n\n## How it went\nThis was a failure of the directional read, not merely a flawed plan execution. While the short trigger filled and briefly visited initial targets, the underlying narrative of a continued drop into monthly discount was completely misaligned with the day's actual delivery. The read misjudged the strength of the underlying buying pressure, ignoring the 4H bullish shift noted earlier in the morning. When the initial push toward the PDL failed to sustain momentum past 25,961.0, the market executed a massive short squeeze that invalidated the entire bearish thesis.\n\n## The day as a whole\nThe session delivered a classic trend day up that completely reversed the multi-session downward pressure. After an initial morning probe into the 25,961.0 lows, buyers stepped in aggressively, turning the session into a relentless one-way expansion that climbed over 500 points from its absolute extremes and closed in the upper quadrant of the day's range. In hindsight, the morning Bias 1 read was completely caught on the wrong side of a structural trend day, failing to respect the building bullish momentum visible in top-down SMT and 4H shifts. Bias 2 fared similarly poorly on its directional calls, making this a session where algorithmic structural cues superseded static statistical bias models.\n\n## The posts today\nRight: The 07:35 top-down alert correctly identified that the 1H PO3 was at max expansion (-4.00 SD), signaling that exhaustion was near. \nWrong: The 09:16 Bias 1 brief confidently asserted a bearish continuation toward the 25,965.00 draw, missing the bullish reversal engine building off the morning lows. \nContradictory: The 06:05 top-down alert noted that the \"4H bias now BULLISH (closed above the previous high),\" yet the 09:16 Bias 1 brief completely contradicted this context by issuing a hard SHORT bias.\n\n## What to do differently\n1. Enforce strict cross-timeframe alignment: do not publish a short bias when the 4H timeframe has explicitly flipped bullish.\n2. Treat extended downside readings (-4.00 SD) as exhaustion warnings rather than continuation fuel for new shorts.",
+    "trade_11": {
+      "date": "2026-12-11",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 26042.0,
+      "at": "09:35",
+      "r": 0.49,
+      "mfe_r": 1.01,
+      "mae_r": 0.9,
+      "label": "\u2705 the plan worked",
+      "stop": 26117.0,
+      "target": 26005.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 36.25,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 72.5,
+          "net": 71.0
+        },
+        "5 MNQ": {
+          "gross": 362.5,
+          "net": 355.0
+        },
+        "1 NQ": {
+          "gross": 725.0,
+          "net": 720.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-11",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 26042.0,
+      "at": "09:35",
+      "r": 0.49,
+      "mfe_r": 1.01,
+      "mae_r": 0.9,
+      "label": "\u2705 the plan worked",
+      "stop": 26117.0,
+      "target": 26005.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 36.25,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 72.5,
+          "net": 71.0
+        },
+        "5 MNQ": {
+          "gross": 362.5,
+          "net": 355.0
+        },
+        "1 NQ": {
+          "gross": 725.0,
+          "net": 720.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-11",
+      "bars": 194,
+      "premarket": {
+        "open": 25701.5,
+        "high": 26198.75,
+        "low": 25673.75,
+        "close": 26043.0,
+        "at_high": "06:55",
+        "at_low": "04:10"
+      },
+      "am": {
+        "open": 26041.5,
+        "high": 26333.25,
+        "low": 25961.0,
+        "close": 26313.75,
+        "at_high": "10:55",
+        "at_low": "10:00"
+      },
+      "lunch": {
+        "open": 26313.75,
+        "high": 26520.75,
+        "low": 26258.75,
+        "close": 26439.0,
+        "at_high": "11:30",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 26439.0,
+        "high": 26482.0,
+        "low": 26262.5,
+        "close": 26317.5,
+        "at_high": "13:35",
+        "at_low": "15:30"
+      },
+      "rth": {
+        "open": 26041.5,
+        "high": 26520.75,
+        "low": 25961.0,
+        "close": 26317.5,
+        "at_high": "11:30",
+        "at_low": "10:00",
+        "net": 276.0,
+        "shape": "trend up",
+        "close_in_range_pct": 63.7
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
