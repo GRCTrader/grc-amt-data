@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-06T10:01:42.335921-05:00",
+  "updated": "2026-12-13T10:05:05.395755-05:00",
   "reports": [
+    {
+      "market_code": "ES",
+      "report_date": "2026-12-08",
+      "publish_date": "2026-12-13",
+      "site_url": "https://grctrader.netlify.app/cot/es",
+      "status": "ok",
+      "correction_note": null,
+      "bias": "Neutral",
+      "report_url": "data/cot/reports/es-2026-12-08.json",
+      "week_review": null
+    },
+    {
+      "market_code": "NQ",
+      "report_date": "2026-12-08",
+      "publish_date": "2026-12-13",
+      "site_url": "https://grctrader.netlify.app/cot/nq",
+      "status": "ok",
+      "correction_note": null,
+      "bias": "Strongly Bearish",
+      "report_url": "data/cot/reports/nq-2026-12-08.json",
+      "week_review": null
+    },
     {
       "market_code": "ES",
       "report_date": "2026-12-01",
@@ -10,7 +32,76 @@
       "correction_note": null,
       "bias": "Strongly Bearish",
       "report_url": "data/cot/reports/es-2026-12-01.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-12-07",
+        "week_end": "2026-12-11",
+        "bias": "Strongly Bearish",
+        "days": [
+          {
+            "date": "2026-12-07",
+            "weekday": "Monday",
+            "open": 7300.0,
+            "high": 7331.0,
+            "low": 7209.5,
+            "close": 7231.25,
+            "direction": -1,
+            "narrative": "opened 7300, pushed up to 7331, faded to close 7231 (-69)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-08",
+            "weekday": "Tuesday",
+            "open": 7235.75,
+            "high": 7277.5,
+            "low": 7212.25,
+            "close": 7261.5,
+            "direction": 1,
+            "narrative": "opened 7236, sold down to 7212, recovered to close 7262 (+26)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-09",
+            "weekday": "Wednesday",
+            "open": 7253.5,
+            "high": 7295.25,
+            "low": 7136.5,
+            "close": 7264.25,
+            "direction": 0,
+            "narrative": "opened 7254, closed flat at 7264 (+11)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-10",
+            "weekday": "Thursday",
+            "open": 7285.0,
+            "high": 7302.0,
+            "low": 7033.5,
+            "close": 7053.0,
+            "direction": -1,
+            "narrative": "opened 7285, closed lower at 7053 (-232)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-11",
+            "weekday": "Friday",
+            "open": 7039.0,
+            "high": 7128.75,
+            "low": 6990.5,
+            "close": 7068.75,
+            "direction": 1,
+            "narrative": "opened 7039, sold down to 6990, recovered to close 7069 (+30)",
+            "bot_read": null
+          }
+        ],
+        "week_net_pct": -3.17,
+        "verdict": "correct",
+        "score": 76,
+        "components": {
+          "net_direction": 60,
+          "daily_agreement": 16
+        },
+        "review_text": "WHAT HAPPENED\nThe engine accurately predicted the net weekly direction as ES dropped 3.17%, anchored by a sharp drop Thursday. However, daily path precision suffered because Tuesday, Wednesday, and Friday ended in positive closes, dragging the daily alignment score down to 16/40.\n\nWHY IT MISSED\nHigh confidence was assigned despite weak input alignment: the bearish nodule was nearly four weeks stale (formed 2026-11-10) and commercial positioning sat at a moderate 75% to 77% percentile rather than an extreme. The engine over-credited a decaying trigger without an extreme positioning reading to support daily directional persistence, leaving it vulnerable to mid-week counter-trend chop.\n\nSUGGESTED IMPROVEMENT\nConsider updating the confidence-scoring rule so that High confidence requires a nodule trigger generated within the last 14 days alongside a 12-month positioning percentile exceeding 85%."
+      }
     },
     {
       "market_code": "NQ",
@@ -21,7 +112,98 @@
       "correction_note": null,
       "bias": "Neutral",
       "report_url": "data/cot/reports/nq-2026-12-01.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-12-07",
+        "week_end": "2026-12-11",
+        "bias": "Neutral",
+        "days": [
+          {
+            "date": "2026-12-07",
+            "weekday": "Monday",
+            "open": 26923.75,
+            "high": 27120.0,
+            "low": 26373.5,
+            "close": 26490.75,
+            "direction": -1,
+            "narrative": "opened 26924, pushed up to 27120, faded to close 26491 (-433)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "trend_down",
+              "model_correct": 1,
+              "detail": "Accepted below VAL 26850, closed 26486 (low of range)"
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "weekday": "Tuesday",
+            "open": 26525.0,
+            "high": 26821.5,
+            "low": 26411.75,
+            "close": 26713.0,
+            "direction": 1,
+            "narrative": "opened 26525, sold down to 26412, recovered to close 26713 (+188)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "mean_reversion",
+              "model_correct": 0,
+              "detail": "Reverted to POC 26523"
+            }
+          },
+          {
+            "date": "2026-12-09",
+            "weekday": "Wednesday",
+            "open": 26692.75,
+            "high": 27049.5,
+            "low": 26310.0,
+            "close": 26884.25,
+            "direction": 1,
+            "narrative": "opened 26693, sold down to 26310, recovered to close 26884 (+192)",
+            "bot_read": {
+              "predicted_model": "C",
+              "actual_model": "short_covering",
+              "model_correct": 0,
+              "detail": "Accepted above VAH 26789, closed 26902 (top of range)"
+            }
+          },
+          {
+            "date": "2026-12-10",
+            "weekday": "Thursday",
+            "open": 27014.5,
+            "high": 27058.0,
+            "low": 25881.5,
+            "close": 26015.0,
+            "direction": -1,
+            "narrative": "opened 27014, closed lower at 26015 (-1000)",
+            "bot_read": {
+              "predicted_model": "C",
+              "actual_model": "trend_down",
+              "model_correct": 0,
+              "detail": "Accepted below VAL 26685, closed 26379 (low of range)"
+            }
+          },
+          {
+            "date": "2026-12-11",
+            "weekday": "Friday",
+            "open": 25942.0,
+            "high": 26520.75,
+            "low": 25638.25,
+            "close": 26322.5,
+            "direction": 1,
+            "narrative": "opened 25942, sold down to 25638, recovered to close 26322 (+380)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "short_covering",
+              "model_correct": 1,
+              "detail": "One-way up: +250 of a 379-pt range, closed 26292 near the high"
+            }
+          }
+        ],
+        "week_net_pct": -2.23,
+        "verdict": "no_call",
+        "score": null,
+        "components": {},
+        "review_text": null
+      }
     },
     {
       "market_code": "ES",
