@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-14 05:09:16 ET",
-  "asof_epoch": 1797242956,
+  "asof": "2026-12-14 05:14:20 ET",
+  "asof_epoch": 1797243260,
   "session_date": "2026-12-14",
   "price": {
-    "NQ": 26430.25,
-    "ES": 7107.25
+    "NQ": 26401.5,
+    "ES": 7101.75
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "London",
       "start": "2026-12-14T00:00:00-05:00",
       "end": "2026-12-14T06:00:00-05:00",
-      "left_sec": 3043,
+      "left_sec": 2739,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -48,7 +48,7 @@
       "span": "block 4 of 4",
       "start": "2026-12-14T04:30:00-05:00",
       "end": "2026-12-14T06:00:00-05:00",
-      "left_sec": 3043,
+      "left_sec": 2739,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -59,21 +59,21 @@
       "span": "22.5 min",
       "start": "2026-12-14T04:52:30-05:00",
       "end": "2026-12-14T05:15:00-05:00",
-      "left_sec": 343,
+      "left_sec": 39,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
     },
     {
       "level": "Nano",
-      "q": 2,
+      "q": 3,
       "span": "5.625 min",
-      "start": "2026-12-14T05:03:45-05:00",
-      "end": "2026-12-14T05:09:22.500000-05:00",
-      "left_sec": 6,
-      "phase": "Q3",
-      "phase_name": "Distribution",
-      "phase_why": "The actual move. The quarter you want to be in."
+      "start": "2026-12-14T05:09:22.500000-05:00",
+      "end": "2026-12-14T05:15:00-05:00",
+      "left_sec": 39,
+      "phase": "Q4",
+      "phase_name": "Continuation / Reversal",
+      "phase_why": "It extends or it turns. The handover."
     }
   ],
   "chains": [],
@@ -97,35 +97,34 @@
       "name": "true day open",
       "at": "2026-12-14T00:00:00-05:00",
       "px": 26413.75,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TSO",
       "name": "true session open",
       "at": "2026-12-14T01:30:00-05:00",
       "px": 26413.75,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TMSO",
       "name": "true micro-session open",
       "at": "2026-12-14T04:52:30-05:00",
       "px": 26427.0,
-      "side": "above"
+      "side": "below"
     }
   ],
   "opens_filter": {
-    "above": [
+    "above": [],
+    "below": [
+      "TMO",
       "TDO",
       "TSO",
       "TMSO"
     ],
-    "below": [
-      "TMO"
-    ],
     "known": 4,
-    "buy_ok": false,
-    "sell_ok": true
+    "buy_ok": true,
+    "sell_ok": false
   },
   "detail": {
     "Weekly": {
@@ -142,10 +141,10 @@
         "open": 26472.0,
         "high": 26560.0,
         "low": 26329.25,
-        "close": 26430.25,
+        "close": 26401.5,
         "n": 12,
         "start": "2026-12-13T18:00:00-05:00",
-        "end": "2026-12-14T05:09:16.295093-05:00"
+        "end": "2026-12-14T05:14:20.370805-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -160,7 +159,7 @@
         "filter_ok": null
       },
       "shape": "AMD-X",
-      "shape_why": "Q1 ranged 0.3x the usual with 18% directional body - it behaved like accumulation",
+      "shape_why": "Q1 ranged 0.3x the usual with 31% directional body - it behaved like accumulation",
       "quarter": "Q1",
       "job": "Accumulation",
       "start": "2026-12-13T18:00:00-05:00",
@@ -180,10 +179,10 @@
         "open": 26413.75,
         "high": 26560.0,
         "low": 26361.5,
-        "close": 26430.25,
+        "close": 26401.5,
         "n": 6,
         "start": "2026-12-14T00:00:00-05:00",
-        "end": "2026-12-14T05:09:16.295093-05:00"
+        "end": "2026-12-14T05:14:20.370805-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -217,11 +216,11 @@
       "cur": {
         "open": 26443.0,
         "high": 26446.0,
-        "low": 26410.25,
-        "close": 26430.25,
-        "n": 39,
+        "low": 26397.0,
+        "close": 26401.5,
+        "n": 44,
         "start": "2026-12-14T04:30:00-05:00",
-        "end": "2026-12-14T05:09:16.295093-05:00"
+        "end": "2026-12-14T05:14:20.370805-05:00"
       },
       "sweep": {
         "swept": null,
@@ -230,10 +229,11 @@
         "note": "still inside 26,390.00-26,560.00"
       },
       "ssmt": {
-        "type": null,
-        "note": "both markets did the same thing at this seam - no divergence",
-        "leader": null,
-        "filter_ok": null
+        "type": "bullish",
+        "note": "ES took the previous quarter low, NQ did not",
+        "leader": "ES",
+        "filter_ok": true,
+        "filter_note": "both below this quarter's open"
       },
       "shape": "AMD-X",
       "shape_why": "Q1 ranged 0.5x the usual with 1% directional body - it behaved like accumulation",
@@ -255,17 +255,17 @@
       "cur": {
         "open": 26427.0,
         "high": 26441.5,
-        "low": 26414.25,
-        "close": 26430.25,
-        "n": 16,
+        "low": 26397.0,
+        "close": 26401.5,
+        "n": 21,
         "start": "2026-12-14T04:52:30-05:00",
-        "end": "2026-12-14T05:09:16.295093-05:00"
+        "end": "2026-12-14T05:14:20.370805-05:00"
       },
       "sweep": {
-        "swept": null,
+        "swept": "low",
         "prev_high": 26446.0,
         "prev_low": 26410.25,
-        "note": "still inside 26,410.25-26,446.00"
+        "note": "took the previous quarter low 26,410.25"
       },
       "ssmt": {
         "type": null,
@@ -283,8 +283,8 @@
   },
   "gb": {
     "on": false,
-    "minute": 9,
-    "next_in_min": 20
+    "minute": 14,
+    "next_in_min": 15
   },
   "checklist": [
     {
@@ -302,14 +302,14 @@
     {
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
-      "ok": false,
-      "detail": "no divergence - both markets did the same thing at this seam - no divergence; price is above 3 and below 1 of 4 true opens"
+      "ok": true,
+      "detail": "bullish - ES took the previous quarter low, NQ did not; both below this quarter's open; price is above 0 and below 4 of 4 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 20 min"
+      "detail": "next one in 15 min"
     },
     {
       "n": 5,
