@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:32:01.793356-05:00",
+  "generated_at": "2026-12-14T09:16:02.404654-05:00",
   "live": {
     "lon_high": {
       "n": 51,
@@ -18,17 +18,17 @@
       }
     },
     "lon_low": {
-      "n": 50,
-      "brier": 0.17367,
-      "accuracy": 70.0,
-      "avg_predicted": 50.8,
-      "actual_rate": 46.0,
+      "n": 51,
+      "brier": 0.17364,
+      "accuracy": 70.6,
+      "avg_predicted": 50.6,
+      "actual_rate": 45.1,
       "evidence": {
-        "skill": 0.3009,
-        "days": 50,
+        "skill": 0.2987,
+        "days": 51,
         "ci95": [
-          0.0714,
-          0.4804
+          0.0645,
+          0.4726
         ],
         "verdict": "SUPPORTED \u2014 beats its base rate"
       }
@@ -50,65 +50,65 @@
       }
     },
     "pdh": {
-      "n": 54,
-      "brier": 0.10504,
-      "accuracy": 87.0,
-      "avg_predicted": 26.5,
-      "actual_rate": 24.1,
+      "n": 55,
+      "brier": 0.10315,
+      "accuracy": 87.3,
+      "avg_predicted": 26.1,
+      "actual_rate": 23.6,
       "evidence": {
-        "skill": 0.4253,
-        "days": 54,
+        "skill": 0.4285,
+        "days": 55,
         "ci95": [
-          0.0232,
-          0.6759
+          0.0387,
+          0.677
         ],
         "verdict": "SUPPORTED \u2014 beats its base rate"
       }
     },
     "pdl": {
-      "n": 48,
-      "brier": 0.12179,
-      "accuracy": 81.2,
-      "avg_predicted": 20.0,
-      "actual_rate": 18.8,
+      "n": 49,
+      "brier": 0.12068,
+      "accuracy": 81.6,
+      "avg_predicted": 21.1,
+      "actual_rate": 20.4,
       "evidence": {
-        "skill": 0.2006,
-        "days": 48,
+        "skill": 0.257,
+        "days": 49,
         "ci95": [
-          -0.411,
-          0.5393
+          -0.2159,
+          0.5794
         ],
         "verdict": "INSUFFICIENT EVIDENCE \u2014 interval spans zero"
       }
     },
     "on_high": {
-      "n": 68,
-      "brier": 0.15851,
-      "accuracy": 76.5,
-      "avg_predicted": 43.0,
-      "actual_rate": 42.6,
+      "n": 69,
+      "brier": 0.15752,
+      "accuracy": 76.8,
+      "avg_predicted": 43.4,
+      "actual_rate": 43.5,
       "evidence": {
-        "skill": 0.352,
-        "days": 68,
+        "skill": 0.359,
+        "days": 69,
         "ci95": [
-          0.1451,
-          0.5211
+          0.1517,
+          0.5255
         ],
         "verdict": "SUPPORTED \u2014 beats its base rate"
       }
     },
     "on_low": {
-      "n": 68,
-      "brier": 0.20227,
-      "accuracy": 69.1,
-      "avg_predicted": 42.1,
-      "actual_rate": 44.1,
+      "n": 69,
+      "brier": 0.1998,
+      "accuracy": 69.6,
+      "avg_predicted": 41.7,
+      "actual_rate": 43.5,
       "evidence": {
-        "skill": 0.1796,
-        "days": 68,
+        "skill": 0.187,
+        "days": 69,
         "ci95": [
-          -0.0289,
-          0.3585
+          -0.0205,
+          0.3679
         ],
         "verdict": "INSUFFICIENT EVIDENCE \u2014 interval spans zero"
       }
@@ -200,8 +200,57 @@
       "label": "NY AM closes above the 09:15 open"
     }
   },
-  "live_days": 71,
+  "live_days": 72,
   "recent": [
+    {
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "open_state": "above_range",
+      "scores": {
+        "lon_low": {
+          "p": 0.415,
+          "actual": 0,
+          "brier": 0.17222,
+          "correct": 1
+        },
+        "pdh": {
+          "p": 0.027,
+          "actual": 0,
+          "brier": 0.00073,
+          "correct": 1
+        },
+        "pdl": {
+          "p": 0.74,
+          "actual": 1,
+          "brier": 0.0676,
+          "correct": 1
+        },
+        "on_high": {
+          "p": 0.7,
+          "actual": 1,
+          "brier": 0.09,
+          "correct": 1
+        },
+        "on_low": {
+          "p": 0.178,
+          "actual": 0,
+          "brier": 0.03168,
+          "correct": 1
+        }
+      },
+      "actual": {
+        "out_high": 26340.25,
+        "out_low": 25961.0,
+        "lon_high": 1,
+        "lon_low": 0,
+        "first_side": "high",
+        "first_high": 1,
+        "pdh": 0,
+        "pdl": 1,
+        "on_high": 1,
+        "on_low": 0
+      }
+    },
     {
       "date": "2026-12-10",
       "weekday": "Thursday",
@@ -1153,49 +1202,6 @@
         "first_high": 0,
         "pdh": 0,
         "pdl": null,
-        "on_high": 1,
-        "on_low": 0
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "weekday": "Wednesday",
-      "open_state": "above_range",
-      "scores": {
-        "lon_low": {
-          "p": 0.304,
-          "actual": 0,
-          "brier": 0.09242,
-          "correct": 1
-        },
-        "pdl": {
-          "p": 0.005,
-          "actual": 0,
-          "brier": 3e-05,
-          "correct": 1
-        },
-        "on_high": {
-          "p": 0.879,
-          "actual": 1,
-          "brier": 0.01464,
-          "correct": 1
-        },
-        "on_low": {
-          "p": 0.07,
-          "actual": 0,
-          "brier": 0.0049,
-          "correct": 1
-        }
-      },
-      "actual": {
-        "out_high": 28554.5,
-        "out_low": 28199.0,
-        "lon_high": 1,
-        "lon_low": 0,
-        "first_side": "high",
-        "first_high": 1,
-        "pdh": null,
-        "pdl": 0,
         "on_high": 1,
         "on_low": 0
       }
