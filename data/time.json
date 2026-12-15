@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-15 07:30:30 ET",
-  "asof_epoch": 1797337830,
+  "asof": "2026-12-15 07:35:33 ET",
+  "asof_epoch": 1797338133,
   "session_date": "2026-12-15",
   "price": {
-    "NQ": 26482.5,
-    "ES": 7102.75
+    "NQ": 26508.0,
+    "ES": 7107.75
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "New York AM",
       "start": "2026-12-15T06:00:00-05:00",
       "end": "2026-12-15T12:00:00-05:00",
-      "left_sec": 16169,
+      "left_sec": 15866,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -48,7 +48,7 @@
       "span": "block 2 of 4",
       "start": "2026-12-15T07:30:00-05:00",
       "end": "2026-12-15T09:00:00-05:00",
-      "left_sec": 5369,
+      "left_sec": 5066,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -59,7 +59,7 @@
       "span": "22.5 min",
       "start": "2026-12-15T07:30:00-05:00",
       "end": "2026-12-15T07:52:30-05:00",
-      "left_sec": 1319,
+      "left_sec": 1016,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
@@ -70,7 +70,7 @@
       "span": "5.625 min",
       "start": "2026-12-15T07:30:00-05:00",
       "end": "2026-12-15T07:35:37.500000-05:00",
-      "left_sec": 306,
+      "left_sec": 3,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
@@ -103,8 +103,8 @@
       "code": "TSO",
       "name": "true session open",
       "at": "2026-12-15T07:30:00-05:00",
-      "px": null,
-      "side": null
+      "px": 26483.25,
+      "side": "above"
     },
     {
       "code": "TMSO",
@@ -117,12 +117,13 @@
   "opens_filter": {
     "above": [
       "TWO",
-      "TDO"
+      "TDO",
+      "TSO"
     ],
     "below": [
       "TMO"
     ],
-    "known": 3,
+    "known": 4,
     "buy_ok": false,
     "sell_ok": true
   },
@@ -141,10 +142,10 @@
         "open": 26312.5,
         "high": 26524.0,
         "low": 26247.0,
-        "close": 26482.5,
+        "close": 26508.0,
         "n": 14,
         "start": "2026-12-14T18:00:00-05:00",
-        "end": "2026-12-15T07:30:30.654391-05:00"
+        "end": "2026-12-15T07:35:33.832212-05:00"
       },
       "sweep": {
         "swept": null,
@@ -177,12 +178,12 @@
       },
       "cur": {
         "open": 26379.75,
-        "high": 26488.0,
+        "high": 26522.25,
         "low": 26357.0,
-        "close": 26482.5,
+        "close": 26508.0,
         "n": 2,
         "start": "2026-12-15T06:00:00-05:00",
-        "end": "2026-12-15T07:30:30.654391-05:00"
+        "end": "2026-12-15T07:35:33.832212-05:00"
       },
       "sweep": {
         "swept": null,
@@ -213,14 +214,24 @@
         "start": "2026-12-15T06:00:00-05:00",
         "end": "2026-12-15T07:30:00-05:00"
       },
-      "cur": null,
+      "cur": {
+        "open": 26483.25,
+        "high": 26522.25,
+        "low": 26477.25,
+        "close": 26508.0,
+        "n": 5,
+        "start": "2026-12-15T07:30:00-05:00",
+        "end": "2026-12-15T07:35:33.832212-05:00"
+      },
       "sweep": {
-        "swept": null,
-        "note": "not enough bars yet"
+        "swept": "high",
+        "prev_high": 26488.0,
+        "prev_low": 26357.0,
+        "note": "took the previous quarter high 26,488.00"
       },
       "ssmt": {
         "type": null,
-        "note": "not enough bars in one of the quarters",
+        "note": "both markets did the same thing at this seam - no divergence",
         "leader": null,
         "filter_ok": null
       },
@@ -241,19 +252,29 @@
         "start": "2026-12-15T07:07:30-05:00",
         "end": "2026-12-15T07:30:00-05:00"
       },
-      "cur": null,
+      "cur": {
+        "open": 26483.25,
+        "high": 26522.25,
+        "low": 26477.25,
+        "close": 26508.0,
+        "n": 5,
+        "start": "2026-12-15T07:30:00-05:00",
+        "end": "2026-12-15T07:35:33.832212-05:00"
+      },
       "sweep": {
-        "swept": null,
-        "note": "not enough bars yet"
+        "swept": "high",
+        "prev_high": 26488.0,
+        "prev_low": 26414.0,
+        "note": "took the previous quarter high 26,488.00"
       },
       "ssmt": {
         "type": null,
-        "note": "not enough bars in one of the quarters",
+        "note": "both markets did the same thing at this seam - no divergence",
         "leader": null,
         "filter_ok": null
       },
       "shape": "AMD-X",
-      "shape_why": "no data for Q1 - assuming the ordinary order",
+      "shape_why": "Q1 ranged 0.6x the usual with 55% directional body - it behaved like accumulation",
       "quarter": "Q1",
       "job": "Accumulation",
       "start": "2026-12-15T07:30:00-05:00",
@@ -261,9 +282,9 @@
     }
   },
   "gb": {
-    "on": false,
-    "minute": 30,
-    "next_in_min": 5
+    "on": true,
+    "minute": 35,
+    "next_in_min": 0
   },
   "checklist": [
     {
@@ -275,20 +296,20 @@
     {
       "n": 2,
       "step": "Previous quarter sweep",
-      "ok": false,
-      "detail": "not enough bars yet"
+      "ok": true,
+      "detail": "took the previous quarter high 26,488.00"
     },
     {
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
       "ok": false,
-      "detail": "no divergence - not enough bars in one of the quarters; price is above 2 and below 1 of 3 true opens"
+      "detail": "no divergence - both markets did the same thing at this seam - no divergence; price is above 3 and below 1 of 4 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
-      "ok": false,
-      "detail": "next one in 5 min"
+      "ok": true,
+      "detail": "on the anchor now"
     },
     {
       "n": 5,
