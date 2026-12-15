@@ -2891,5 +2891,167 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "written_at": "2026-12-15T16:15:07-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "Predicted a long continuation from monthly discount support but the market delivered a clean one-way trend down of -460.50 points.",
+        "wanted": "Price to hold above the NY AM KZ low (26,460.50) and absorb sellers near the lower wick CE (26,442.75) to target the London high (26,524.00).",
+        "happened": "Price printed its high right at 09:30 (26,544.00) and immediately dumped into a one-way trend down to 26,001.00 by the close.",
+        "model_called": "trend_up",
+        "model_actual": "trend_down",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "Completely missed the higher-timeframe bearish delivery after a morning SMT high print at 26,524.00."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend day down",
+        "reason": "A powerful unilateral sell program that dropped 460 points from the 09:30 open with virtually no deep retracements."
+      },
+      "keep": [
+        "Noting the 08:00 SMT at the London high (26,524.00) which correctly flagged institutional distribution."
+      ],
+      "messages": {
+        "right": [
+          "07:45 Top-down: SMT London high: NQ took it, ES failed (bearish)."
+        ],
+        "wrong": [
+          "09:16 Pre-open read: LONG biased into monthly discount support while ignoring the morning SMT rejection."
+        ]
+      },
+      "lessons": [
+        "When a 15m/30m SMT prints at a major session high pre-market, immediately discard any pre-open long bias.",
+        "Never buy a retracement when price rejects the overnight high with an SMT and aggressive selling delta."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe pre-open read wanted a long continuation from monthly discount support and previous day equilibrium (26,474.88), looking for price to hold above the NY AM killzone low of 26,460.50 and absorb sellers near the wick CE at 26,442.75. The primary draw was pegged at the London high of 26,524.00, with secondary expansion aiming for the overnight high at 26,579.00. The plan relied on the 09:50\u201310:10 macro window to trigger bullish displacement.\n\n## What actually happened\nThe session opened at 26,463.75, spiked immediately to a high of 26,544.00 at 09:30 (taking the London high of 26,524.00), and met immediate, heavy distribution. The market printed a sharp SMT against ES, which failed to take its equivalent high. From that 09:30 high, price reversed into an aggressive, one-way sell program, dropping straight through the morning levels to hit a low of 26,185.25 by 10:15. After a brief lunch retracement to 26,411.75, the afternoon session continued the waterfall drop, making a low of 26,001.00 at 15:55 and closing near the lows at 26,003.25, down 460.50 points on the day.\n\n## How it went\nThis was a total failure of the directional read, compounded by a plan that stubbornly looked for longs into a massive distribution event. While the top-down automated alerts correctly identified the SMT at the London high at 07:45 and 08:00, Bias 1 ignored the distribution warning and called for a long continuation. The market delivered the exact opposite: a classic A+ trend-day-down sell program following a failed auction at the session high.\n\n## The day as a whole\nThe day took the shape of an unmitigated trend day down, dropping 460.50 points (-1.7%) and closing right at the 0.4% mark of its daily range after printing a low of 26,001.00. Afternoon price action offered zero relief for longs, grinding lower through lunch and into the PM close. Bias 1 was completely wrong on the narrative, while the SMT alerts and Sigma short scripts captured the true underlying distribution.\n\n## The posts today\nRight: The 07:45 top-down alert noting \"SMT London high: NQ took it, ES failed (bearish).\" Wrong: The 09:16 pre-open read insisting on a LONG bias right into the teeth of an institutional SMT distribution setup. The contradiction between the automated SMT warning and the final Bias 1 long brief highlights the danger of overriding structural warning signs.\n\n## What to do differently\n1. Treat an SMT at a session high (NQ taking it while ES fails) as an absolute veto against any long bias.\n2. Respect the 08:00 SMT alerts as primary execution triggers rather than mere background context.\n3. When price opens right into a major liquidity pool and rejects with volume delta, immediately flip the bias to match the distribution.",
+    "trade_11": {
+      "date": "2026-12-15",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 26504.0,
+      "at": "09:30",
+      "r": 2.18,
+      "mfe_r": 2.39,
+      "mae_r": 0.71,
+      "label": "\u2705 the plan worked",
+      "stop": 26560.0,
+      "target": 26382.0,
+      "risk_pts": 56.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "OVN VAH",
+      "points": 121.58,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 243.16,
+          "net": 241.66
+        },
+        "5 MNQ": {
+          "gross": 1215.8,
+          "net": 1208.3
+        },
+        "1 NQ": {
+          "gross": 2431.6,
+          "net": 2426.6
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-15",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 26504.0,
+      "at": "09:30",
+      "r": 2.18,
+      "mfe_r": 2.39,
+      "mae_r": 0.71,
+      "label": "\u2705 the plan worked",
+      "stop": 26560.0,
+      "target": 26382.0,
+      "risk_pts": 56.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "OVN VAH",
+      "points": 121.58,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 243.16,
+          "net": 241.66
+        },
+        "5 MNQ": {
+          "gross": 1215.8,
+          "net": 1208.3
+        },
+        "1 NQ": {
+          "gross": 2431.6,
+          "net": 2426.6
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-15",
+      "bars": 194,
+      "premarket": {
+        "open": 26417.5,
+        "high": 26579.0,
+        "low": 26340.75,
+        "close": 26462.5,
+        "at_high": "08:10",
+        "at_low": "05:50"
+      },
+      "am": {
+        "open": 26463.75,
+        "high": 26544.0,
+        "low": 26185.25,
+        "close": 26212.5,
+        "at_high": "09:30",
+        "at_low": "10:15"
+      },
+      "lunch": {
+        "open": 26213.25,
+        "high": 26411.75,
+        "low": 26212.5,
+        "close": 26248.25,
+        "at_high": "11:20",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 26249.0,
+        "high": 26339.75,
+        "low": 26001.0,
+        "close": 26003.25,
+        "at_high": "14:25",
+        "at_low": "15:55"
+      },
+      "rth": {
+        "open": 26463.75,
+        "high": 26544.0,
+        "low": 26001.0,
+        "close": 26003.25,
+        "at_high": "09:30",
+        "at_low": "15:55",
+        "net": -460.5,
+        "shape": "trend down",
+        "close_in_range_pct": 0.4
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
