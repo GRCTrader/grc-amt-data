@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-15T04:04",
-  "price": 26172.75,
+  "asof": "2026-12-15T04:19",
+  "price": 26149.5,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -17,25 +17,25 @@
       "context_bias": -1,
       "context_draw": 25907.5,
       "trade_bias": -1,
-      "trade_draw": 26136.5,
+      "trade_draw": 26142.5,
       "aligned": true,
       "in_zone": true,
       "manipulated": true,
-      "confirmed": false,
+      "confirmed": true,
       "confirm": {
-        "state": 1,
-        "swing_high": 26182.25,
-        "swing_low": 26139.5,
-        "break_t": "2026-12-15T04:00:00",
-        "broke": 26159.75,
-        "stop": 26139.5
+        "state": -1,
+        "swing_high": 26162.75,
+        "swing_low": null,
+        "break_t": "2026-12-15T04:17:00",
+        "broke": 26153.25,
+        "stop": 26177.0
       },
-      "step": "LOOK",
-      "now": "Look for shorts: wait for a 1m close below 26139.50",
+      "step": "GO",
+      "now": "1m confirmed down through 26153.25. Target 26136.50, stop 26177.00",
       "target": 26136.5,
-      "stop": null,
-      "price": 26172.75,
-      "bias_hi": 26182.25,
+      "stop": 26177.0,
+      "price": 26149.5,
+      "bias_hi": 26184.5,
       "bias_lo": 26142.5
     },
     "1H": {
@@ -60,7 +60,7 @@
       "confirm": {
         "state": -1,
         "swing_high": 26201.5,
-        "swing_low": 26138.25,
+        "swing_low": 26136.5,
         "break_t": "2026-12-15T02:55:00",
         "broke": 26213.25,
         "stop": 26249.5
@@ -69,7 +69,7 @@
       "now": "5m confirmed down through 26213.25. Target 26060.00, stop 26249.50",
       "target": 26060.0,
       "stop": 26249.5,
-      "price": 26172.75,
+      "price": 26149.5,
       "bias_hi": 26249.5,
       "bias_lo": 26136.5
     },
@@ -104,7 +104,7 @@
       "now": "Look for shorts: wait for a 15m close below 26142.25",
       "target": 25907.5,
       "stop": null,
-      "price": 26172.75,
+      "price": 26149.5,
       "bias_hi": 26249.5,
       "bias_lo": 25974.75
     },
@@ -139,7 +139,7 @@
       "now": "Look for shorts: wait for a 1H close below 25974.75",
       "target": 25638.25,
       "stop": null,
-      "price": 26172.75,
+      "price": 26149.5,
       "bias_hi": 26717.0,
       "bias_lo": 25907.5
     }
@@ -197,19 +197,19 @@
       "open": 26142.5,
       "t0": "2026-12-15T04:00:00",
       "prev_t0": "2026-12-15T03:00:00",
-      "hi": 26182.25,
+      "hi": 26184.5,
       "lo": 26142.5
     },
     "15m": {
       "bias": -1,
-      "why": "closed below the previous low",
-      "draw": 26136.5,
+      "why": "ran the previous high and failed",
+      "draw": 26142.5,
       "reached": false,
-      "open": 26142.5,
-      "t0": "2026-12-15T04:00:00",
-      "prev_t0": "2026-12-15T03:45:00",
-      "hi": 26182.25,
-      "lo": 26142.5
+      "open": 26156.0,
+      "t0": "2026-12-15T04:15:00",
+      "prev_t0": "2026-12-15T04:00:00",
+      "hi": 26162.75,
+      "lo": 26145.5
     }
   },
   "po3": {
@@ -234,7 +234,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 4.01,
+      "sd_now": 4.03,
       "read": "beyond -4: one-sided delivery - next obvious target",
       "zone_reacc": [
         28354.75,
@@ -267,7 +267,7 @@
         "-4.5": 24133.38,
         "-5": 23898.5
       },
-      "sd_now": 0.16,
+      "sd_now": 0.21,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         25307.75,
@@ -300,8 +300,8 @@
         "-4.5": 26296.25,
         "-5": 26311.5
       },
-      "sd_now": 0.45,
-      "read": "expansion running - next -2/-2.5 re-accumulation",
+      "sd_now": -0.31,
+      "read": "back through the leg start - not running",
       "zone_reacc": [
         26220.0,
         26235.25
@@ -333,7 +333,7 @@
         "-4.5": 25691.25,
         "-5": 25640.5
       },
-      "sd_now": -0.24,
+      "sd_now": -0.01,
       "read": "back through the leg start - not running",
       "zone_reacc": [
         25945.0,
@@ -366,7 +366,7 @@
         "-4.5": 26039.25,
         "-5": 26023.25
       },
-      "sd_now": 0.33,
+      "sd_now": 1.05,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         26119.25,
@@ -388,15 +388,15 @@
     }
   ],
   "cvd": {
-    "cvd": -158,
-    "last30_price": -17.75,
-    "last30_cvd": 43,
+    "cvd": -124,
+    "last30_price": 2.75,
+    "last30_cvd": 31,
     "divergence": null
   },
   "qs": {
-    "digits": "334",
+    "digits": "343",
     "class": "other",
-    "next_s9": "04:13"
+    "next_s9": "04:47"
   },
   "dictionary": {
     "draw": {
@@ -537,7 +537,7 @@
     },
     "open": 1
   },
-  "updated": "2026-12-15T04:05-05:00",
+  "updated": "2026-12-15T04:20-05:00",
   "gex": {
     "flip_nq": 26775,
     "call_wall_nq": 26735,
