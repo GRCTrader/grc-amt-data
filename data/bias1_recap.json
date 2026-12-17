@@ -3216,5 +3216,168 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "written_at": "2026-12-17T16:15:11-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "C",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "The long breakout plan bought the exact London high at 27064.5 right into an SMT distribution print and was stopped out before the trend day unfolded.",
+        "wanted": "A retracement into yesterday's high or half-gap after 09:40 for long absorption toward equal highs and London high 27,054.00.",
+        "happened": "Price opened directly at the overnight high, spiked to the high of day during the first print, and trended straight up +690 points without a meaningful retracement.",
+        "model_called": "C",
+        "model_actual": "trend_up",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "C",
+        "reason": "The higher-timeframe bullish bias was correct, but the execution plan faded the opening momentum and bought the absolute high."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend up",
+        "reason": "A persistent unilateral trend day that opened near the high and spent the entire session grinding upward into a 98.0% close of the daily range."
+      },
+      "keep": [
+        "Recognising the higher-timeframe discount structure and bullish daily bias.",
+        "Marking the London high at 27,054.00 as a key intermediate objective."
+      ],
+      "messages": {
+        "right": [
+          "07:22 \ud83c\uddec\ud83c\udde7 London HIGH taken first at 07:21 (27,054.00)"
+        ],
+        "wrong": [
+          "07:00 \ud83d\udd3b SMT (30m) \u00b7 Thu 04:30 swing high: ES took its high 7,124.00 and closed back inside, NQ did not take 27,054.00. Distribution: short bias confirmation..."
+        ]
+      },
+      "lessons": [
+        "Do not buy a breakout directly at the overnight high when an SMT distribution warning has just printed.",
+        "On a high-momentum expansion day where London high is already tested in pre-market, wait for a lower-timeframe Change in State of Delivery (CISD) rather than placing a resting stop-entry on the high."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe 09:16 read came in with a higher-timeframe **LONG** bias, noting that price sat at 45% of the monthly range in discount while trading above yesterday's high of 26,646.25 with a 247.25-point opening gap. The desired execution wanted price to retrace to yesterday's high 26,646.25 or half-gap 26,637.12 after 09:40 ET, showing order-flow absorption before entering long to target equal highs at 26,772.75, 26,824.00, and the London high at 27,054.00, with a stop below Asia open 26,588.50. The frozen execution plan at 09:16 took a different approach, entering immediately at the opening bell: a long stop-entry triggered at the overnight high of 27,064.5 with a 75-point cap stop at 26,989.5.\n\n## What actually happened\nIn the pre-market session (04:00\u201309:30 ET), NQ drove aggressively from an early low of 26,885.50 up to test the overnight high of 27,064.50 at 07:25 ET, consolidating into the 09:30 open near 27,006.75. At the 09:30 bell, the long plan immediately filled at 27,064.5. Within minutes, the market printed its low of the NY session at 26,985.00, breaching the 75-point stop at 26,989.50 for a full -1.00R loss (-75.50 pts) at 09:30. Following the stop-out, price did not retrace or offer a secondary entry; instead, it reversed violently upward, printing a trend day that climbed through the lunch macro (high 27,626.75 at 13:25) and ground into the NY PM session to close near the absolute highs at 27,697.50 (+690.25 net points, closing 98.0% up the daily range).\n\n## How it went\nThis was a case of a correct directional read coupled with a flawed entry execution model. The higher-timeframe bullish bias and the target draw (London high at 27,054.00) were entirely correct. However, buying a breakout stop-entry directly at the overnight high (27,064.50) without waiting for a retest or a lower-timeframe Change in State of Delivery (CISD) violated the core playbook rule against chasing in premium and ignoring opening momentum. Furthermore, the bot's SMT alerts warned of distribution at the London high right before the open, yet the frozen plan bought right into the ceiling. The stop-loss did its mechanical job on a bad fill, but the trade failed to wait for the planned 09:40\u201310:10 ET macro window.\n\n## The day as a whole\nThursday was a textbook unilateral trend day up, defying the predicted scenario C. After sweeping the overnight high at the open and purging early long liquidity, the market experienced zero meaningful retracements, riding the 8:30 Philly Fed cooler print and rate-cut optimism straight into a 690-point expansion. While Bias 2 correctly flagged short-side distribution markers early on, it was fundamentally misaligned with the massive institutional accumulation driving the trend. In hindsight, the morning read correctly identified the bullish destination but erred by attempting to frictionlessly break out at the very high of the pre-market range rather than waiting for the structured discount retracement outlined in the narrative text.\n\n## The posts today\n- **Right:** At `07:22`, the alert correctly confirmed: `\ud83c\uddec\ud83c\udde7 London HIGH taken first at 07:21 (27,054.00)`.\n- **Wrong:** At `07:00`, the SMT alert stated: `Distribution: short bias confirmation...`, which mischaracterized a runaway trend day as a distribution short setup.\n- **Contradiction:** The 09:16 pre-open narrative explicitly wanted a retracement to `yesterday's high 26,646.25 or half gap 26,637.12 after 09:40 ET`, yet the frozen execution plan immediately fired a raw breakout long at `27,064.50` at the 09:30 open.\n\n## What to do differently\n1. Adhere strictly to the narrative text: if the pre-open read calls for a retracement to value (half-gap or prior high) after 09:40, do not override it with a 09:30 stop-entry at the extreme high of the overnight range.\n2. Respect SMT distribution warnings at key HTF levels (like the London high) by pausing breakout triggers until lower-timeframe absorption and a confirmed CISD close validate the continuation.",
+    "trade_11": {
+      "date": "2026-12-17",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27064.5,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.54,
+      "mae_r": 1.06,
+      "label": "\u274c the plan was stopped",
+      "stop": 26989.5,
+      "target": null,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN H",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-17",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27064.5,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.54,
+      "mae_r": 1.06,
+      "label": "\u274c the plan was stopped",
+      "stop": 26989.5,
+      "target": null,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN H",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-17",
+      "bars": 193,
+      "premarket": {
+        "open": 26888.75,
+        "high": 27064.5,
+        "low": 26885.5,
+        "close": 27006.75,
+        "at_high": "07:25",
+        "at_low": "04:00"
+      },
+      "am": {
+        "open": 27007.25,
+        "high": 27396.25,
+        "low": 26985.0,
+        "close": 27355.25,
+        "at_high": "10:10",
+        "at_low": "09:30"
+      },
+      "lunch": {
+        "open": 27355.0,
+        "high": 27626.75,
+        "low": 27343.0,
+        "close": 27618.25,
+        "at_high": "13:25",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 27618.5,
+        "high": 27712.0,
+        "low": 27523.5,
+        "close": 27697.5,
+        "at_high": "15:55",
+        "at_low": "14:30"
+      },
+      "rth": {
+        "open": 27007.25,
+        "high": 27712.0,
+        "low": 26985.0,
+        "close": 27697.5,
+        "at_high": "15:55",
+        "at_low": "09:30",
+        "net": 690.25,
+        "shape": "trend up",
+        "close_in_range_pct": 98.0
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
