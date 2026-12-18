@@ -1,99 +1,100 @@
 {
-  "asof": "2026-12-17 11:02 ET",
-  "slot": "11:01",
-  "price": 27363.5,
-  "bias": "LONG",
+  "asof": "2026-12-18 09:34 ET",
+  "slot": "09:31",
+  "price": 27604.25,
+  "bias": "NEUTRAL",
   "scenarios": [
     {
-      "model": "trend_up",
-      "probability": 36.7,
-      "base_rate": 33,
+      "model": "trend_down",
+      "probability": 24.8,
+      "base_rate": 14,
       "drivers": [
-        "+ open above value",
-        "+ already 100% long overnight \u2014 historically a continuation tell, not a fade",
-        "\u2212 25 similar days: 60% historically",
-        "calibrated: engine 69%; base rate 13%"
+        "\u2212 open not below value",
+        "+ already 100% short overnight \u2014 historically a continuation tell, not a squeeze risk",
+        "\u2212 large +GEX dampens trends",
+        "+ calibration: engine ran cold on this model (29% real vs 25% claimed, about 53 days of evidence)",
+        "calibrated: engine 21%; base rate 17%; engine runs cold on this one (2.29x)"
       ],
-      "engine_probability": 69
-    },
-    {
-      "model": "range_expansion",
-      "probability": 24.6,
-      "base_rate": 31,
-      "drivers": [
-        "\u2212 25 similar days: 20% historically",
-        "calibrated: engine 29%; base rate 30%"
-      ],
-      "engine_probability": 29
+      "engine_probability": 21
     },
     {
       "model": "rotational_balance",
-      "probability": 10.4,
-      "base_rate": 14,
+      "probability": 18.6,
+      "base_rate": 29,
       "drivers": [
+        "+ open inside value",
         "\u2212 gap argues against balance",
         "+ +GEX pins price",
-        "+ price above gamma flip 26810 in +GEX \u2014 rotation regime",
-        "\u2212 25 similar days: 0% historically",
-        "+ calibration: engine ran cold on this model (19% real vs 12% claimed, about 70 days of evidence)",
-        "calibrated: engine 17%; base rate 15%; engine runs hot on this one (0.67x)"
+        "+ price above gamma flip 27475 in +GEX \u2014 rotation regime",
+        "\u2212 25 similar days: 24% historically",
+        "+ calibration: engine ran cold on this model (19% real vs 12% claimed, about 71 days of evidence)",
+        "calibrated: engine 51%; base rate 15%; engine runs hot on this one (0.67x)"
       ],
-      "engine_probability": 17
+      "engine_probability": 51
     },
     {
-      "model": "mean_reversion",
-      "probability": 8.2,
-      "base_rate": 12,
+      "model": "range_expansion",
+      "probability": 17.3,
+      "base_rate": 14,
       "drivers": [
-        "\u2212 extended open far from POC \u2014 mild discount; an extended gap doesn't reliably snap back",
-        "+ +GEX favors fade-the-extreme",
-        "+ price above gamma flip 26810 in +GEX \u2014 rotation regime",
-        "+ calibration: engine ran cold on this model (12% real vs 9% claimed, about 32 days of evidence)",
-        "calibrated: engine 15%; base rate 6%"
+        "\u2212 OVN range compressed \u2014 discount; compression here doesn't reliably release into RTH",
+        "+ 25 similar days: 32% historically",
+        "calibrated: engine 14%; base rate 30%"
       ],
-      "engine_probability": 15
+      "engine_probability": 14
+    },
+    {
+      "model": "short_covering",
+      "probability": 11.0,
+      "base_rate": 11,
+      "drivers": [
+        "+ 100% short overnight into strength \u2014 trapped shorts",
+        "+ calibration: engine ran cold on this model (18% real vs 13% claimed, about 27 days of evidence)",
+        "calibrated: engine 13%; base rate 6%; engine runs cold on this one (1.72x)"
+      ],
+      "engine_probability": 13
     }
   ],
   "invalidations": [
     {
-      "scenario": "trend_up",
-      "status": "armed",
-      "condition": "close_below",
-      "level": 26549.0,
-      "closes_needed": 2,
-      "meaning": "trend_up dead \u2014 acceptance back below POC 26549.0"
-    },
-    {
-      "scenario": "trend_up",
-      "status": "armed",
-      "condition": "close_below",
-      "level": 26725.0,
-      "closes_needed": 2,
-      "meaning": "\u26a1 GAMMA: acceptance below the put wall 26725 \u2014 hedged floor becomes trapdoor, liquidation can ACCELERATE. Don't knife-catch; shorts get fuel."
-    },
-    {
-      "scenario": "trend_up",
+      "scenario": "trend_down",
       "status": "armed",
       "condition": "close_above",
-      "level": 28175.0,
+      "level": 27663.0,
       "closes_needed": 2,
-      "meaning": "\u26a1 GAMMA: acceptance above the call wall 28175 \u2014 hedged ceiling becomes launchpad, dealers chase upside. Don't fade acceptance; longs get fuel."
+      "meaning": "trend_down dead \u2014 acceptance back above POC 27663.0"
+    },
+    {
+      "scenario": "trend_down",
+      "status": "armed",
+      "condition": "close_below",
+      "level": 27185.0,
+      "closes_needed": 2,
+      "meaning": "\u26a1 GAMMA: acceptance below the put wall 27185 \u2014 hedged floor becomes trapdoor, liquidation can ACCELERATE. Don't knife-catch; shorts get fuel."
+    },
+    {
+      "scenario": "trend_down",
+      "status": "near",
+      "condition": "close_above",
+      "level": 27600.0,
+      "closes_needed": 2,
+      "meaning": "\u26a1 GAMMA: acceptance above the call wall 27600 \u2014 hedged ceiling becomes launchpad, dealers chase upside. Don't fade acceptance; longs get fuel."
     },
     {
       "scenario": "wrong_if",
       "status": "armed",
-      "condition": "close_below",
-      "level": 26962.0,
+      "condition": "close_above",
+      "level": 27663.0,
       "closes_needed": 2,
       "kind": "wrong_if",
-      "meaning": "09:16 read's wrong-if: Acceptance back below OVN VAH 26962.0 and breakdown below gamma flip 26810.0 kills the bullish continuation read.",
+      "meaning": "09:16 read's wrong-if: Acceptance and hold above RTH POC / VAH cluster at 27663.0 invalidates the short-side rotational/trend-down primary thesis.",
       "bias": "LONG"
     }
   ],
   "gex": {
-    "total_gex_bn": 1.05,
-    "flip_nq": 26810,
-    "call_wall_nq": 28175,
-    "put_wall_nq": 26725
+    "total_gex_bn": 2.62,
+    "flip_nq": 27475,
+    "call_wall_nq": 27600,
+    "put_wall_nq": 27185
   }
 }
