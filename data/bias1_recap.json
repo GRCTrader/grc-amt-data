@@ -3379,5 +3379,169 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "written_at": "2026-12-18T16:21:53-05:00",
+    "grades": {
+      "plan": "A",
+      "plan_source": "measured",
+      "read": "B",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The directional bias was correct (long), but the day-model (short covering trend day) blew past the planned rotation targets as price trended 546 points higher.",
+        "wanted": "Price to hold the NY AM low at 27,491.25, absorb passive sellers, and rotate toward the Asia and London highs.",
+        "happened": "Price printed a low of 27,519.25 at the 09:30 open, immediately initiated a buying program, and trended unilaterally upward all day to close at 28,129.50.",
+        "model_called": "range rotation",
+        "model_actual": "trend day up",
+        "model_correct": false,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "B",
+        "reason": "The higher-timeframe bullish bias correctly identified that price was trading in premium within a strong monthly/weekly OTF up environment, but underestimated the magnitude of the expansion."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "Trend day up / short covering expansion",
+        "reason": "A clean, unilateral expansion day that drove straight from the morning low through all structural resistance zones, closing at the absolute highs (+546.25 pts)."
+      },
+      "keep": [
+        "Prioritizing long setups when price is supported by higher-timeframe alignment and open-auction context.",
+        "Respecting the rule to stand aside or buy the sweep rather than chasing an arbitrary level."
+      ],
+      "messages": {
+        "right": [
+          "05:01 London read correctly called the London session LONG expansion up to 27,552.25.",
+          "09:19 NY AM read correctly identified the bullish bias and the potential trap for trapped shorts toward the ONH."
+        ],
+        "wrong": [
+          "09:16 Bias 1 plan set short rotation triggers at OVN POC (27,495.00) which were completely detached from the explosive upward delivery of the day."
+        ]
+      },
+      "lessons": [
+        "On a trend day where higher-timeframe boundaries are broken with high volume delta, do not cap upside continuation with static R-multiple targets.",
+        "When order flow shows aggressive buying outliers (e.g., 931 contracts at 08:41), treat any brief dip below value as high-probability accumulation rather than a reversal short."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning read established a higher-timeframe bullish bias, noting that NQ was trading in the premium of the previous month and day ranges. The explicit map wanted price to hold above the NY AM low at 27,491.25 and absorb passive sellers near the 09:30 open before expanding toward the Asia high at 27,547.00 and the London high at 27,576.25. The frozen plan set a long trigger at the overnight VAH of 27,597.00 with a 75-point stop and targets at the previous day's VAH/POC (27,663.00) and settle (27,694.00), alongside a symmetrical short plan if price broke 27,495.00.\n\n## What actually happened\nThe session opened at 27,583.25, dipping immediately to an RTH low of 27,519.25 at 09:30\u2014safely above the invalidation level. Order flow alerts flagged massive buying anomalies (931 contracts with +603 delta at 08:41, absorbed and re-accepted). Price ripped through the overnight VAH trigger at 27,597.00 during the 09:35 candle, hit the first target zone, and never looked back. Lunch saw further relentless upside expansion, pushing to a high of 28,092.75 by 12:25. The afternoon session sustained the bid, grinding to a high of 28,136.25 just before the close and settling near the absolute high at 28,129.50, netting a massive +546.25 point trend day up.\n\n## How it went\nThis was a classic case of a correct directional read coupled with a restrictive execution plan. The bias was spot on\u2014longs were the only side of the market worth playing. However, the frozen plan treated the session like a normal rotational day, capping the upside at 27,694.00 (Settle) and setting a short-side rotation bracket that was entirely invalidated by the aggressive accumulation visible in the pre-market delta. The read caught the correct tide, but the plan failed to recognise that an expansion out of overnight value on massive institutional buying volume would morph into a unilateral F-U style trend day. \n\n## The day as a whole\nFriday delivered an exemplary trend day up (short-covering expansion). After an initial morning low probe that tested buyer resilience, price launched out of its balance area and spent the entire afternoon printing higher highs across every killzone. It completely ignored static resistance levels and closed at 98.9% of its daily range. Comparing Bias 1 and Bias 2, Bias 1's underlying bullish directional orientation captured the correct side of the tape, whereas any short-side scenario was obliterated by the sheer force of the expansion.\n\n## The posts today\n- **05:01 (Right):** The London read correctly forecasted the upside continuation off the London low.\n- **08:42 (Right):** The order flow alert flagged an outlier buying bar (931 contracts, +603 delta), correctly identifying institutional accumulation at the lows.\n- **09:16 (Contradictory / Limiting):** The Bias 1 short plan (shorting a break below 27,495.00) contradicted the heavy cumulative delta and the higher-timeframe bullish regime alignment, risking a counter-trend position in a runaway market.\n\n## What to do differently\n1. **Recognize Expansion Signatures:** When pre-market delta shows massive institutional buying blocks (like the 931-contract outlier at 08:41), widen or remove static short rotation levels from the plan.\n2. **Dynamic Target Management:** On days where price breaches overnight value with high-velocity displacement, switch from fixed R-multiple targets to higher-timeframe liquidity draws (such as standard deviation projections or naked daily FVGs).",
+    "trade_11": {
+      "date": "2026-12-18",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 27597.0,
+      "at": "09:35",
+      "r": 0.88,
+      "mfe_r": 0.88,
+      "mae_r": 0.29,
+      "label": "\u2705 the plan worked",
+      "stop": 27522.0,
+      "target": 27663.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": 65.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 131.0,
+          "net": 129.5
+        },
+        "5 MNQ": {
+          "gross": 655.0,
+          "net": 647.5
+        },
+        "1 NQ": {
+          "gross": 1310.0,
+          "net": 1305.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-18",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 27597.0,
+      "at": "09:35",
+      "r": 0.88,
+      "mfe_r": 0.88,
+      "mae_r": 0.29,
+      "label": "\u2705 the plan worked",
+      "stop": 27522.0,
+      "target": 27663.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": 65.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 131.0,
+          "net": 129.5
+        },
+        "5 MNQ": {
+          "gross": 655.0,
+          "net": 647.5
+        },
+        "1 NQ": {
+          "gross": 1310.0,
+          "net": 1305.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-18",
+      "bars": 195,
+      "premarket": {
+        "open": 27491.25,
+        "high": 27644.0,
+        "low": 27467.25,
+        "close": 27584.75,
+        "at_high": "09:25",
+        "at_low": "04:05"
+      },
+      "am": {
+        "open": 27583.25,
+        "high": 27895.75,
+        "low": 27519.25,
+        "close": 27885.75,
+        "at_high": "10:55",
+        "at_low": "09:30"
+      },
+      "lunch": {
+        "open": 27886.0,
+        "high": 28092.75,
+        "low": 27884.0,
+        "close": 28044.75,
+        "at_high": "12:25",
+        "at_low": "11:05"
+      },
+      "pm": {
+        "open": 28044.75,
+        "high": 28136.25,
+        "low": 28019.5,
+        "close": 28129.5,
+        "at_high": "15:55",
+        "at_low": "13:35"
+      },
+      "rth": {
+        "open": 27583.25,
+        "high": 28136.25,
+        "low": 27519.25,
+        "close": 28129.5,
+        "at_high": "15:55",
+        "at_low": "09:30",
+        "net": 546.25,
+        "shape": "trend up",
+        "close_in_range_pct": 98.9
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
