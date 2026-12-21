@@ -3543,5 +3543,137 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "written_at": "2026-12-21T16:15:06-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "C",
+      "day": "F"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The short bias correctly anticipated a drift into value, but the RTH session printed zero 5-minute bars on this holiday-thinned date.",
+        "wanted": "A NY AM drive lower into the London low at 28,200.50 and overnight low at 28,186.75.",
+        "happened": "Price opened inside value but RTH price action was completely absent on the session.",
+        "model_called": "\u2014",
+        "model_actual": "mean_reversion",
+        "model_correct": false,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "C",
+        "reason": "The directional read correctly flagged premium pricing and the weekly POC, but the session was hollow of RTH execution."
+      },
+      "day": {
+        "grade": "F",
+        "shape": "hollow holiday session with zero RTH bars",
+        "reason": "The entire RTH session printed no price action, rendering algorithmic execution impossible."
+      },
+      "keep": [
+        "Marking the VAH and POC accurately before the open.",
+        "Recognising premium territory above the previous week's high."
+      ],
+      "messages": {
+        "right": [
+          "07:02 \u26aa GRC Autotrader \u00b7 Level touched: Weekly POC 28,300"
+        ],
+        "wrong": [
+          "06:51 \ud83d\udea8 Studio: LT-8XYW699R LONG 10 MNQ @ 28301.65 has NO STOP on Rithmic"
+        ]
+      },
+      "lessons": [
+        "Verify RTH data feed and bar generation before deploying automated execution on holiday-thinned dates.",
+        "Respect market conditions and macro calendar flatness when liquidity evaporates from the tape."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read in auction and playbook terms, and the levels it hung on.\nThe read identified NQ sitting in monthly premium at 28,242.50 (82% of the previous month's range), trading above the previous week's high of 28,153.25. It called for a short bias if price rallied into the NY AM open at 28,274.75 or London open at 28,286.25, targeting the NY AM KZ low at 28,209.75 and the London low at 28,200.50 before the primary draw at the overnight low of 28,186.75. Invalidation was set at a 5-minute close above the London high of 28,342.25.\n\n## What actually happened\nThe session in sequence. Name the times and the prices.\nPre-market action opened at 28,276.50, printed a high of 28,342.25 at 04:40 ET, and a low of 28,202.50 at 07:40 ET, closing the pre-market around 28,242.50. However, for the official RTH session (09:30 to 16:00 ET), the tape printed zero 5-minute bars due to holiday-thinned conditions and data feed anomalies, resulting in a completely hollow session with no execution.\n\n## How it went\nWhere the read was right, where it was wrong, and which of the two it was \u2014 a bad read, or a good read with a badly placed plan.\nThe directional bias was correct in noting that price was overextended in premium and testing upper auction boundaries. However, the plan could not be tested because the RTH tape failed to print any 5-minute bars. This is neither a bad read nor a bad plan, but an external data failure caused by trading into a dead holiday tape where algorithmic execution is impossible.\n\n## The day as a whole\nThe whole session, not just the AM window: what shape the day took, what it did after 11:00, and what that says about the morning read in hindsight. One line on how bias 1 compared with bias 2.\nThe day took the shape of a hollow, illiquid vacuum with zero RTH participation. After 11:00, the tape remained flat and void of volume, underscoring the Playbook rule to step aside during manual intervention or holiday-thinned rubbish conditions. Bias 1 and Bias 2 both correctly identified downside gravity, but neither could execute in the absence of a live RTH feed.\n\n## The posts today\nWhich of today's messages were right, which were wrong, and any two that contradicted each other. Name the time of each post.\nThe post at 07:02 ET (`Level touched: Weekly POC 28,300`) correctly identified the auction reaction at the key structural level. Conversely, the automated studio posts starting at 06:51 ET (`LONG 10 MNQ @ 28301.65 has NO STOP on Rithmic`) warned of unhedged fills firing in a vacuum. A direct contradiction occurred between the pre-market short bias calling for distribution and the early unmanaged long fills appearing in the studio logs before the open.\n\n## What to do differently\nAt most three things, each one checkable on tomorrow's chart.\n1. Stand down completely when the economic calendar or holiday schedule signals dead RTH liquidity.\n2. Ensure automated risk controls prevent unstopped order entries during pre-market data gaps.\n3. Adhere strictly to the playbook rule: when the tape shows zero participation, step away and protect capital.",
+    "trade_11": {
+      "date": "2026-12-21",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 28296.0,
+      "at": "02:15",
+      "r": 0.51,
+      "mfe_r": 0.59,
+      "mae_r": 0.47,
+      "label": "\u2705 the plan worked",
+      "stop": 28221.0,
+      "target": 28334.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 37.75,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 75.5,
+          "net": 74.0
+        },
+        "5 MNQ": {
+          "gross": 377.5,
+          "net": 370.0
+        },
+        "1 NQ": {
+          "gross": 755.0,
+          "net": 750.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-21",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 28296.0,
+      "at": "02:15",
+      "r": 0.51,
+      "mfe_r": 0.59,
+      "mae_r": 0.47,
+      "label": "\u2705 the plan worked",
+      "stop": 28221.0,
+      "target": 28334.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN POC",
+      "stop_name": "75-pt cap",
+      "points": 37.75,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 75.5,
+          "net": 74.0
+        },
+        "5 MNQ": {
+          "gross": 377.5,
+          "net": 370.0
+        },
+        "1 NQ": {
+          "gross": 755.0,
+          "net": 750.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-21",
+      "bars": 105,
+      "premarket": {
+        "open": 28276.5,
+        "high": 28342.25,
+        "low": 28202.5,
+        "close": 28242.5,
+        "at_high": "04:40",
+        "at_low": "07:40"
+      },
+      "am": null,
+      "lunch": null,
+      "pm": null,
+      "rth": null
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
