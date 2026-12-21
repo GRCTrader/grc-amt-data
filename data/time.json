@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-21 07:06:48 ET",
-  "asof_epoch": 1797854808,
+  "asof": "2026-12-21 07:11:53 ET",
+  "asof_epoch": 1797855113,
   "session_date": "2026-12-21",
   "price": {
-    "NQ": 28290.75,
-    "ES": 7414.0
+    "NQ": 28250.5,
+    "ES": 7409.25
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "New York AM",
       "start": "2026-12-21T06:00:00-05:00",
       "end": "2026-12-21T12:00:00-05:00",
-      "left_sec": 17591,
+      "left_sec": 17286,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -48,32 +48,32 @@
       "span": "block 1 of 4",
       "start": "2026-12-21T06:00:00-05:00",
       "end": "2026-12-21T07:30:00-05:00",
-      "left_sec": 1391,
+      "left_sec": 1086,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
     },
     {
       "level": "Micro",
-      "q": 2,
-      "span": "22.5 min",
-      "start": "2026-12-21T06:45:00-05:00",
-      "end": "2026-12-21T07:07:30-05:00",
-      "left_sec": 41,
-      "phase": "Q3",
-      "phase_name": "Distribution",
-      "phase_why": "The actual move. The quarter you want to be in."
-    },
-    {
-      "level": "Nano",
       "q": 3,
-      "span": "5.625 min",
-      "start": "2026-12-21T07:01:52.500000-05:00",
-      "end": "2026-12-21T07:07:30-05:00",
-      "left_sec": 41,
+      "span": "22.5 min",
+      "start": "2026-12-21T07:07:30-05:00",
+      "end": "2026-12-21T07:30:00-05:00",
+      "left_sec": 1086,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
+    },
+    {
+      "level": "Nano",
+      "q": 0,
+      "span": "5.625 min",
+      "start": "2026-12-21T07:07:30-05:00",
+      "end": "2026-12-21T07:13:07.500000-05:00",
+      "left_sec": 73,
+      "phase": "Q1",
+      "phase_name": "Accumulation",
+      "phase_why": "Range builds. The market is loading, not going anywhere."
     }
   ],
   "chains": [
@@ -81,6 +81,11 @@
       "Yearly",
       "Monthly",
       "Weekly"
+    ],
+    [
+      "90 minute",
+      "Micro",
+      "Nano"
     ]
   ],
   "true_opens": [
@@ -103,7 +108,7 @@
       "name": "true day open",
       "at": "2026-12-21T00:00:00-05:00",
       "px": 28286.25,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TSO",
@@ -117,19 +122,20 @@
       "name": "true micro-session open",
       "at": "2026-12-21T06:22:30-05:00",
       "px": 28277.0,
-      "side": "above"
+      "side": "below"
     }
   ],
   "opens_filter": {
     "above": [
-      "TMO",
+      "TMO"
+    ],
+    "below": [
       "TDO",
       "TMSO"
     ],
-    "below": [],
     "known": 3,
-    "buy_ok": false,
-    "sell_ok": true
+    "buy_ok": true,
+    "sell_ok": false
   },
   "detail": {
     "Weekly": {
@@ -146,10 +152,10 @@
         "open": 28126.0,
         "high": 28342.25,
         "low": 27988.75,
-        "close": 28290.75,
+        "close": 28250.5,
         "n": 14,
         "start": "2026-12-20T18:00:00-05:00",
-        "end": "2026-12-21T07:06:48.599430-05:00"
+        "end": "2026-12-21T07:11:53.813730-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -164,7 +170,7 @@
         "filter_ok": null
       },
       "shape": "AMD-X",
-      "shape_why": "Q1 ranged 0.4x the usual with 47% directional body - it behaved like accumulation",
+      "shape_why": "Q1 ranged 0.4x the usual with 35% directional body - it behaved like accumulation",
       "quarter": "Q1",
       "job": "Accumulation",
       "start": "2026-12-20T18:00:00-05:00",
@@ -183,11 +189,11 @@
       "cur": {
         "open": 28274.75,
         "high": 28318.0,
-        "low": 28257.25,
-        "close": 28290.75,
+        "low": 28238.5,
+        "close": 28250.5,
         "n": 2,
         "start": "2026-12-21T06:00:00-05:00",
-        "end": "2026-12-21T07:06:48.599430-05:00"
+        "end": "2026-12-21T07:11:53.813730-05:00"
       },
       "sweep": {
         "swept": null,
@@ -199,8 +205,8 @@
         "type": "bearish",
         "note": "ES took the previous quarter high, NQ did not",
         "leader": "ES",
-        "filter_ok": true,
-        "filter_note": "both above this quarter's open"
+        "filter_ok": false,
+        "filter_note": "he wants BOTH above this quarter's open for a short"
       },
       "shape": "AMD-X",
       "shape_why": "not enough history to judge Q1",
@@ -222,11 +228,11 @@
       "cur": {
         "open": 28274.75,
         "high": 28318.0,
-        "low": 28257.25,
-        "close": 28290.75,
-        "n": 66,
+        "low": 28238.5,
+        "close": 28250.5,
+        "n": 71,
         "start": "2026-12-21T06:00:00-05:00",
-        "end": "2026-12-21T07:06:48.599430-05:00"
+        "end": "2026-12-21T07:11:53.813730-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -238,11 +244,11 @@
         "type": "bearish",
         "note": "ES took the previous quarter high, NQ did not",
         "leader": "ES",
-        "filter_ok": true,
-        "filter_note": "both above this quarter's open"
+        "filter_ok": false,
+        "filter_note": "he wants BOTH above this quarter's open for a short"
       },
       "shape": "AMD-X",
-      "shape_why": "Q1 ranged 0.6x the usual with 26% directional body - it behaved like accumulation",
+      "shape_why": "Q1 ranged 0.8x the usual with 31% directional body - it behaved like accumulation",
       "quarter": "Q1",
       "job": "Accumulation",
       "start": "2026-12-21T06:00:00-05:00",
@@ -250,28 +256,28 @@
     },
     "Micro": {
       "prev": {
-        "open": 28277.0,
-        "high": 28302.75,
-        "low": 28263.0,
-        "close": 28302.75,
-        "n": 22,
-        "start": "2026-12-21T06:22:30-05:00",
-        "end": "2026-12-21T06:45:00-05:00"
-      },
-      "cur": {
         "open": 28301.5,
         "high": 28318.0,
-        "low": 28279.5,
-        "close": 28290.75,
-        "n": 21,
+        "low": 28267.75,
+        "close": 28268.25,
+        "n": 23,
         "start": "2026-12-21T06:45:00-05:00",
-        "end": "2026-12-21T07:06:48.599430-05:00"
+        "end": "2026-12-21T07:07:30-05:00"
+      },
+      "cur": {
+        "open": 28268.0,
+        "high": 28269.5,
+        "low": 28238.5,
+        "close": 28250.5,
+        "n": 3,
+        "start": "2026-12-21T07:07:30-05:00",
+        "end": "2026-12-21T07:11:53.813730-05:00"
       },
       "sweep": {
-        "swept": "high",
-        "prev_high": 28302.75,
-        "prev_low": 28263.0,
-        "note": "took the previous quarter high 28,302.75"
+        "swept": "low",
+        "prev_high": 28318.0,
+        "prev_low": 28267.75,
+        "note": "took the previous quarter low 28,267.75"
       },
       "ssmt": {
         "type": null,
@@ -281,23 +287,23 @@
       },
       "shape": "AMD-X",
       "shape_why": "Q1 ranged 0.9x the usual with 8% directional body - it behaved like accumulation",
-      "quarter": "Q3",
-      "job": "Distribution",
-      "start": "2026-12-21T06:45:00-05:00",
-      "end": "2026-12-21T07:07:30-05:00"
+      "quarter": "Q4",
+      "job": "X - continuation / reversal",
+      "start": "2026-12-21T07:07:30-05:00",
+      "end": "2026-12-21T07:30:00-05:00"
     }
   },
   "gb": {
     "on": false,
-    "minute": 6,
-    "next_in_min": 23
+    "minute": 11,
+    "next_in_min": 18
   },
   "checklist": [
     {
       "n": 1,
       "step": "Identify XAMD / AMDX",
       "ok": true,
-      "detail": "AMD-X - Q1 ranged 0.6x the usual with 26% directional body - it behaved like accumulation"
+      "detail": "AMD-X - Q1 ranged 0.8x the usual with 31% directional body - it behaved like accumulation"
     },
     {
       "n": 2,
@@ -308,14 +314,14 @@
     {
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
-      "ok": true,
-      "detail": "bearish - ES took the previous quarter high, NQ did not; both above this quarter's open; price is above 3 and below 0 of 3 true opens"
+      "ok": false,
+      "detail": "bearish - ES took the previous quarter high, NQ did not; he wants BOTH above this quarter's open for a short; price is above 1 and below 2 of 3 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 23 min"
+      "detail": "next one in 18 min"
     },
     {
       "n": 5,
