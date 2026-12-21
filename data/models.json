@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21 15:58 ET",
+  "asof": "2026-12-21 17:09 ET",
   "models": [
     {
       "model": "pdhl",
@@ -8,25 +8,25 @@
       "tally": {
         "market": {
           "mode": "market",
-          "posted": 28,
-          "taken": 27,
+          "posted": 29,
+          "taken": 28,
           "no_trade": 0,
           "wins": 10,
-          "losses": 17,
-          "win_rate": 37.0,
-          "pts": 41.5,
-          "nq_usd": 830.0,
-          "mnq_usd": 83.0,
-          "avg_pts": 1.54,
+          "losses": 18,
+          "win_rate": 35.7,
+          "pts": 28.75,
+          "nq_usd": 575.0,
+          "mnq_usd": 57.5,
+          "avg_pts": 1.03,
           "best_pts": 119.25,
           "worst_pts": -97.5,
-          "profit_factor": 1.08
+          "profit_factor": 1.06
         },
         "retest": {
           "mode": "retest",
-          "posted": 28,
+          "posted": 29,
           "taken": 25,
-          "no_trade": 3,
+          "no_trade": 4,
           "wins": 3,
           "losses": 22,
           "win_rate": 12.0,
@@ -42,7 +42,7 @@
       "setups": [
         {
           "level_key": "pdh",
-          "sim_version": null,
+          "sim_version": 4,
           "id": 35,
           "date": "2026-12-21",
           "posted_at": "2026-12-21T15:58:08.395158-05:00",
@@ -59,8 +59,185 @@
             "2R \u2014 no value area level beyond 28,299.25"
           ],
           "context": "weaker \u2014 VWAP is flat, buyers and sellers still arguing",
-          "graded": false,
-          "result": null
+          "graded": true,
+          "result": {
+            "market": {
+              "status": "session_close",
+              "side": "long",
+              "entry_mode": "market",
+              "entry": 28186.0,
+              "stop": 28103.5,
+              "targets": [
+                28299.25
+              ],
+              "targets_hit": [],
+              "notes": [],
+              "pts": -12.75,
+              "nq_usd": -255.0,
+              "mnq_usd": -25.5,
+              "mae_pts": 25.0,
+              "mfe_pts": 19.25,
+              "r_multiple": -0.15,
+              "risk_pts": 82.5,
+              "alert_px": 28168.75,
+              "live_fill": true,
+              "targets_void": [],
+              "window_end": "2026-12-21 17:00:00-05:00",
+              "exit": 28173.25,
+              "exit_at": "2026-12-21 16:59:07-05:00"
+            },
+            "retest": {
+              "status": "not_filled",
+              "side": "long",
+              "entry_mode": "retest",
+              "entry": 28136.25,
+              "stop": 28103.5,
+              "targets": [
+                28299.25
+              ],
+              "targets_hit": [],
+              "notes": [
+                "price never came back to the level"
+              ],
+              "pts": 0.0,
+              "nq_usd": 0.0,
+              "mnq_usd": 0.0,
+              "mae_pts": null,
+              "mfe_pts": null,
+              "r_multiple": null,
+              "risk_pts": null,
+              "targets_void": [],
+              "window_end": "2026-12-21 17:00:00-05:00"
+            },
+            "ladder": {
+              "market": {
+                "status": "session_close",
+                "entry_mode": "market",
+                "side": "long",
+                "entry": 28186.0,
+                "stop": 28103.5,
+                "step": 113.25,
+                "step_src": "T1",
+                "tps": [
+                  28299.25,
+                  28412.5,
+                  28525.75
+                ],
+                "legs": [
+                  3,
+                  3,
+                  2,
+                  2
+                ],
+                "reached": [
+                  false,
+                  false,
+                  false
+                ],
+                "reached_at": [
+                  null,
+                  null,
+                  null
+                ],
+                "mfe_px": 28205.25,
+                "mfe_pts": 19.25,
+                "mfe_steps": 0.17,
+                "mfe_at": "2026-12-21 15:59:00-05:00",
+                "mfe_r": 0.23,
+                "risk_pts": 82.5,
+                "nq": {
+                  "contracts": 1,
+                  "exit": 28173.25,
+                  "how": "close",
+                  "pts": -12.75,
+                  "usd": -255.0
+                },
+                "mnq": {
+                  "contracts": 10,
+                  "legs": [
+                    {
+                      "n": 3,
+                      "leg": "TP1",
+                      "exit": 28173.25,
+                      "how": "close",
+                      "pts": -12.75,
+                      "usd": -76.5
+                    },
+                    {
+                      "n": 3,
+                      "leg": "TP2",
+                      "exit": 28173.25,
+                      "how": "close",
+                      "pts": -12.75,
+                      "usd": -76.5
+                    },
+                    {
+                      "n": 2,
+                      "leg": "TP3",
+                      "exit": 28173.25,
+                      "how": "close",
+                      "pts": -12.75,
+                      "usd": -51.0
+                    },
+                    {
+                      "n": 2,
+                      "leg": "runner",
+                      "exit": 28173.25,
+                      "how": "close",
+                      "pts": -12.75,
+                      "usd": -51.0
+                    }
+                  ],
+                  "usd": -255.0,
+                  "pts_avg": -12.75
+                },
+                "notes": [],
+                "alert_px": 28168.75,
+                "live_fill": true,
+                "fill_at": "2026-12-21 15:59:00-05:00",
+                "exit_at": "2026-12-21 16:59:07-05:00"
+              },
+              "retest": {
+                "status": "not_filled",
+                "entry_mode": "retest",
+                "side": "long",
+                "entry": 28136.25,
+                "stop": 28103.5,
+                "step": 163.0,
+                "step_src": "T1",
+                "tps": [
+                  28299.25,
+                  28462.25,
+                  28625.25
+                ],
+                "legs": [
+                  3,
+                  3,
+                  2,
+                  2
+                ],
+                "reached": [
+                  false,
+                  false,
+                  false
+                ],
+                "reached_at": [
+                  null,
+                  null,
+                  null
+                ],
+                "mfe_px": null,
+                "mfe_pts": null,
+                "mfe_steps": null,
+                "mfe_at": null,
+                "mfe_r": null,
+                "risk_pts": null,
+                "nq": null,
+                "mnq": null,
+                "notes": []
+              }
+            }
+          }
         },
         {
           "level_key": "pdh",
