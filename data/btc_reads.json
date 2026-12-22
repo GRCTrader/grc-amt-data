@@ -1,12 +1,18 @@
 {
-  "asof": "2026-12-21 18:10 ET",
+  "asof": "2026-12-22 18:10 ET",
   "venue": "Binance USD-M perpetual (BTCUSDT)",
   "method": "The day runs 18:00\u219218:00 New York. Levels are the prior day's range and value area, plus Asia+London (18:00\u219209:30). The read is graded at 18:00 against the move from the read price.",
   "record": {
-    "graded": 62,
+    "graded": 63,
     "correct": 39,
-    "hit_rate": 62.9,
+    "hit_rate": 61.9,
     "by_bias": {
+      "NEUTRAL": {
+        "n": 25,
+        "correct": 17,
+        "hit_rate": 68.0,
+        "avg_move_pct": 1.66
+      },
       "SHORT": {
         "n": 24,
         "correct": 17,
@@ -18,18 +24,12 @@
         "correct": 5,
         "hit_rate": 35.7,
         "avg_move_pct": 1.27
-      },
-      "NEUTRAL": {
-        "n": 24,
-        "correct": 17,
-        "hit_rate": 70.8,
-        "avg_move_pct": 1.42
       }
     },
     "sims": {
       "bias": {
         "trades": 38,
-        "no_trade": 24,
+        "no_trade": 25,
         "wins": 14,
         "record": "14\u201324",
         "total_r": 14.59,
@@ -38,19 +38,78 @@
         "avg_pct": 0.01
       },
       "plan": {
-        "trades": 61,
+        "trades": 62,
         "no_trade": 1,
         "wins": 37,
-        "record": "37\u201324",
-        "total_r": -0.72,
-        "avg_r": -0.01,
-        "usd_per_coin": 1036.8,
-        "avg_pct": 0.01
+        "record": "37\u201325",
+        "total_r": -1.72,
+        "avg_r": -0.03,
+        "usd_per_coin": 536.8,
+        "avg_pct": -0.0
       }
     }
   },
   "sim_note": "bias = take the side at the read price, stop at the nearest level the other way, target the next level along. plan = wait for a trigger to be accepted, then trade it from there. Both are 1 coin, no costs.",
   "reads": [
+    {
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T08:45:03.640977-05:00",
+      "price": 45181.2,
+      "bias": "NEUTRAL",
+      "location": "inside prior value",
+      "note": "Inside yesterday's value (44,638\u201345,612), around above the point of control 45,112. Balance until one edge is accepted \u2014 the edges are the trade, not the middle.",
+      "levels": {
+        "prior_high": 46450.0,
+        "prior_low": 44413.9,
+        "vah": 45612.5,
+        "poc": 45112.5,
+        "val": 44637.5,
+        "ovn_high": 45890.0,
+        "ovn_low": 44610.0,
+        "adr_14": 1574.37,
+        "basis": -13.44
+      },
+      "up_level": 45612.5,
+      "dn_level": 45112.5,
+      "result": {
+        "status": "graded",
+        "bias": "NEUTRAL",
+        "correct": false,
+        "from_price": 45181.2,
+        "close": 48551.7,
+        "move": 3370.5,
+        "move_pct": 7.46,
+        "high": 49580.0,
+        "low": 44922.0,
+        "up_pct": 9.74,
+        "down_pct": -0.57,
+        "trigger_first": "down",
+        "trigger_at": "2026-12-22T08:50:00-05:00",
+        "bars": 111,
+        "sim": {
+          "bias": {
+            "why": "no trade",
+            "usd": 0.0,
+            "pct": 0.0,
+            "r": 0.0,
+            "side": "none",
+            "entry": null
+          },
+          "plan": {
+            "side": "short",
+            "entry": 45112.5,
+            "stop": 45612.5,
+            "target": 45012.5,
+            "exit": 45612.5,
+            "why": "stop",
+            "usd": -500.0,
+            "pct": -1.11,
+            "r": -1.0,
+            "at": "2026-12-22T10:35:00-05:00"
+          }
+        }
+      }
+    },
     {
       "date": "2026-12-21",
       "posted_at": "2026-12-21T08:45:01.928629-05:00",
