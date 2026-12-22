@@ -3675,5 +3675,167 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "written_at": "2026-12-22T16:15:07-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "B"
+    },
+    "review": {
+      "bias1": {
+        "grade": "B",
+        "reason": "The short directional read was correct as price trended down, but the plan's SHORT trigger entry at 27730.0 was hit at 09:45 and stopped out on a 1.54R drawdown before delivery.",
+        "wanted": "Price to rally into the NY AM KZ high 27,801.75, show exhaustion below 27,743.25, and drop toward 27,713.25.",
+        "happened": "Price opened inside the overnight range, broke below 27,730.0 at 09:45, filled the short, drew down to 27,666.0 (MAE 1.54R) before hitting the stop at 27,805.0.",
+        "model_called": "trend_down",
+        "model_actual": "trend_down",
+        "model_correct": true
+      },
+      "read": {
+        "grade": "A",
+        "reason": "The higher-timeframe bearish bias correctly anticipated a continuation downward below the previous day's low and value."
+      },
+      "day": {
+        "grade": "B",
+        "shape": "trend_down",
+        "reason": "Price auctioned downward from pre-market through the AM killzone, hitting a low of 27,577.75 at lunch before a partial recovery in the PM."
+      },
+      "keep": [
+        "Correctly identifying the lower-timeframe bearish imbalanced state below overnight value.",
+        "Aligning the higher-timeframe bias with the primary draw on liquidity at the ON low 27,713.25."
+      ],
+      "messages": {
+        "right": [
+          "09:33 NY AM read: 'Sell the sweep of London L 27,855.00... Target ON L 27,713.25.'"
+        ],
+        "wrong": [
+          "02:46 London read: 'London is positioned to raid the nearby sell-side liquidity before reversing back up into value' (failed as London made its high first and drifted lower)."
+        ]
+      },
+      "lessons": [
+        "When a short entry is placed below value on a continuation day, allow sufficient stop buffer to survive the initial auction volatility without violating the 75-pt cap rule.",
+        "Respect the 09:40 opening drive noise before engaging breakout short triggers in a compressed morning range."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe pre-open read established a SHORT bias, noting that price traded in premium on the monthly and weekly ranges but sat 184.75 points below the previous day's range after accepting beneath the previous day low of 27,972.50. The primary draw on liquidity was set at the morning's NY AM low of 27,713.25, with an intermediate objective at the NY AM KZ low of 27,744.75. The plan relied on price failing to accept back above the NY AM high of 27,898.75, looking for short participation following a rejection or sweep of the London low / ON VAL resistance band.\n\n## What actually happened\nDuring pre-market hours, price chopped between 27,949.75 and the low of 27,713.25. At the 09:30 open, price printed 27,858.5 and immediately encountered selling pressure. At 09:45, the SHORT trigger broke below OVN VAL at 27,730.0, filling the position. Price proceeded to dip to a low of 27,666.0 at 10:10 (exhibiting an MAE of 1.54R and MFE of 0.85R) before retracing sharply to hit the stop at 27,805.0 (-1.00R, -75.50 pts). Following the stop-out, price continued lower into the lunch macro, reaching a session low of 27,577.75 at 12:30, before recovering during the NY PM session to close at 27,819.25.\n\n## How it went\nThis was a correct directional read paired with an uncooperative trigger execution. The higher-timeframe bias correctly called for lower prices and successfully targeted the lower boundary of the overnight range. However, the short entry at the 27,730.0 breakout level was mistimed against the immediate candle volatility, suffering a 1.54R drawdown that triggered the 75-point stop before the market made its definitive push toward the 27,577.75 session low. The error lay in the trigger placement relative to the immediate liquidity sweep, not in the overarching market narrative.\n\n## The day as a whole\nThe session delivered a classic trend-down morning profile that extended into an oversold condition during the lunch macro, followed by a late-session short covering rally back toward the middle of the value area. The day-model predicted a continuation downward, which the market fulfilled by sweeping through the overnight VAL and driving toward deeper discount levels. Bias 1 correctly identified the bearish trajectory, outperforming the counter-trend long bias, though execution variance on the short trigger prevented capturing the full move.\n\n## The posts today\nAt 02:46 ET, the London read called for a long reversal after sweeping Asia lows, which failed as London made its high first and auctioned lower. At 09:33 ET, the NY AM read correctly shifted back to the short side, advising to sell the sweep of the London low with a target at the ON low of 27,713.25. The contradiction between the early morning London long projection and the subsequent NY AM short confirmation highlights the danger of fading an established overnight imbalance without waiting for proper session confirmation.\n\n## What to do differently\n1. Widen the stop buffer slightly when entering breakout continuations below value edges to avoid being caught in the initial opening noise wick.\n2. Require a confirmed 5-minute candle body close below the trigger level rather than a momentary tick breach to filter out premature fills.",
+    "trade_11": {
+      "date": "2026-12-22",
+      "outcome": "stop",
+      "side": "short",
+      "trigger": 27730.0,
+      "at": "09:45",
+      "r": -1.0,
+      "mfe_r": 0.85,
+      "mae_r": 1.54,
+      "label": "\u274c the plan was stopped",
+      "stop": 27805.0,
+      "target": null,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-22",
+      "outcome": "stop",
+      "side": "short",
+      "trigger": 27730.0,
+      "at": "09:45",
+      "r": -1.0,
+      "mfe_r": 0.85,
+      "mae_r": 1.54,
+      "label": "\u274c the plan was stopped",
+      "stop": 27805.0,
+      "target": null,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-22",
+      "bars": 194,
+      "premarket": {
+        "open": 27892.0,
+        "high": 27949.75,
+        "low": 27713.25,
+        "close": 27858.5,
+        "at_high": "04:25",
+        "at_low": "08:15"
+      },
+      "am": {
+        "open": 27858.5,
+        "high": 27861.5,
+        "low": 27666.0,
+        "close": 27698.75,
+        "at_high": "09:30",
+        "at_low": "10:10"
+      },
+      "lunch": {
+        "open": 27699.0,
+        "high": 27754.0,
+        "low": 27577.75,
+        "close": 27721.0,
+        "at_high": "11:05",
+        "at_low": "12:30"
+      },
+      "pm": {
+        "open": 27720.25,
+        "high": 27846.75,
+        "low": 27699.25,
+        "close": 27819.25,
+        "at_high": "15:55",
+        "at_low": "15:15"
+      },
+      "rth": {
+        "open": 27858.5,
+        "high": 27861.5,
+        "low": 27577.75,
+        "close": 27819.25,
+        "at_high": "09:30",
+        "at_low": "12:30",
+        "net": -39.25,
+        "shape": "two-sided",
+        "close_in_range_pct": 85.1
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
