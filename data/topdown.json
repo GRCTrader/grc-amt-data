@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-22T12:34",
-  "price": 27609.0,
+  "asof": "2026-12-22T12:49",
+  "price": 27656.0,
   "sym": "NQ",
   "topdown": {
     "15m": {
@@ -16,25 +16,25 @@
       "open": 27686.75,
       "context_bias": 1,
       "context_draw": 28342.25,
-      "trade_bias": -1,
-      "trade_draw": 27581.0,
-      "aligned": false,
+      "trade_bias": 1,
+      "trade_draw": 27653.0,
+      "aligned": true,
       "in_zone": true,
       "manipulated": true,
-      "confirmed": false,
+      "confirmed": true,
       "confirm": {
-        "state": -1,
-        "swing_high": 27624.0,
-        "swing_low": 27577.75,
-        "break_t": "2026-12-22T12:29:00",
-        "broke": 27592.0,
-        "stop": 27623.5
+        "state": 1,
+        "swing_high": 27666.5,
+        "swing_low": 27618.0,
+        "break_t": "2026-12-22T12:37:00",
+        "broke": 27615.5,
+        "stop": 27592.25
       },
-      "step": "LOOK",
-      "now": "Look for longs: wait for a 1m close above 27624.00",
+      "step": "GO",
+      "now": "1m confirmed up through 27615.50. Target 27754.00, stop 27592.25",
       "target": 27754.0,
-      "stop": null,
-      "price": 27609.0,
+      "stop": 27592.25,
+      "price": 27656.0,
       "bias_hi": 27687.25,
       "bias_lo": 27577.75
     },
@@ -60,7 +60,7 @@
       "confirm": {
         "state": -1,
         "swing_high": 27731.25,
-        "swing_low": null,
+        "swing_low": 27577.75,
         "break_t": "2026-12-22T12:25:00",
         "broke": 27605.0,
         "stop": 27715.75
@@ -69,7 +69,7 @@
       "now": "The 4H draw 27691.25 is reached - wait for the next 4H candle",
       "target": 27691.25,
       "stop": 27715.75,
-      "price": 27609.0,
+      "price": 27656.0,
       "bias_hi": 27845.75,
       "bias_lo": 27577.75
     },
@@ -104,7 +104,7 @@
       "now": "Look for longs: wait for a 15m close above 27731.25",
       "target": 28342.25,
       "stop": null,
-      "price": 27609.0,
+      "price": 27656.0,
       "bias_hi": 28278.0,
       "bias_lo": 27577.75
     },
@@ -139,7 +139,7 @@
       "now": "The Weekly draw 28153.25 is reached - wait for the next Weekly candle",
       "target": 28153.25,
       "stop": null,
-      "price": 27609.0,
+      "price": 27656.0,
       "bias_hi": 28342.25,
       "bias_lo": 27577.75
     }
@@ -201,15 +201,15 @@
       "lo": 27577.75
     },
     "15m": {
-      "bias": -1,
-      "why": "closed below the previous low",
-      "draw": 27581.0,
+      "bias": 1,
+      "why": "outside candle, closed in its upper half",
+      "draw": 27653.0,
       "reached": true,
-      "open": 27583.0,
-      "t0": "2026-12-22T12:30:00",
-      "prev_t0": "2026-12-22T12:15:00",
-      "hi": 27615.5,
-      "lo": 27577.75
+      "open": 27652.75,
+      "t0": "2026-12-22T12:45:00",
+      "prev_t0": "2026-12-22T12:30:00",
+      "hi": 27666.5,
+      "lo": 27643.0
     }
   },
   "po3": {
@@ -234,7 +234,7 @@
         "-4.5": 25636.62,
         "-5": 25093.0
       },
-      "sd_now": 2.69,
+      "sd_now": 2.64,
       "read": "heading to -3.69/-4 max expansion",
       "zone_reacc": [
         28354.75,
@@ -267,7 +267,7 @@
         "-4.5": 26398.0,
         "-5": 26221.25
       },
-      "sd_now": 1.07,
+      "sd_now": 0.94,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27281.75,
@@ -300,8 +300,8 @@
         "-4.5": 27562.62,
         "-5": 27491.75
       },
-      "sd_now": 4.17,
-      "read": "beyond -4: one-sided delivery - next obvious target",
+      "sd_now": 3.84,
+      "read": "MAX EXPANSION ZONE - look for the reversal (SMT + lower-timeframe shift)",
       "zone_reacc": [
         27917.0,
         27846.12
@@ -333,7 +333,7 @@
         "-4.5": 26857.12,
         "-5": 26767.25
       },
-      "sd_now": 0.32,
+      "sd_now": 0.06,
       "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27306.5,
@@ -366,8 +366,8 @@
         "-4.5": 27603.38,
         "-5": 27595.75
       },
-      "sd_now": 4.13,
-      "read": "beyond -4: one-sided delivery - next obvious target",
+      "sd_now": 1.05,
+      "read": "expansion running - next -2/-2.5 re-accumulation",
       "zone_reacc": [
         27641.5,
         27633.88
@@ -381,14 +381,14 @@
   },
   "smt": [],
   "cvd": {
-    "cvd": 153,
-    "last30_price": -6.75,
-    "last30_cvd": -232,
+    "cvd": -430,
+    "last30_price": 38.75,
+    "last30_cvd": -610,
     "divergence": null
   },
   "qs": {
-    "digits": "123",
-    "class": "S6",
+    "digits": "131",
+    "class": "other",
     "next_s9": "13:24"
   },
   "dictionary": {
@@ -530,7 +530,7 @@
     },
     "open": 0
   },
-  "updated": "2026-12-22T12:35-05:00",
+  "updated": "2026-12-22T12:50-05:00",
   "gex": {
     "flip_nq": 27845,
     "call_wall_nq": 28260,
