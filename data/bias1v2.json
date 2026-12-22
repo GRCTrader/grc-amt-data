@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T09:21-05:00",
+  "at": "2026-12-21T20:30-05:00",
   "questions": {
     "dir": "09:30\u201311:00 closes UP",
     "first": "overnight HIGH taken before the overnight LOW",
@@ -106,9 +106,9 @@
     }
   ],
   "bench": {
-    "days": 67,
+    "days": 68,
     "from": "2026-09-17",
-    "to": "2026-12-18",
+    "to": "2026-12-21",
     "l2": "auto",
     "feats": [
       "gap_atr",
@@ -129,33 +129,39 @@
     ],
     "dir": {
       "days": 34,
-      "calls": 20,
-      "coverage": 58.8,
+      "calls": 21,
+      "coverage": 61.8,
       "ci95": [
-        30.0,
-        70.0
+        23.8,
+        66.7
       ],
       "enough": false,
-      "note": "20 calls: needs 40 before the hit rate means anything",
-      "hit_when_called": 50.0,
-      "benchmark_same_days": 35.0,
-      "benchmark_all_days": 50.0,
-      "brier": 0.2587,
-      "brier_base": 0.2581,
-      "skill": -0.002,
-      "pts_1nq": -1593.2,
+      "note": "21 calls: needs 40 before the hit rate means anything",
+      "hit_when_called": 42.9,
+      "benchmark_same_days": 33.3,
+      "benchmark_all_days": 47.1,
+      "brier": 0.292,
+      "brier_base": 0.2613,
+      "skill": -0.117,
+      "pts_1nq": -2092.0,
       "calibration": [
         {
+          "bucket": "0\u201330%",
+          "n": 2,
+          "said": 23.5,
+          "happened": 50.0
+        },
+        {
           "bucket": "30\u201340%",
-          "n": 3,
-          "said": 37.4,
+          "n": 2,
+          "said": 35.0,
           "happened": 0.0
         },
         {
           "bucket": "40\u201350%",
-          "n": 5,
-          "said": 44.0,
-          "happened": 60.0
+          "n": 4,
+          "said": 42.9,
+          "happened": 50.0
         },
         {
           "bucket": "50\u201360%",
@@ -165,29 +171,29 @@
         },
         {
           "bucket": "60\u201370%",
-          "n": 12,
-          "said": 64.8,
+          "n": 8,
+          "said": 65.1,
           "happened": 25.0
         },
         {
           "bucket": "70\u2013100%",
-          "n": 5,
-          "said": 78.0,
-          "happened": 80.0
+          "n": 9,
+          "said": 77.6,
+          "happened": 44.4
         }
       ],
       "weekday": {
         "Mon": {
-          "calls": 4,
-          "hit": 75.0
+          "calls": 5,
+          "hit": 60.0
         },
         "Tue": {
-          "calls": 4,
-          "hit": 50.0
+          "calls": 3,
+          "hit": 33.3
         },
         "Wed": {
-          "calls": 4,
-          "hit": 50.0
+          "calls": 5,
+          "hit": 40.0
         },
         "Thu": {
           "calls": 3,
@@ -200,9 +206,9 @@
       },
       "alt_l2": {
         "calls": 26,
-        "hit_when_called": 50.0,
-        "benchmark_same_days": 34.6,
-        "skill": -0.255
+        "hit_when_called": 46.2,
+        "benchmark_same_days": 30.8,
+        "skill": -0.298
       }
     },
     "first": {
@@ -210,30 +216,30 @@
       "calls": 27,
       "coverage": 87.1,
       "ci95": [
-        55.6,
+        51.9,
         88.9
       ],
       "enough": false,
       "note": "27 calls: needs 40 before the hit rate means anything",
-      "hit_when_called": 74.1,
+      "hit_when_called": 70.4,
       "benchmark_same_days": 40.7,
       "benchmark_all_days": 41.9,
-      "brier": 0.1945,
-      "brier_base": 0.2536,
-      "skill": 0.233,
-      "pts_1nq": 2041.0,
+      "brier": 0.2057,
+      "brier_base": 0.2541,
+      "skill": 0.19,
+      "pts_1nq": 663.8,
       "calibration": [
         {
           "bucket": "0\u201330%",
           "n": 7,
-          "said": 11.4,
+          "said": 12.9,
           "happened": 14.3
         },
         {
           "bucket": "30\u201340%",
-          "n": 4,
-          "said": 33.9,
-          "happened": 25.0
+          "n": 3,
+          "said": 33.3,
+          "happened": 33.3
         },
         {
           "bucket": "40\u201350%",
@@ -249,9 +255,9 @@
         },
         {
           "bucket": "60\u201370%",
-          "n": 5,
-          "said": 65.7,
-          "happened": 80.0
+          "n": 6,
+          "said": 65.8,
+          "happened": 66.7
         },
         {
           "bucket": "70\u2013100%",
@@ -262,8 +268,8 @@
       ],
       "weekday": {
         "Mon": {
-          "calls": 5,
-          "hit": 100.0
+          "calls": 6,
+          "hit": 83.3
         },
         "Tue": {
           "calls": 5,
@@ -274,8 +280,8 @@
           "hit": 83.3
         },
         "Thu": {
-          "calls": 6,
-          "hit": 66.7
+          "calls": 5,
+          "hit": 60.0
         },
         "Fri": {
           "calls": 5,
@@ -284,52 +290,52 @@
       },
       "alt_l2": {
         "calls": 30,
-        "hit_when_called": 73.3,
+        "hit_when_called": 70.0,
         "benchmark_same_days": 40.0,
-        "skill": 0.143
+        "skill": 0.041
       }
     },
     "poc": {
       "days": 34,
-      "calls": 28,
-      "coverage": 82.4,
+      "calls": 26,
+      "coverage": 76.5,
       "ci95": [
-        35.7,
-        71.4
+        30.8,
+        69.2
       ],
       "enough": false,
-      "note": "28 calls: needs 40 before the hit rate means anything",
-      "hit_when_called": 53.6,
-      "benchmark_same_days": 57.1,
-      "benchmark_all_days": 58.8,
-      "brier": 0.2517,
-      "brier_base": 0.2483,
-      "skill": -0.014,
-      "pts_1nq": 2208.5,
+      "note": "26 calls: needs 40 before the hit rate means anything",
+      "hit_when_called": 50.0,
+      "benchmark_same_days": 53.8,
+      "benchmark_all_days": 55.9,
+      "brier": 0.265,
+      "brier_base": 0.2554,
+      "skill": -0.037,
+      "pts_1nq": 2588.2,
       "calibration": [
         {
           "bucket": "0\u201330%",
-          "n": 13,
-          "said": 17.4,
-          "happened": 15.4
+          "n": 12,
+          "said": 17.8,
+          "happened": 16.7
         },
         {
           "bucket": "30\u201340%",
-          "n": 12,
-          "said": 34.5,
-          "happened": 75.0
+          "n": 11,
+          "said": 34.1,
+          "happened": 81.8
         },
         {
           "bucket": "40\u201350%",
-          "n": 5,
-          "said": 42.8,
-          "happened": 20.0
+          "n": 6,
+          "said": 42.6,
+          "happened": 33.3
         },
         {
           "bucket": "50\u201360%",
-          "n": 1,
-          "said": 57.7,
-          "happened": 100.0
+          "n": 2,
+          "said": 55.4,
+          "happened": 50.0
         },
         {
           "bucket": "70\u2013100%",
@@ -344,8 +350,8 @@
           "hit": 80.0
         },
         "Tue": {
-          "calls": 6,
-          "hit": 66.7
+          "calls": 4,
+          "hit": 50.0
         },
         "Wed": {
           "calls": 7,
@@ -362,9 +368,9 @@
       },
       "alt_l2": {
         "calls": 28,
-        "hit_when_called": 53.6,
-        "benchmark_same_days": 60.7,
-        "skill": -0.173
+        "hit_when_called": 50.0,
+        "benchmark_same_days": 57.1,
+        "skill": -0.19
       }
     },
     "gap": {
@@ -372,24 +378,24 @@
       "calls": 29,
       "coverage": 90.6,
       "ci95": [
-        44.8,
-        79.3
+        41.4,
+        75.9
       ],
       "enough": false,
       "note": "29 calls: needs 40 before the hit rate means anything",
-      "hit_when_called": 62.1,
-      "benchmark_same_days": 62.1,
-      "benchmark_all_days": 62.5,
-      "brier": 0.2479,
-      "brier_base": 0.2484,
-      "skill": 0.002,
-      "pts_1nq": 202.2,
+      "hit_when_called": 58.6,
+      "benchmark_same_days": 58.6,
+      "benchmark_all_days": 59.4,
+      "brier": 0.2668,
+      "brier_base": 0.2615,
+      "skill": -0.02,
+      "pts_1nq": 550.0,
       "calibration": [
         {
           "bucket": "0\u201330%",
           "n": 22,
-          "said": 24.1,
-          "happened": 36.4
+          "said": 24.0,
+          "happened": 40.9
         },
         {
           "bucket": "30\u201340%",
@@ -412,16 +418,16 @@
       ],
       "weekday": {
         "Mon": {
-          "calls": 6,
-          "hit": 100.0
+          "calls": 7,
+          "hit": 85.7
         },
         "Tue": {
           "calls": 4,
           "hit": 50.0
         },
         "Wed": {
-          "calls": 6,
-          "hit": 66.7
+          "calls": 5,
+          "hit": 60.0
         },
         "Thu": {
           "calls": 7,
@@ -434,9 +440,9 @@
       },
       "alt_l2": {
         "calls": 30,
-        "hit_when_called": 56.7,
-        "benchmark_same_days": 60.0,
-        "skill": -0.086
+        "hit_when_called": 53.3,
+        "benchmark_same_days": 56.7,
+        "skill": -0.143
       }
     },
     "orx": {
@@ -452,9 +458,9 @@
       "hit_when_called": 33.3,
       "benchmark_same_days": 33.3,
       "benchmark_all_days": 47.1,
-      "brier": 0.2638,
-      "brier_base": 0.2599,
-      "skill": -0.015,
+      "brier": 0.2641,
+      "brier_base": 0.2613,
+      "skill": -0.011,
       "pts_1nq": -750.2,
       "calibration": [
         {
@@ -466,7 +472,7 @@
         {
           "bucket": "50\u201360%",
           "n": 22,
-          "said": 54.6,
+          "said": 54.5,
           "happened": 54.5
         },
         {
@@ -499,45 +505,45 @@
         }
       },
       "alt_l2": {
-        "calls": 23,
-        "hit_when_called": 43.5,
-        "benchmark_same_days": 43.5,
-        "skill": -0.243
+        "calls": 22,
+        "hit_when_called": 40.9,
+        "benchmark_same_days": 40.9,
+        "skill": -0.249
       }
     },
     "reread_0940": {
       "dir": {
         "days": 34,
-        "calls": 22,
-        "coverage": 64.7,
+        "calls": 23,
+        "coverage": 67.6,
         "ci95": [
-          36.4,
-          77.3
+          39.1,
+          82.6
         ],
         "enough": false,
-        "note": "22 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 59.1,
-        "benchmark_same_days": 45.5,
-        "benchmark_all_days": 50.0,
-        "brier": 0.2563,
-        "brier_base": 0.2582,
-        "skill": 0.007,
-        "pts_1nq": 634.0
+        "note": "23 calls: needs 40 before the hit rate means anything",
+        "hit_when_called": 60.9,
+        "benchmark_same_days": 43.5,
+        "benchmark_all_days": 47.1,
+        "brier": 0.2667,
+        "brier_base": 0.2614,
+        "skill": -0.02,
+        "pts_1nq": 1103.8
       },
       "first": {
         "days": 2,
-        "calls": 2,
-        "coverage": 100.0,
+        "calls": 1,
+        "coverage": 50.0,
         "ci95": null,
         "enough": false,
-        "note": "2 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 50.0,
-        "benchmark_same_days": 50.0,
+        "note": "1 calls: needs 40 before the hit rate means anything",
+        "hit_when_called": 100.0,
+        "benchmark_same_days": 100.0,
         "benchmark_all_days": 50.0,
-        "brier": 0.2456,
-        "brier_base": 0.2684,
-        "skill": 0.085,
-        "pts_1nq": -385.0
+        "brier": 0.1649,
+        "brier_base": 0.2648,
+        "skill": 0.377,
+        "pts_1nq": -163.8
       },
       "poc": {
         "days": 34,
@@ -545,17 +551,17 @@
         "coverage": 97.1,
         "ci95": [
           42.4,
-          75.8
+          72.7
         ],
         "enough": false,
         "note": "33 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 60.6,
-        "benchmark_same_days": 63.6,
-        "benchmark_all_days": 64.7,
-        "brier": 0.2681,
-        "brier_base": 0.239,
-        "skill": -0.121,
-        "pts_1nq": 1378.5
+        "hit_when_called": 57.6,
+        "benchmark_same_days": 60.6,
+        "benchmark_all_days": 61.8,
+        "brier": 0.2803,
+        "brier_base": 0.2518,
+        "skill": -0.113,
+        "pts_1nq": 1506.5
       }
     },
     "london_0500": {
@@ -564,70 +570,62 @@
         "calls": 14,
         "coverage": 41.2,
         "ci95": [
-          28.6,
+          21.4,
           78.6
         ],
         "enough": false,
         "note": "14 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 57.1,
-        "benchmark_same_days": 42.9,
-        "benchmark_all_days": 50.0,
-        "brier": 0.262,
-        "brier_base": 0.2581,
-        "skill": -0.015,
-        "pts_1nq": -443.8
+        "hit_when_called": 50.0,
+        "benchmark_same_days": 35.7,
+        "benchmark_all_days": 47.1,
+        "brier": 0.2731,
+        "brier_base": 0.2613,
+        "skill": -0.045,
+        "pts_1nq": -743.2
       },
       "first": {
         "days": 31,
-        "calls": 24,
-        "coverage": 77.4,
+        "calls": 25,
+        "coverage": 80.6,
         "ci95": [
-          45.8,
-          83.3
+          44.0,
+          80.0
         ],
         "enough": false,
-        "note": "24 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 66.7,
-        "benchmark_same_days": 50.0,
+        "note": "25 calls: needs 40 before the hit rate means anything",
+        "hit_when_called": 64.0,
+        "benchmark_same_days": 48.0,
         "benchmark_all_days": 51.6,
-        "brier": 0.2105,
-        "brier_base": 0.2536,
-        "skill": 0.17,
-        "pts_1nq": 143.0
+        "brier": 0.2256,
+        "brier_base": 0.2541,
+        "skill": 0.112,
+        "pts_1nq": -5.5
       },
       "poc": {
         "days": 34,
         "calls": 27,
         "coverage": 79.4,
         "ci95": [
-          33.3,
-          70.4
+          29.6,
+          66.7
         ],
         "enough": false,
         "note": "27 calls: needs 40 before the hit rate means anything",
-        "hit_when_called": 51.9,
-        "benchmark_same_days": 55.6,
-        "benchmark_all_days": 58.8,
-        "brier": 0.2616,
-        "brier_base": 0.2483,
-        "skill": -0.053,
-        "pts_1nq": 2011.0
+        "hit_when_called": 48.1,
+        "benchmark_same_days": 51.9,
+        "benchmark_all_days": 55.9,
+        "brier": 0.2743,
+        "brier_base": 0.2554,
+        "skill": -0.074,
+        "pts_1nq": 2310.5
       }
     },
     "plan": {
-      "plans": 40,
-      "filled": 24,
+      "plans": 41,
+      "filled": 25,
       "wins": 8,
-      "net_r": 11.39,
+      "net_r": 10.39,
       "losses_why": [
-        {
-          "day": "2026-11-18",
-          "lean": "long",
-          "side": "long",
-          "entry": "Prior VAH",
-          "r": -1.0,
-          "why": "dir said YES (65%), it was NO; first said YES (78%), it was NO; poc said NO (1%), it was YES"
-        },
         {
           "day": "2026-11-19",
           "lean": "long",
@@ -699,14 +697,22 @@
           "entry": "PDH",
           "r": -1.0,
           "why": "the questions were right; the entry or stop was the problem"
+        },
+        {
+          "day": "2026-12-21",
+          "lean": "long",
+          "side": "long",
+          "entry": "PDH",
+          "r": -1.0,
+          "why": "first said YES (66%), it was NO"
         }
       ]
     },
-    "at": "2026-12-18T20:30-05:00"
+    "at": "2026-12-21T20:30-05:00"
   },
   "alerts": {
     "days": 30,
-    "random_abs_move30": 77.7,
+    "random_abs_move30": 68.5,
     "kinds": {
       "absorption": {
         "n": 1,
@@ -730,11 +736,11 @@
         "all_mean30": -28.3
       },
       "divergence": {
-        "n": 96,
-        "right": 52.1,
-        "mean30": 0.3,
-        "all_n": 96,
-        "all_mean30": 0.3
+        "n": 102,
+        "right": 52.9,
+        "mean30": 0.8,
+        "all_n": 102,
+        "all_mean30": 0.8
       },
       "acceptance": {
         "n": 57,
@@ -744,11 +750,11 @@
         "all_mean30": -4.8
       },
       "big_trade": {
-        "n": 15,
-        "right": 46.7,
-        "mean30": -45.8,
-        "all_n": 15,
-        "all_mean30": -45.8
+        "n": 16,
+        "right": 50.0,
+        "mean30": -42.3,
+        "all_n": 16,
+        "all_mean30": -42.3
       },
       "failed_auction": {
         "n": 3,
@@ -758,18 +764,18 @@
         "all_mean30": 15.3
       },
       "outlier": {
-        "n": 8,
-        "right": 62.5,
-        "mean30": 9.0,
-        "all_n": 8,
-        "all_mean30": 9.0
+        "n": 9,
+        "right": 66.7,
+        "mean30": 9.9,
+        "all_n": 9,
+        "all_mean30": 9.9
       },
       "outlier_flip": {
-        "n": 7,
-        "right": 42.9,
-        "mean30": -39.9,
-        "all_n": 7,
-        "all_mean30": -39.9
+        "n": 8,
+        "right": 37.5,
+        "mean30": -37.5,
+        "all_n": 8,
+        "all_mean30": -37.5
       }
     }
   },
@@ -780,27 +786,27 @@
   ],
   "levels": {
     "date": "2026-12-21",
-    "iv": 0.23530000686645508,
-    "sd": 416.8978370119351,
+    "iv": 0.22700000762939454,
+    "sd": 402.19213523481983,
     "levels": [
       {
-        "price": 29376.69,
+        "price": 29332.58,
         "name": "EM +3\u03c3 (99.7%)",
         "star": false
       },
       {
-        "price": 28959.8,
+        "price": 28930.38,
         "name": "EM +2\u03c3 (95%)",
         "star": false
       },
       {
-        "price": 28542.9,
+        "price": 28528.19,
         "name": "EM +1\u03c3 (68%)",
         "star": false
       },
       {
         "price": 28428.25,
-        "name": "Call wall 2 (49%, +386M)",
+        "name": "Call wall 2 (50%, +390M)",
         "star": false
       },
       {
@@ -835,7 +841,7 @@
       },
       {
         "price": 28262.25,
-        "name": "Call wall 3 (47%, +374M)",
+        "name": "Call wall 3 (47%, +362M)",
         "star": false
       },
       {
@@ -850,11 +856,11 @@
       },
       {
         "price": 28220.75,
-        "name": "Call wall 1 (100%, +790M) / Put wall 3 (28%, -182M)",
+        "name": "Call wall 1 (100%, +774M) / Put wall 3 (36%, -188M)",
         "star": false
       },
       {
-        "price": 28210.0,
+        "price": 28211.25,
         "name": "VWAP (from 18:00) + Last swing VAL + Prior swing VAL",
         "star": false
       },
@@ -880,7 +886,7 @@
       },
       {
         "price": 28013.53,
-        "name": "VWAP \u22122\u03c3 / Put wall 1 (100%, -639M)",
+        "name": "VWAP \u22122\u03c3 / Put wall 1 (100%, -528M)",
         "star": true
       },
       {
@@ -889,13 +895,8 @@
         "star": false
       },
       {
-        "price": 27971.75,
-        "name": "Put wall 2 (62%, -396M)",
-        "star": false
-      },
-      {
-        "price": 27930.0,
-        "name": "Gamma flip",
+        "price": 27970.88,
+        "name": "Put wall 2 (54%, -287M) / Gamma flip",
         "star": false
       },
       {
@@ -909,13 +910,8 @@
         "star": false
       },
       {
-        "price": 27724.0,
-        "name": "Big rally VAH",
-        "star": false
-      },
-      {
-        "price": 27709.1,
-        "name": "EM \u22121\u03c3 (68%)",
+        "price": 27723.81,
+        "name": "EM \u22121\u03c3 (68%) + Big rally VAH",
         "star": false
       },
       {
@@ -934,12 +930,12 @@
         "star": false
       },
       {
-        "price": 27292.2,
+        "price": 27321.62,
         "name": "EM \u22122\u03c3 (95%)",
         "star": false
       },
       {
-        "price": 26875.31,
+        "price": 26919.42,
         "name": "EM \u22123\u03c3 (99.7%)",
         "star": false
       },
@@ -951,6 +947,146 @@
       {
         "price": 26282.5,
         "name": "Naked POC 12-16",
+        "star": false
+      },
+      {
+        "price": 28332.5,
+        "name": "IB high",
+        "star": false
+      },
+      {
+        "price": 27972.5,
+        "name": "IB low",
+        "star": false
+      },
+      {
+        "price": 28512.5,
+        "name": "IB +1.5\u00d7",
+        "star": false
+      },
+      {
+        "price": 27792.5,
+        "name": "IB \u22121.5\u00d7",
+        "star": false
+      },
+      {
+        "price": 28692.5,
+        "name": "IB +2\u00d7",
+        "star": false
+      },
+      {
+        "price": 27612.5,
+        "name": "IB \u22122\u00d7",
+        "star": false
+      },
+      {
+        "price": 28103.96,
+        "name": "Developing VWAP",
+        "star": false
+      },
+      {
+        "price": 28666.9,
+        "name": "EM 09:30 +1\u03c3 (68%)",
+        "star": false
+      },
+      {
+        "price": 27858.6,
+        "name": "EM 09:30 \u22121\u03c3 (68%)",
+        "star": false
+      },
+      {
+        "price": 29071.05,
+        "name": "EM 09:30 +2\u03c3 (95%)",
+        "star": false
+      },
+      {
+        "price": 27454.45,
+        "name": "EM 09:30 \u22122\u03c3 (95%)",
+        "star": false
+      },
+      {
+        "price": 28165.5,
+        "name": "4H open",
+        "star": false
+      },
+      {
+        "price": 28342.25,
+        "name": "Daily draw (bullish)",
+        "star": true
+      },
+      {
+        "price": 28165.5,
+        "name": "Daily open",
+        "star": false
+      },
+      {
+        "price": 28354.75,
+        "name": "Monthly PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 27811.12,
+        "name": "Monthly PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 27677.44,
+        "name": "Daily (midnight) PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 27633.5,
+        "name": "Daily (midnight) PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 27917.0,
+        "name": "Daily (midnight) PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 27846.12,
+        "name": "Daily (midnight) PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 27702.3,
+        "name": "4H PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 27664.25,
+        "name": "4H PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 27909.75,
+        "name": "4H PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 27848.38,
+        "name": "4H PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 28394.01,
+        "name": "1H PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 28414.0,
+        "name": "1H PO3 max expansion",
+        "star": true
+      },
+      {
+        "price": 28285.0,
+        "name": "1H PO3 re-accumulation",
+        "star": false
+      },
+      {
+        "price": 28317.25,
+        "name": "1H PO3 re-accumulation",
         "star": false
       }
     ]
