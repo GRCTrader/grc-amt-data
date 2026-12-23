@@ -3837,5 +3837,170 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "written_at": "2026-12-23T16:15:34-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "A",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "B",
+        "reason": "The directional read correctly anticipated the 09:30 liquidity sweep into 27,701.00 and the subsequent massive bullish expansion, but the frozen plan's tight 28-pt stop at 27,766.00 was clipped during 09:35 opening noise before the +375 pt move.",
+        "wanted": "Price to sweep 27,744.75\u201327,687.50 between 09:30 and 09:50 ET, absorb sell-side liquidity above 27,585.00, and expand higher toward 27,861.50 PDH.",
+        "happened": "Price swept to 27,701.00 at 09:30 ET, filled the frozen plan LONG at 27,794.00 at 09:35 ET, stopped out at 27,766.00 (-1.00R), and then surged unidirectionally to 28,165.75.",
+        "model_called": "B",
+        "model_actual": "trend_up",
+        "model_correct": false
+      },
+      "read": {
+        "grade": "A",
+        "reason": "The 09:16 pre-open narrative correctly called the exact 09:30 ET liquidity raid target zone (27,744.75\u201327,687.50) and the post-sweep bullish reversal."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend_up",
+        "reason": "Price established LOD at 09:30 ET (27,701.00) and expanded all day in a one-way buy program to close at 28,143.25 (+375.00 pts)."
+      },
+      "keep": [
+        "The 09:16 draw prediction identifying the 09:30\u201309:50 ET liquidity sweep zone prior to the bullish expansion.",
+        "06:05 ET top-down read correctly flipping 4H bias to bullish once price broke above the prior high."
+      ],
+      "messages": {
+        "right": [
+          "06:05 ET: Top-down post noted 4H bias was bullish with price trading above previous high, targeting 27,875.25.",
+          "09:16 ET: Pre-open read specified an initial sell-side raid into 27,744.75\u201327,687.50 before reversing up toward 27,861.50."
+        ],
+        "wrong": [
+          "02:45 ET: London room read called SHORT expecting distribution back down, but London went low-first and trended up.",
+          "07:15 ET: SMT alert called short bias confirmation on Asia high, fighting the HTF 4H bullish order flow."
+        ]
+      },
+      "lessons": [
+        "Do not place frozen plan stops inside the opening 10-minute noise range (27,766.00) when anticipating a 09:30 liquidity raid down to 27,701.00.",
+        "When HTF bias and 4H order flow are bullish, filter out counter-trend LTF SMT short signals at minor swing highs.",
+        "Require a confirmed 5-minute CSD close after 09:40 before executing long triggers following an opening sell-side sweep."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe pre-open 09:16 read sought a neutral-to-bullish rotational reversal setup. It wanted price to execute an initial sell-side liquidity raid down into 27,744.75\u201327,687.50 (yesterday NY AM low to London low) between 09:30 ET and 09:50 ET. Upon showing buyer absorption and respecting lower wick CE (27,743.25), it looked for a long entry targeting Prev NY High (27,846.75), PDH (27,861.50), and London High (27,875.25), with invalidation below the overnight low (27,585.00). The frozen mechanical plan set a long breakout entry at 27,794.00 (ON VAL) with a 28-point stop at 27,766.00 (PD VAH) and targets at 27,822.75 Settle and 27,861.50 PDH.\n\n## What actually happened\nFollowing 08:30 ET high-impact data (Core PCE / GDP), price dropped pre-market to 27,727.00. At the 09:30 ET open, NQ plunged directly into 27,701.00, landing squarely inside the predicted 27,744.75\u201327,687.50 sell-side raid zone. Immediate buyer absorption formed the day's low at 09:30 ET. Price spooled rapidly off 27,701.00, and at 09:35 ET a 5-minute candle closed above 27,794.00, triggering the frozen plan LONG. However, 09:35\u201309:40 opening volatility whipped back into 27,766.00, stopping out the trade for -1.00R (-28.50 pts). From that exact stop-out, NQ entered an institutional order flow buy program (LRLR), crossing 27,861.50 PDH by 09:55 ET, hitting 28,004.50 at 10:00 ET, reaching 28,043.25 during lunch (13:15 ET), and closing near ATH at 28,143.25 (+375.00 pts).\n\n## How it went\nThis was a correct directional read coupled with a poorly engineered mechanical plan. \n\nThe narrative read (Grade A) correctly identified the early 09:30 ET sell-side raid target (27,701.00 vs 27,744.75\u201327,687.50 predicted) and foretold the bullish expansion past PDH. \n\nThe frozen plan execution (Grade B) failed due to stop placement and execution timing (Playbook 1 D11, D15). Placing the long stop at 27,766.00 (PD VAH) put it inside the opening 10-minute noise range while price was completing its initial liquidity sweep. Entering at 09:35 ET without requiring a confirmed CSD close or waiting for the 09:40 ET opening test (per kept playbook lessons) caused the trade to be stopped out right before a +375-point unidirectional trend.\n\n## The day as a whole\nThe session delivered a classic F-U / One-Way Trend Day Up (Vol 1 Class 2, Vol 5 Class 1). Price printed its low at 09:30 ET, cleared equilibrium (0.5), spooled through the upper quadrant (0.75), and projected past multiple standard deviation levels without offering deep retracements. Post-11:00 ET action showed zero lunch retracement, expanding straight through the PM session to close at 95.2% of the daily range. Bias 1's narrative context correctly identified the HTF draw, whereas Bias 2 called neutral/Plan A and missed the trend magnitude.\n\n## The posts today\n* **06:05 ET (`#\ud83d\udd2d\u2502topdown`): RIGHT.** Correctly declared 4H bias bullish after breaking prior highs, targeting 27,875.25 and advising longs below the open.\n* **09:16 ET (`#1\ufe0f\u20e3\u2502bias-1-brief`): RIGHT.** Correctly outlined the 09:30\u201309:50 ET liquidity sweep down to 27,744.75\u201327,687.50 prior to upside expansion.\n* **02:45 ET (`#\ud83c\uddec\ud83c\udde7\u2502london-room`): WRONG.** Called London SHORT expecting distribution down; London printed its low first and expanded higher.\n* **07:15 ET (`#DM`/`#\ud83e\ude7a\u2502bot-health`): WRONG.** Issued SMT distribution short alerts at 27,827.75, attempting to short against 4H bullish momentum.\n* **Contradiction:** The 06:05 ET top-down post called 4H bias **BULLISH** (longs below open), but the 07:15 ET SMT alert called **SHORT** bias confirmation at 27,827.75.\n\n## What to do differently\n1. **Anchor stops past the sweep target:** When anticipating a 09:30 ET liquidity raid into 27,744.75\u201327,687.50, place invalidation stops below the targeted liquidity pool (27,687.50), not at an arbitrary 28-pt buffer (27,766.00) inside opening noise.\n2. **Filter LTF SMTs against HTF order flow:** Disregard 15m/30m SMT short alerts when the top-down 4H order flow has flipped bullish (Playbook 1 D12).\n3. **Require 09:40 CSD confirmation:** Require a confirmed 5-minute CSD close past the opening prices after 09:40 ET before executing breakout or expansion entries.",
+    "trade_11": {
+      "date": "2026-12-23",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27794.0,
+      "at": "09:35",
+      "r": -1.0,
+      "mfe_r": 0.89,
+      "mae_r": 1.39,
+      "label": "\u274c the plan was stopped",
+      "stop": 27766.0,
+      "target": 27822.75,
+      "risk_pts": 28.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "PD VAH",
+      "points": -28.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -57.0,
+          "net": -58.5
+        },
+        "5 MNQ": {
+          "gross": -285.0,
+          "net": -292.5
+        },
+        "1 NQ": {
+          "gross": -570.0,
+          "net": -575.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-23",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 27794.0,
+      "at": "09:35",
+      "r": -1.0,
+      "mfe_r": 0.89,
+      "mae_r": 1.39,
+      "label": "\u274c the plan was stopped",
+      "stop": 27766.0,
+      "target": 27822.75,
+      "risk_pts": 28.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "PD VAH",
+      "points": -28.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -57.0,
+          "net": -58.5
+        },
+        "5 MNQ": {
+          "gross": -285.0,
+          "net": -292.5
+        },
+        "1 NQ": {
+          "gross": -570.0,
+          "net": -575.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-23",
+      "bars": 194,
+      "premarket": {
+        "open": 27802.25,
+        "high": 27861.25,
+        "low": 27727.0,
+        "close": 27768.5,
+        "at_high": "08:25",
+        "at_low": "08:45"
+      },
+      "am": {
+        "open": 27768.25,
+        "high": 28004.5,
+        "low": 27701.0,
+        "close": 27888.0,
+        "at_high": "10:00",
+        "at_low": "09:30"
+      },
+      "lunch": {
+        "open": 27887.5,
+        "high": 28043.25,
+        "low": 27883.25,
+        "close": 28041.0,
+        "at_high": "13:15",
+        "at_low": "11:00"
+      },
+      "pm": {
+        "open": 28041.75,
+        "high": 28165.75,
+        "low": 28020.5,
+        "close": 28143.25,
+        "at_high": "15:55",
+        "at_low": "14:15"
+      },
+      "rth": {
+        "open": 27768.25,
+        "high": 28165.75,
+        "low": 27701.0,
+        "close": 28143.25,
+        "at_high": "15:55",
+        "at_low": "09:30",
+        "net": 375.0,
+        "shape": "trend up",
+        "close_in_range_pct": 95.2
+      }
+    },
+    "called": {
+      "htf_bias": "NEUTRAL",
+      "model": null
+    }
   }
 }
