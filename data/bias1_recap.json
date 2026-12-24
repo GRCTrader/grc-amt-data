@@ -4002,5 +4002,160 @@
       "htf_bias": "NEUTRAL",
       "model": null
     }
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "written_at": "2026-12-24T16:15:04-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "B",
+      "day": "B"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The higher-timeframe LONG bias was correct as price expanded higher into the upper range, but the frozen plan's breakout trigger at the overnight high was mistimed.",
+        "wanted": "Price to hold above value and probe higher toward the overnight high and Asia extremes after a retrace.",
+        "happened": "Price opened near value, dipped slightly into the morning, and immediately expanded upward into a short-covering rally to 28,389.50.",
+        "model_called": "B",
+        "model_actual": "short_covering",
+        "model_correct": true,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "B",
+        "reason": "Correctly identified the higher-timeframe premium and the long bias, but misjudged the immediate path of the opening auction."
+      },
+      "day": {
+        "grade": "B",
+        "shape": "Two-sided range / expansion day up",
+        "reason": "An aggressive morning expansion higher followed by a sharp midday retracement back into value."
+      },
+      "keep": [
+        "Correctly identifying the higher-timeframe premium context and structural long bias."
+      ],
+      "messages": {
+        "right": [
+          "09:19 NY AM read correctly called a Short-Covering Rally targeting the Asia high."
+        ],
+        "wrong": [
+          "09:16 Bias 1 plan required a breakout confirmation at 28,274.00 which resulted in a stopped-out long as price swept the level and reversed."
+        ]
+      },
+      "lessons": [
+        "Do not enter raw breakout stops at overnight extremes without waiting for a retrace into local volume value.",
+        "Respect the morning macro window (09:50-10:10 ET) for true continuation rather than immediate chasing."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read called for a continuation of the higher-timeframe premium strength, looking for longs if price held above value edges (28,146.0 POC / 28,205.0 Globex high) and targeted the overnight high at 28,274.0 and Asia extremes. \n\n## What actually happened\nPrice opened at 28,205.75, probed down slightly to 28,185.25 at 09:30, and immediately launched into an aggressive expansion. It triggered the 28,274.00 long level at 09:30, pushed up to a high of 28,389.50 by 11:10, and then suffered a sharp midday retracement during the lunch hour back down to 28,216.50 before closing the RTH session at 28,246.50.\n\n## How it went\nThe directional read (LONG) was entirely correct, but the execution plan was flawed. Buying a raw breakout at the overnight high (28,274.00) without waiting for a proper retracement into the lower volume quadrants or discount left the trade vulnerable to the initial opening volatility, resulting in a stopped-out position before the true expansion materialized.\n\n## The day as a whole\nThe session delivered a classic expansion-and-retracement profile: an aggressive morning short-covering rally that overshot the initial overnight targets, followed by a severe lunch-macro retracement that wiped out the morning's gains. Bias 1 correctly called the upside bias, while the actual price action proved that fading or waiting for value retracements outperformed breakout chasing.\n\n## The posts today\nAt 09:19, the NY AM read correctly identified the short-covering rally and targeted the Asia high. Conversely, the 09:16 Bias 1 plan incorrectly enforced a strict breakout trigger at the overnight high without allowing for a value-area absorption test.\n\n## What to do differently\n1. Wait for a retrace into the session value area or lower quadrant before entering continuation longs.\n2. Respect the 09:50\u201310:10 ET macro window before trusting opening breakouts.",
+    "trade_11": {
+      "date": "2026-12-24",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 28274.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.38,
+      "mae_r": 1.29,
+      "label": "\u274c the plan was stopped",
+      "stop": 28205.0,
+      "target": null,
+      "risk_pts": 69.0,
+      "trigger_name": "OVN H",
+      "stop_name": "PD Globex H",
+      "points": -69.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -139.0,
+          "net": -140.5
+        },
+        "5 MNQ": {
+          "gross": -695.0,
+          "net": -702.5
+        },
+        "1 NQ": {
+          "gross": -1390.0,
+          "net": -1395.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-24",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 28274.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.38,
+      "mae_r": 1.29,
+      "label": "\u274c the plan was stopped",
+      "stop": 28205.0,
+      "target": null,
+      "risk_pts": 69.0,
+      "trigger_name": "OVN H",
+      "stop_name": "PD Globex H",
+      "points": -69.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -139.0,
+          "net": -140.5
+        },
+        "5 MNQ": {
+          "gross": -695.0,
+          "net": -702.5
+        },
+        "1 NQ": {
+          "gross": -1390.0,
+          "net": -1395.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-24",
+      "bars": 159,
+      "premarket": {
+        "open": 28192.0,
+        "high": 28274.0,
+        "low": 28162.25,
+        "close": 28206.0,
+        "at_high": "06:50",
+        "at_low": "04:05"
+      },
+      "am": {
+        "open": 28205.75,
+        "high": 28383.5,
+        "low": 28185.25,
+        "close": 28352.5,
+        "at_high": "10:10",
+        "at_low": "09:30"
+      },
+      "lunch": {
+        "open": 28352.75,
+        "high": 28389.5,
+        "low": 28216.5,
+        "close": 28246.5,
+        "at_high": "11:10",
+        "at_low": "12:55"
+      },
+      "pm": null,
+      "rth": {
+        "open": 28205.75,
+        "high": 28389.5,
+        "low": 28185.25,
+        "close": 28246.5,
+        "at_high": "11:10",
+        "at_low": "09:30",
+        "net": 40.75,
+        "shape": "two-sided",
+        "close_in_range_pct": 30.0
+      }
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
