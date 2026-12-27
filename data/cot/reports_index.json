@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T10:02:31.725273-05:00",
+  "updated": "2026-12-27T10:01:57.562518-05:00",
   "reports": [
+    {
+      "market_code": "ES",
+      "report_date": "2026-12-21",
+      "publish_date": "2026-12-27",
+      "site_url": "https://grctrader.netlify.app/cot/es",
+      "status": "ok",
+      "correction_note": null,
+      "bias": "Strongly Bullish",
+      "report_url": "data/cot/reports/es-2026-12-21.json",
+      "week_review": null
+    },
+    {
+      "market_code": "NQ",
+      "report_date": "2026-12-21",
+      "publish_date": "2026-12-27",
+      "site_url": "https://grctrader.netlify.app/cot/nq",
+      "status": "ok",
+      "correction_note": null,
+      "bias": "Strongly Bearish",
+      "report_url": "data/cot/reports/nq-2026-12-21.json",
+      "week_review": null
+    },
     {
       "market_code": "ES",
       "report_date": "2026-12-16",
@@ -10,7 +32,62 @@
       "correction_note": null,
       "bias": "Neutral",
       "report_url": "data/cot/reports/es-2026-12-16.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-12-21",
+        "week_end": "2026-12-25",
+        "bias": "Neutral",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "weekday": "Monday",
+            "open": 7380.0,
+            "high": 7434.5,
+            "low": 7354.5,
+            "close": 7414.75,
+            "direction": 1,
+            "narrative": "opened 7380, sold down to 7354, recovered to close 7415 (+35)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-22",
+            "weekday": "Tuesday",
+            "open": 7416.0,
+            "high": 7431.25,
+            "low": 7344.25,
+            "close": 7383.5,
+            "direction": -1,
+            "narrative": "opened 7416, pushed up to 7431, faded to close 7384 (-32)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-23",
+            "weekday": "Wednesday",
+            "open": 7391.0,
+            "high": 7455.0,
+            "low": 7353.75,
+            "close": 7441.5,
+            "direction": 1,
+            "narrative": "opened 7391, sold down to 7354, recovered to close 7442 (+50)",
+            "bot_read": null
+          },
+          {
+            "date": "2026-12-24",
+            "weekday": "Thursday",
+            "open": 7454.25,
+            "high": 7499.75,
+            "low": 7440.0,
+            "close": 7490.25,
+            "direction": 1,
+            "narrative": "opened 7454, sold down to 7440, recovered to close 7490 (+36)",
+            "bot_read": null
+          }
+        ],
+        "week_net_pct": 1.49,
+        "verdict": "no_call",
+        "score": null,
+        "components": {},
+        "review_text": null
+      }
     },
     {
       "market_code": "NQ",
@@ -21,7 +98,85 @@
       "correction_note": null,
       "bias": "Strongly Bearish",
       "report_url": "data/cot/reports/nq-2026-12-16.json",
-      "week_review": null
+      "week_review": {
+        "week_start": "2026-12-21",
+        "week_end": "2026-12-25",
+        "bias": "Strongly Bearish",
+        "days": [
+          {
+            "date": "2026-12-21",
+            "weekday": "Monday",
+            "open": 28126.0,
+            "high": 28342.25,
+            "low": 27972.5,
+            "close": 28177.5,
+            "direction": 0,
+            "narrative": "opened 28126, closed flat at 28178 (+52)",
+            "bot_read": {
+              "predicted_model": "C",
+              "actual_model": "mean_reversion",
+              "model_correct": 1,
+              "detail": "Reverted to POC 28116"
+            }
+          },
+          {
+            "date": "2026-12-22",
+            "weekday": "Tuesday",
+            "open": 28165.5,
+            "high": 28278.0,
+            "low": 27577.75,
+            "close": 27814.5,
+            "direction": -1,
+            "narrative": "opened 28166, pushed up to 28278, faded to close 27814 (-351)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "trend_down",
+              "model_correct": 1,
+              "detail": "Accepted below VAL 28066, closed 27727 (low of range)"
+            }
+          },
+          {
+            "date": "2026-12-23",
+            "weekday": "Wednesday",
+            "open": 27880.5,
+            "high": 28205.0,
+            "low": 27585.0,
+            "close": 28142.5,
+            "direction": 1,
+            "narrative": "opened 27880, sold down to 27585, recovered to close 28142 (+262)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "trend_up",
+              "model_correct": 1,
+              "detail": "Accepted above VAH 27766, closed 27909 (top of range)"
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "weekday": "Thursday",
+            "open": 28215.25,
+            "high": 28389.5,
+            "low": 28057.75,
+            "close": 28246.5,
+            "direction": 0,
+            "narrative": "opened 28215, closed flat at 28246 (+31)",
+            "bot_read": {
+              "predicted_model": "B",
+              "actual_model": "short_covering",
+              "model_correct": 1,
+              "detail": "Accepted above VAH 28146, closed 28359 (top of range)"
+            }
+          }
+        ],
+        "week_net_pct": 0.43,
+        "verdict": "incorrect",
+        "score": 10,
+        "components": {
+          "net_direction": 0,
+          "daily_agreement": 10
+        },
+        "review_text": "WHAT HAPPENED: Nasdaq-100 price action drifted sideways to slightly positive over the holiday-shortened week, gaining 0.43% despite a volatile mid-week drop and subsequent recovery. \n\nWHY IT MISSED: The engine misfired because it interpreted a declining commercial net short position (-7,867 contracts) and a bearish nodule as a continuation signal for a broader sell program, while ignoring that the 71% range reading was far from a positioning extreme. Furthermore, the engine assumed persistent downside continuation despite lacking a fresh downside price trigger, leaving it vulnerable to holiday mean-reversion and short-covering rallies that pushed price back up toward 28,246 by Thursday's close.\n\nSUGGESTED IMPROVEMENT: Consider adding a rule that requires daily price action to break below the previous week's value area low before triggering a \"Strongly Bearish\" bias when commercial positioning is only at the 71% threshold rather than an absolute historical extreme."
+      }
     },
     {
       "market_code": "ES",
