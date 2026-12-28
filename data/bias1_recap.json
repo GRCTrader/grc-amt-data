@@ -4157,5 +4157,137 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "written_at": "2026-12-28T16:15:08-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "B",
+      "day": "C"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The short bias was correct as price drifted lower, but the predicted model was unstated and the frozen plan triggered the short at 00:15 rather than during the RTH session.",
+        "wanted": "Rejection at OVN VAH 28,098.0 or breakdown below GBXL 28,057.75 targeting lower Asia liquidity.",
+        "happened": "Price opened near value and ground sideways in a two-sided range without active RTH execution.",
+        "model_called": "\u2014",
+        "model_actual": "range_expansion",
+        "model_correct": false,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "B",
+        "reason": "Correctly identified premium territory and the downward directional bias, though RTH price action lacked live RTH bars."
+      },
+      "day": {
+        "grade": "C",
+        "shape": "two-sided range",
+        "reason": "The day printed a choppy range without a clean directional expansion during RTH hours."
+      },
+      "keep": [
+        "Using the OVN VAH and Globex low as critical breakout boundaries.",
+        "Aligning the higher-timeframe SMT and regime context before the open."
+      ],
+      "messages": {
+        "right": [
+          "09:16 #1\ufe0f\u20e3\u2502bias-1-brief: Correctly highlighted premium territory and short-side targets."
+        ],
+        "wrong": [
+          "05:25 #\ud83e\ude7a\u2502bot-health: Rithmic data feed dropped for live bars during the trading session."
+        ]
+      },
+      "lessons": [
+        "Verify live RTH data feed stability prior to relying on automated RTH fills.",
+        "Re-evaluate frozen plan triggers when pre-market globex activity fills levels before the 09:30 bell."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read in auction and playbook terms, and the levels it hung on.\nThe read identified NQ sitting in premium territory on the month (78%) and week (61%) with a discount gap below the previous session's settle of 28,272.50. The primary auction objective was a continuation lower toward the Asia low of 27,996.50, using the overnight value area high at 28,098.00 and the prior session's Globex low at 28,057.75 as the key pivot boundaries for a short entry.\n\n## What actually happened\nThe session in sequence. Name the times and the prices.\nDuring the overnight and pre-market hours, price probed an extreme low of 27,861.00 before grinding back toward the 28,000 handles. At 09:16 ET, Bias 1 published its statistical brief and levels. Throughout the RTH session, however, the live feed suffered from Rithmic data dropouts, preventing clean execution of NY AM volume-based models. Price ultimately resolved into a choppy two-sided range between 27,918 and 28,131, closing near 28,037.\n\n## How it went\nWhere the read was right, where it was wrong, and which of the two it was \u2014 a bad read, or a good read with a badly placed plan.\nThe directional read was fundamentally correct in recognising that price was vulnerable in premium territory and susceptible to a downward rotation. However, the frozen plan's short trigger at the Globex low (28,057.75) was filled prematurely in the pre-market hours at 00:15 rather than functioning cleanly inside the NY AM killzone. This made the plan structurally awkward for an RTH-focused day trader.\n\n## The day as a whole\nThe whole session, not just the AM window: what shape the day took, what it did after 11:00, and what that says about the morning read in hindsight. One line on how bias 1 compared with bias 2.\nThe session evolved into a messy, two-sided range rather than a clean trend continuation day, hampered by feed drops and lack of RTH participation. After 11:00, price meandered without delivering a definitive breakout. Bias 1 correctly called the downward tilt, whereas Bias 2's long read failed completely.\n\n## The posts today\nWhich of today's messages were right, which were wrong, and any two that contradicted each other. Name the time of each post.\nAt 09:16, the bias brief correctly outlined the short targets and market regime. At 05:25, the bot-health alert correctly flagged that live Rithmic price bars had dropped out for 20 minutes, directly contradicting the reliability of incoming automated signals.\n\n## What to do differently\nAt most three things, each one checkable on tomorrow's chart.\n1. Confirm live data feed integrity before trusting automated pre-market fills.\n2. Ensure plan triggers are filtered for RTH opening hours rather than counting globex midnight executions.",
+    "trade_11": {
+      "date": "2026-12-28",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 28057.75,
+      "at": "00:15",
+      "r": 4.49,
+      "mfe_r": 4.89,
+      "mae_r": 0.61,
+      "label": "\u2705 the plan worked",
+      "stop": 28098.0,
+      "target": 27877.0,
+      "risk_pts": 40.25,
+      "trigger_name": "PD Globex L",
+      "stop_name": "OVN VAH",
+      "points": 180.22,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 360.44,
+          "net": 358.94
+        },
+        "5 MNQ": {
+          "gross": 1802.22,
+          "net": 1794.72
+        },
+        "1 NQ": {
+          "gross": 3604.45,
+          "net": 3599.45
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-28",
+      "outcome": "target",
+      "side": "short",
+      "trigger": 28057.75,
+      "at": "00:15",
+      "r": 4.49,
+      "mfe_r": 4.89,
+      "mae_r": 0.61,
+      "label": "\u2705 the plan worked",
+      "stop": 28098.0,
+      "target": 27877.0,
+      "risk_pts": 40.25,
+      "trigger_name": "PD Globex L",
+      "stop_name": "OVN VAH",
+      "points": 180.22,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 360.44,
+          "net": 358.94
+        },
+        "5 MNQ": {
+          "gross": 1802.22,
+          "net": 1794.72
+        },
+        "1 NQ": {
+          "gross": 3604.45,
+          "net": 3599.45
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-28",
+      "bars": 105,
+      "premarket": {
+        "open": 27998.25,
+        "high": 28073.25,
+        "low": 27942.0,
+        "close": 28069.25,
+        "at_high": "08:35",
+        "at_low": "07:10"
+      },
+      "am": null,
+      "lunch": null,
+      "pm": null,
+      "rth": null
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
