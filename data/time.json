@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-29 03:03:59 ET",
-  "asof_epoch": 1798531439,
+  "asof": "2026-12-29 03:09:04 ET",
+  "asof_epoch": 1798531744,
   "session_date": "2026-12-29",
   "price": {
-    "NQ": 28222.5,
-    "ES": 7482.5
+    "NQ": 28207.5,
+    "ES": 7480.0
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "London",
       "start": "2026-12-29T00:00:00-05:00",
       "end": "2026-12-29T06:00:00-05:00",
-      "left_sec": 10560,
+      "left_sec": 10255,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -48,7 +48,7 @@
       "span": "block 3 of 4",
       "start": "2026-12-29T03:00:00-05:00",
       "end": "2026-12-29T04:30:00-05:00",
-      "left_sec": 5160,
+      "left_sec": 4855,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
@@ -59,21 +59,21 @@
       "span": "22.5 min",
       "start": "2026-12-29T03:00:00-05:00",
       "end": "2026-12-29T03:22:30-05:00",
-      "left_sec": 1110,
+      "left_sec": 805,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
     },
     {
       "level": "Nano",
-      "q": 0,
+      "q": 1,
       "span": "5.625 min",
-      "start": "2026-12-29T03:00:00-05:00",
-      "end": "2026-12-29T03:05:37.500000-05:00",
-      "left_sec": 98,
-      "phase": "Q1",
-      "phase_name": "Accumulation",
-      "phase_why": "Range builds. The market is loading, not going anywhere."
+      "start": "2026-12-29T03:05:37.500000-05:00",
+      "end": "2026-12-29T03:11:15-05:00",
+      "left_sec": 130,
+      "phase": "Q2",
+      "phase_name": "Manipulation",
+      "phase_why": "The Judas swing. Price runs the obvious stops."
     }
   ],
   "chains": [],
@@ -90,7 +90,7 @@
       "name": "true week open",
       "at": "2026-12-28T18:00:00-05:00",
       "px": 28210.75,
-      "side": "above"
+      "side": "below"
     },
     {
       "code": "TDO",
@@ -116,16 +116,16 @@
   ],
   "opens_filter": {
     "above": [
-      "TMO",
-      "TWO"
+      "TMO"
     ],
     "below": [
+      "TWO",
       "TDO",
       "TSO"
     ],
     "known": 4,
     "buy_ok": true,
-    "sell_ok": true
+    "sell_ok": false
   },
   "detail": {
     "Weekly": {
@@ -142,10 +142,10 @@
         "open": 28210.75,
         "high": 28262.25,
         "low": 28130.25,
-        "close": 28222.75,
+        "close": 28207.5,
         "n": 8,
         "start": "2026-12-28T18:00:00-05:00",
-        "end": "2026-12-29T03:03:59.412200-05:00"
+        "end": "2026-12-29T03:09:04.730474-05:00"
       },
       "sweep": {
         "swept": null,
@@ -180,10 +180,10 @@
         "open": 28225.25,
         "high": 28262.25,
         "low": 28204.0,
-        "close": 28222.75,
+        "close": 28207.5,
         "n": 4,
         "start": "2026-12-29T00:00:00-05:00",
-        "end": "2026-12-29T03:03:59.412200-05:00"
+        "end": "2026-12-29T03:09:04.730474-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -208,9 +208,9 @@
       "prev": {
         "open": 28235.5,
         "high": 28262.25,
-        "low": 28211.0,
-        "close": 28222.5,
-        "n": 85,
+        "low": 28204.5,
+        "close": 28207.5,
+        "n": 91,
         "start": "2026-12-29T01:30:00-05:00",
         "end": "2026-12-29T03:00:00-05:00"
       },
@@ -236,9 +236,9 @@
       "prev": {
         "open": 28248.25,
         "high": 28250.25,
-        "low": 28221.0,
-        "close": 28222.5,
-        "n": 17,
+        "low": 28204.5,
+        "close": 28207.5,
+        "n": 23,
         "start": "2026-12-29T02:37:30-05:00",
         "end": "2026-12-29T03:00:00-05:00"
       },
@@ -263,8 +263,8 @@
   },
   "gb": {
     "on": false,
-    "minute": 3,
-    "next_in_min": 26
+    "minute": 9,
+    "next_in_min": 20
   },
   "checklist": [
     {
@@ -283,13 +283,13 @@
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
       "ok": false,
-      "detail": "no divergence - not enough bars in one of the quarters; price is above 2 and below 2 of 4 true opens"
+      "detail": "no divergence - not enough bars in one of the quarters; price is above 1 and below 3 of 4 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
       "ok": false,
-      "detail": "next one in 26 min"
+      "detail": "next one in 20 min"
     },
     {
       "n": 5,
