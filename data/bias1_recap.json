@@ -4289,5 +4289,135 @@
       "htf_bias": "SHORT",
       "model": null
     }
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "written_at": "2026-12-29T16:15:05-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "C",
+      "day": "F"
+    },
+    "review": {
+      "bias1": {
+        "grade": "C",
+        "reason": "The Rithmic data feed was disconnected for the entire session, leaving no live bars to fill the plan's trigger.",
+        "wanted": "A Judas raid of overnight low 28,064.50 and London KZ low 28,106.25 followed by a CSD close above 28,138.00 to launch a long expansion.",
+        "happened": "The session ran entirely without live Rithmic price data, leaving the RTH window blank of bars and preventing any fills.",
+        "model_called": "C",
+        "model_actual": "rotational_balance",
+        "model_correct": false,
+        "model_said": "C"
+      },
+      "read": {
+        "grade": "C",
+        "reason": "The directional read correctly identified balance and value parameters, but the data outage made verification impossible."
+      },
+      "day": {
+        "grade": "F",
+        "shape": "data blackout / zero RTH bars",
+        "reason": "The data feed failure prevented any session delivery from being recorded or traded."
+      },
+      "keep": [
+        "The pre-open read correctly mapped value area parameters (28,039.00\u201328,182.00) and the overnight low support zone."
+      ],
+      "messages": {
+        "right": [
+          "09:16 #1\ufe0f\u20e3\u2502bias-1-brief Correctly identified the rotational balance framework (Scenario C) inside prior RTH value."
+        ],
+        "wrong": [
+          "09:13 #DM \u26a0\ufe0f AMT-Bot: no live price bars for 1689 minutes while the market is open \u2014 Rithmic login down."
+        ]
+      },
+      "lessons": [
+        "Verify Rithmic connection status prior to the 09:16 pre-open brief to ensure session execution capability."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read called for a higher-timeframe **LONG** bias based on auction balance inside the previous month (79%), week (69%), and day (65%) premium ranges. Operating under Scenario C (Rotational Balance), the plan anchored on a pre-open discount gap of 50.75 points from settle (28,186.50). The explicit playbook mechanic wanted a Judas raid of the London KZ low (28,106.25) and overnight low (28,064.50), buyer absorption above the lower wick CE (28,091.88), and a confirmed 5-minute Change in State of Delivery (CSD) close back above the NY AM KZ high (28,138.00) post-09:40 ET. Ingress targets were set at the half gap (28,161.12), settle (28,186.50), and prior-day high (28,216.75).\n\n## What actually happened\nNothing. At 09:13 ET, `AMT-Bot` posted a critical system warning: *no live price bars for 1689 minutes while the market is open. They come from Rithmic, so its login is probably down.* Rithmic remained disconnected for the entirety of the session. As a result, no live 5-minute price bars printed for the RTH open (09:30\u201311:00), lunch macro (11:00\u201313:30), or NY PM killzone (13:30\u201316:00). The session resolved as a total data blackout, preventing any triggers from testing and any fills from occurring.\n\n## How it went\nThis was neither a bad read nor a failed execution; it was an infrastructural failure. The pre-open read accurately identified value boundaries, key liquidity pools, and the rotational balance framework. However, because the Rithmic feed was offline, the required confirmation steps\u2014such as a 5-minute CSD close and orderflow absorption above the overnight low\u2014could not be evaluated or filled on the tape. The plan's logic was structurally sound, but the execution environment was inert.\n\n## The day as a whole\nThe session delivered a null result across all timeframes due to the Rithmic data outage. Without live price action, no day-model shape (trend, expansion, or reversal) could be printed or tracked. Comparing Bias 1 with Bias 2 is irrelevant for a session where zero RTH bars were available to arbitrate either hypothesis. The primary takeaway is strictly operational: data feed integrity is a prerequisite for algorithmic execution.\n\n## The posts today\n- **02:45 #\ud83c\uddec\ud83c\udde7\u2502london-room** mapped the London overnight inventory posture and Asia range parameters correctly.\n- **09:13 #DM / #\ud83e\ude7a\u2502bot-health** correctly flagged the Rithmic disconnection (*no live price bars for 1689 minutes*).\n- **09:16 #1\ufe0f\u20e3\u2502bias-1-brief** published the comprehensive master brief, trader card, and Scenario C rotational plan.\n- **09:30 #1\ufe0f\u20e3\u2502bias-1-brief** noted the cash open and confirmed Scenario C in play.\n- **09:31 #\ud83d\udef0\u2502live-scans** correctly defaulted to **WAIT** due to the absence of session bars.\n\n## What to do differently\n1. Implement a hard pre-open check for Rithmic connection validity before generating or publishing execution plans.",
+    "trade_11": {
+      "date": "2026-12-29",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 28182.0,
+      "at": "00:05",
+      "r": 0.46,
+      "mfe_r": 0.58,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 28107.0,
+      "target": 28216.75,
+      "risk_pts": 75.0,
+      "trigger_name": "PD VAH",
+      "stop_name": "75-pt cap",
+      "points": 34.0,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 68.0,
+          "net": 66.5
+        },
+        "5 MNQ": {
+          "gross": 340.0,
+          "net": 332.5
+        },
+        "1 NQ": {
+          "gross": 680.0,
+          "net": 675.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-29",
+      "outcome": "target",
+      "side": "long",
+      "trigger": 28182.0,
+      "at": "00:05",
+      "r": 0.46,
+      "mfe_r": 0.58,
+      "mae_r": 0.0,
+      "label": "\u2705 the plan worked",
+      "stop": 28107.0,
+      "target": 28216.75,
+      "risk_pts": 75.0,
+      "trigger_name": "PD VAH",
+      "stop_name": "75-pt cap",
+      "points": 34.0,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": 68.0,
+          "net": 66.5
+        },
+        "5 MNQ": {
+          "gross": 340.0,
+          "net": 332.5
+        },
+        "1 NQ": {
+          "gross": 680.0,
+          "net": 675.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-29",
+      "bars": 104,
+      "premarket": {
+        "open": 28214.0,
+        "high": 28220.5,
+        "low": 28064.5,
+        "close": 28135.75,
+        "at_high": "04:00",
+        "at_low": "07:00"
+      },
+      "am": null,
+      "lunch": null,
+      "pm": null,
+      "rth": null
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
