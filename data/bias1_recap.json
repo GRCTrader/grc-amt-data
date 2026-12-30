@@ -4419,5 +4419,101 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "written_at": "2026-12-30T16:15:05-05:00",
+    "grades": {
+      "plan": "D",
+      "plan_source": "measured",
+      "read": null,
+      "day": null
+    },
+    "review": {},
+    "prose": "```json\n{\n  \"bias1\": {\n    \"grade\": \"F\",\n    \"reason\": \"The higher-timeframe bias called for longs while price accepted below value and trended straight down to the low of the range.\",\n    \"wanted\": \"Price to hold above 28,091.88 and trade up toward the overnight high of 28,196.00.\",\n    \"happened\": \"Price broke value, triggered the long, hit the stop at 28,081.00, and collapsed into a trend day down closing at 27,959.00.\",\n    \"model_called\": \"Rotational / Balance\",\n    \"model_actual\": \"Trend down\",\n    \"model_correct\": false\n  },\n  \"read\": {\n    \"grade\": \"F\",\n    \"reason\": \"The directional read completely missed the session's bearish auction acceptance below VAL.\"\n  },\n  \"day\": {\n    \"grade\": \"A\",\n    \"shape\": \"Trend day down\",\n    \"reason\": \"Price initiated below value and never looked back, purging the entire overnight structure.\"\n  },\n  \"keep\": [\n    \"Using the 75-point stop cap to contain the drawdown when the long trade failed.\"\n  ],\n  \"messages\": {\n    \"right\": [\n      \"09:16 The short plan identified 28,040.00 OVN VAL as the key threshold for downside expansion.\"\n    ],\n    \"wrong\": [\n      \"09:16 The pre-open read called for HTF LONG continuation while price was sitting on a fragile value edge.\"\n    ]\n  },\n  \"lessons\": [\n    \"Do not trust a long plan when price trades inside value with overlapping acceptance toward the lower distribution.\"\n    \"Respect the 75-point stop cap as a hard ceiling for invalidation when auction initiative turns directional.\"\n  ]\n}\n```\n\n## What we wanted to see\nThe morning's read at 09:16 called for a higher-timeframe **LONG** bias, anchored on the idea that price sitting in monthly (80%), weekly (71%), and previous day (64%) premium near 28,154.00 would find support above 28,091.88 and expand toward the overnight high of 28,196.00 and prior New York high of 28,207.25. The frozen plan set a long trigger at the overnight VAH of 28,156.00 with a 75-point stop at 28,081.00, and a short trigger below overnight VAL of 28,040.00.\n\n## What actually happened\nPrice opened inside the overnight range at 28,156.25, immediately filling the long trigger at 28,30 (00:30 bar equivalent). It failed to find immediate acceptance higher, drifted against the position, tapped the 75-point stop at 28,081.00 (-1.00R), and subsequently accelerated downward through the overnight VAL (28,040.00), accepting below the prior day's value area and closing near the absolute lows of the session at 27,959.00 in a clean trend-down day.\n\n## How it went\nThis was a total failure of the directional read, compounded by a plan that entered on the wrong side of the session's initiative. Per the playbook rule on dealing ranges and bias, buying premium inside a balanced HTF regime when initiative sellers are active is a low-probability bet. The plan's stop did its mechanical job by capping the loss at 75 points (-1.00R), but the underlying bias ignored the bearish acceptance building beneath value.\n\n## The day as a whole\nThe session delivered a classic trend-down day that completely bypassed rotation, taking out overnight lows and breaking value decisively. The morning read's bullish hypothesis was completely invalidated by the auction's aggressive rotation toward the sell-side. Bias 2 had no graded record to compare, leaving Bias 1 to shoulder the full weight of a misread market.\n\n## The posts today\n- **02:45**: The London room post correctly noted Asia was coiled inside a 196-point range below the midnight open of 28,107.00.\n- **09:16**: The Bias 1 brief incorrectly argued for long continuation off local volume value.\n- *Contradiction*: The pre-open read highlighted premium pricing across all HTF horizons (monthly 80%, weekly 71%) while simultaneously recommending a long continuation entry into that exact premium.\n\n## What to do differently\n1. Treat high-timeframe premium pricing as a warning sign against initiating long positions unless an immediate structural shift occurs.\n2. Require a confirmed acceptance candle above value before triggering continuation long models in balanced regimes.",
+    "trade_11": {
+      "date": "2026-12-30",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 28156.0,
+      "at": "00:30",
+      "r": -1.0,
+      "mfe_r": 0.18,
+      "mae_r": 1.01,
+      "label": "\u274c the plan was stopped",
+      "stop": 28081.0,
+      "target": 28190.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-30",
+      "outcome": "stop",
+      "side": "long",
+      "trigger": 28156.0,
+      "at": "00:30",
+      "r": -1.0,
+      "mfe_r": 0.18,
+      "mae_r": 1.01,
+      "label": "\u274c the plan was stopped",
+      "stop": 28081.0,
+      "target": 28190.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAH",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-30",
+      "bars": 97,
+      "premarket": {
+        "open": 28076.75,
+        "high": 28196.0,
+        "low": 28070.75,
+        "close": 28169.25,
+        "at_high": "07:45",
+        "at_low": "04:00"
+      },
+      "am": null,
+      "lunch": null,
+      "pm": null,
+      "rth": null
+    },
+    "called": {
+      "htf_bias": "LONG",
+      "model": null
+    }
   }
 }
