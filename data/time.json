@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-30 05:30:49 ET",
-  "asof_epoch": 1798626649,
+  "asof": "2026-12-30 05:35:54 ET",
+  "asof_epoch": 1798626954,
   "session_date": "2026-12-30",
   "price": {
-    "NQ": 28081.75,
-    "ES": 7454.0
+    "NQ": 28089.5,
+    "ES": null
   },
   "cycles": [
     {
@@ -37,7 +37,7 @@
       "span": "London",
       "start": "2026-12-30T00:00:00-05:00",
       "end": "2026-12-30T06:00:00-05:00",
-      "left_sec": 1750,
+      "left_sec": 1445,
       "phase": "Q2",
       "phase_name": "Manipulation",
       "phase_why": "The Judas swing. Price runs the obvious stops."
@@ -48,7 +48,7 @@
       "span": "block 4 of 4",
       "start": "2026-12-30T04:30:00-05:00",
       "end": "2026-12-30T06:00:00-05:00",
-      "left_sec": 1750,
+      "left_sec": 1445,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
@@ -59,21 +59,21 @@
       "span": "22.5 min",
       "start": "2026-12-30T05:15:00-05:00",
       "end": "2026-12-30T05:37:30-05:00",
-      "left_sec": 400,
+      "left_sec": 95,
       "phase": "Q3",
       "phase_name": "Distribution",
       "phase_why": "The actual move. The quarter you want to be in."
     },
     {
       "level": "Nano",
-      "q": 2,
+      "q": 3,
       "span": "5.625 min",
-      "start": "2026-12-30T05:26:15-05:00",
-      "end": "2026-12-30T05:31:52.500000-05:00",
-      "left_sec": 63,
-      "phase": "Q3",
-      "phase_name": "Distribution",
-      "phase_why": "The actual move. The quarter you want to be in."
+      "start": "2026-12-30T05:31:52.500000-05:00",
+      "end": "2026-12-30T05:37:30-05:00",
+      "left_sec": 95,
+      "phase": "Q4",
+      "phase_name": "Continuation / Reversal",
+      "phase_why": "It extends or it turns. The handover."
     }
   ],
   "chains": [],
@@ -142,10 +142,10 @@
         "open": 28001.0,
         "high": 28169.5,
         "low": 27973.5,
-        "close": 28081.75,
+        "close": 28090.0,
         "n": 13,
         "start": "2026-12-29T18:00:00-05:00",
-        "end": "2026-12-30T05:30:49.249514-05:00"
+        "end": "2026-12-30T05:35:54.227585-05:00"
       },
       "sweep": {
         "swept": null,
@@ -180,10 +180,10 @@
         "open": 28107.0,
         "high": 28169.5,
         "low": 28044.75,
-        "close": 28081.75,
+        "close": 28090.0,
         "n": 7,
         "start": "2026-12-30T00:00:00-05:00",
-        "end": "2026-12-30T05:30:49.249514-05:00"
+        "end": "2026-12-30T05:35:54.227585-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -218,10 +218,10 @@
         "open": 28104.75,
         "high": 28124.0,
         "low": 28075.0,
-        "close": 28081.75,
-        "n": 52,
+        "close": 28089.5,
+        "n": 57,
         "start": "2026-12-30T04:30:00-05:00",
-        "end": "2026-12-30T05:30:49.249514-05:00"
+        "end": "2026-12-30T05:35:54.227585-05:00"
       },
       "sweep": {
         "swept": "high",
@@ -231,7 +231,7 @@
       },
       "ssmt": {
         "type": null,
-        "note": "both markets did the same thing at this seam - no divergence",
+        "note": "not enough bars in one of the quarters",
         "leader": null,
         "filter_ok": null
       },
@@ -254,12 +254,12 @@
       },
       "cur": {
         "open": 28084.25,
-        "high": 28088.25,
+        "high": 28094.0,
         "low": 28075.0,
-        "close": 28081.75,
-        "n": 7,
+        "close": 28089.5,
+        "n": 12,
         "start": "2026-12-30T05:15:00-05:00",
-        "end": "2026-12-30T05:30:49.249514-05:00"
+        "end": "2026-12-30T05:35:54.227585-05:00"
       },
       "sweep": {
         "swept": "low",
@@ -269,7 +269,7 @@
       },
       "ssmt": {
         "type": null,
-        "note": "both markets did the same thing at this seam - no divergence",
+        "note": "not enough bars in one of the quarters",
         "leader": null,
         "filter_ok": null
       },
@@ -282,9 +282,9 @@
     }
   },
   "gb": {
-    "on": false,
-    "minute": 30,
-    "next_in_min": 5
+    "on": true,
+    "minute": 35,
+    "next_in_min": 0
   },
   "checklist": [
     {
@@ -303,13 +303,13 @@
       "n": 3,
       "step": "SSMT / ISMT, above or below true opens",
       "ok": false,
-      "detail": "no divergence - both markets did the same thing at this seam - no divergence; price is above 0 and below 5 of 5 true opens"
+      "detail": "no divergence - not enough bars in one of the quarters; price is above 0 and below 5 of 5 true opens"
     },
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
-      "ok": false,
-      "detail": "next one in 5 min"
+      "ok": true,
+      "detail": "on the anchor now"
     },
     {
       "n": 5,
