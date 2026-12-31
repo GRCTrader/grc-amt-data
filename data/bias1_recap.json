@@ -4515,5 +4515,167 @@
       "htf_bias": "LONG",
       "model": null
     }
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "written_at": "2026-12-31T16:15:06-05:00",
+    "grades": {
+      "plan": "B",
+      "plan_source": "measured",
+      "read": "F",
+      "day": "A"
+    },
+    "review": {
+      "bias1": {
+        "grade": "F",
+        "reason": "The read called for a short off upper exhaustion while the tape was staging a major liquidation down to 27267.",
+        "wanted": "Price to reject the half gap at 27,700.12 or London high 27,744.75 and drop to 27,589.00.",
+        "happened": "Short filled at 27,663.00 at 09:30 and went straight to stop (-1.00R) as price accepted below value and trended down to 27,267.00.",
+        "model_called": "C",
+        "model_actual": "trend_down",
+        "model_correct": false,
+        "model_said": "F"
+      },
+      "read": {
+        "grade": "F",
+        "reason": "Completely missed the underlying bearish distribution, calling for shorts into local support while price broke down through value."
+      },
+      "day": {
+        "grade": "A",
+        "shape": "trend day down",
+        "reason": "A clean 500+ point liquidation session that broke value and ran through multiple liquidity pools before finding a lunch low."
+      },
+      "keep": [
+        "Using volume value areas (VAH, VAL, POC) to anchor the open."
+      ],
+      "messages": {
+        "right": [
+          "09:25 Bias 2 correctly identified the pre-market failure swing and attempted a long base, though the day ultimately trended down."
+        ],
+        "wrong": [
+          "09:16 Bias 1 read called for shorts targeting 27,589 while ignoring the structural break below VAL."
+        ]
+      },
+      "lessons": [
+        "When price opens directly on the value edge and immediately breaks acceptance, fade the breakout direction only if supported by the HTF FVG bias.",
+        "Do not place short triggers directly at prior value lows (VAL) without requiring a confirmed CSD close."
+      ]
+    },
+    "prose": "## What we wanted to see\nThe morning's read in auction and playbook terms, and the levels it hung on.\nThe read wanted a short execution: it anchored on the previous month's lower quartile and weekly discount, looking for price to reject the half gap at 27,700.12 or the London high at 27,744.75. It set a frozen short leg breaking below the overnight VAL (27,663.00) with a 75-point stop at 27,738.00, targeting the morning NY AM low at 27,589.00 and previous week low at 27,577.75.\n\n## What actually happened\nThe session in sequence. Name the times and the prices.\nPre-market traded between an ON high of 27,884.00 and an ON low of 27,584.25, opening RTH at 27,734.75. At 09:30, price immediately triggered the short leg at 27,663.00. Rather than finding exhaustion or reversing to target 27,589, the market sliced through the morning support, hit the 75-point stop at 27,738.00, and accelerated downward. RTH dropped from an initial high of 27,787.50 to a morning low of 27,449.00 by 10:40, continued bleeding through the lunch session to a low of 27,267.00 at 12:40, and finished the PM session recovering slightly to close at 27,488.75.\n\n## How it went\nWhere the read was right, where it was wrong, and which of the two it was \u2014 a bad read, or a good read with a badly placed plan.\nThis was a flat-out bad read. The read anticipated a rejection and a rotation back down toward 27,589 from a local high, but completely misjudged the auction's momentum. While the direction (bearish) ultimately aligned with the day's trend down, the plan's execution was flawed: it entered short right at the value low boundary (27,663) and used a fixed 75-point stop that got run immediately as the true liquidation wave began. It was both a bad directional stance for the open and a poorly structured plan for a high-volatility trend day.\n\n## The day as a whole\nThe whole session, not just the AM window: what shape the day took, what it did after 11:00, and what that says about the morning read in hindsight. One line on how bias 1 compared with bias 2.\nThe session evolved into a definitive trend-down day, breaking far below the morning's anticipated targets. After 11:00, the market continued its aggressive flush into the lunch macro, reaching a low of 27,267.00 before a late afternoon short-covering bounce into the close. In hindsight, the morning read completely missed the broader distribution profile. Compared to Bias 2\u2014which attempted a long failure swing off the pre-market sweep\u2014Bias 1 tried to play a breakout short right at structural support, resulting in an immediate max-loss stop.\n\n## The posts today\nWhich of today's messages were right, which were wrong, and any two that contradicted each other. Name the time of each post.\nAt 09:16, Bias 1 posted a bearish read looking for shorts below 27,663, which was proven completely wrong as price broke through support and triggered the stop. At 09:25, Bias 2 posted a long plan based on a London low failure swing. While Bias 2's long plan also failed as the market trended down, its identification of the pre-market sweep was structurally more accurate than Bias 1's value-edge short trigger.\n\n## What to do differently\nAt most three things, each one checkable on tomorrow's chart.\n1. Require a verified Change in State of Delivery (CISD) below the opening price before entering a breakout short at value edges.\n2. Widen stops beyond structural liquidity pools rather than using arbitrary fixed point caps (75 pts) during volatile end-of-year sessions.\n3. Re-evaluate daily bias when pre-market action already tests and rejects key overnight extremes before the 09:30 bell.",
+    "trade_11": {
+      "date": "2026-12-31",
+      "outcome": "stop",
+      "side": "short",
+      "trigger": 27663.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.13,
+      "mae_r": 1.66,
+      "label": "\u274c the plan was stopped",
+      "stop": 27738.0,
+      "target": 27631.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "trade_day": {
+      "date": "2026-12-31",
+      "outcome": "stop",
+      "side": "short",
+      "trigger": 27663.0,
+      "at": "09:30",
+      "r": -1.0,
+      "mfe_r": 0.13,
+      "mae_r": 1.66,
+      "label": "\u274c the plan was stopped",
+      "stop": 27738.0,
+      "target": 27631.0,
+      "risk_pts": 75.0,
+      "trigger_name": "OVN VAL",
+      "stop_name": "75-pt cap",
+      "points": -75.5,
+      "marked": false,
+      "usd": {
+        "1 MNQ": {
+          "gross": -151.0,
+          "net": -152.5
+        },
+        "5 MNQ": {
+          "gross": -755.0,
+          "net": -762.5
+        },
+        "1 NQ": {
+          "gross": -1510.0,
+          "net": -1515.0
+        }
+      }
+    },
+    "session": {
+      "date": "2026-12-31",
+      "bars": 195,
+      "premarket": {
+        "open": 27676.25,
+        "high": 27747.5,
+        "low": 27584.25,
+        "close": 27734.5,
+        "at_high": "05:00",
+        "at_low": "08:05"
+      },
+      "am": {
+        "open": 27734.75,
+        "high": 27787.5,
+        "low": 27449.0,
+        "close": 27476.75,
+        "at_high": "09:30",
+        "at_low": "10:40"
+      },
+      "lunch": {
+        "open": 27476.25,
+        "high": 27484.0,
+        "low": 27267.0,
+        "close": 27335.0,
+        "at_high": "11:00",
+        "at_low": "12:40"
+      },
+      "pm": {
+        "open": 27334.0,
+        "high": 27533.75,
+        "low": 27323.5,
+        "close": 27488.75,
+        "at_high": "15:55",
+        "at_low": "13:30"
+      },
+      "rth": {
+        "open": 27734.75,
+        "high": 27787.5,
+        "low": 27267.0,
+        "close": 27488.75,
+        "at_high": "09:30",
+        "at_low": "12:40",
+        "net": -246.0,
+        "shape": "trend down",
+        "close_in_range_pct": 42.6
+      }
+    },
+    "called": {
+      "htf_bias": "SHORT",
+      "model": null
+    }
   }
 }
