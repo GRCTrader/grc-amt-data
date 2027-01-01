@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-31 23:35:16 ET",
-  "asof_epoch": 1798778116,
+  "asof": "2026-12-31 23:40:20 ET",
+  "asof_epoch": 1798778420,
   "session_date": "2027-01-01",
   "price": {
     "NQ": null,
@@ -34,7 +34,7 @@
       "span": "Asia",
       "start": "2026-12-31T18:00:00-05:00",
       "end": "2027-01-01T00:00:00-05:00",
-      "left_sec": 1483,
+      "left_sec": 1179,
       "phase": "Q1",
       "phase_name": "Accumulation",
       "phase_why": "Range builds. The market is loading, not going anywhere."
@@ -45,35 +45,42 @@
       "span": "block 4 of 4",
       "start": "2026-12-31T22:30:00-05:00",
       "end": "2027-01-01T00:00:00-05:00",
-      "left_sec": 1483,
+      "left_sec": 1179,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
     },
     {
       "level": "Micro",
-      "q": 2,
-      "span": "22.5 min",
-      "start": "2026-12-31T23:15:00-05:00",
-      "end": "2026-12-31T23:37:30-05:00",
-      "left_sec": 133,
-      "phase": "Q3",
-      "phase_name": "Distribution",
-      "phase_why": "The actual move. The quarter you want to be in."
-    },
-    {
-      "level": "Nano",
       "q": 3,
-      "span": "5.625 min",
-      "start": "2026-12-31T23:31:52.500000-05:00",
-      "end": "2026-12-31T23:37:30-05:00",
-      "left_sec": 133,
+      "span": "22.5 min",
+      "start": "2026-12-31T23:37:30-05:00",
+      "end": "2027-01-01T00:00:00-05:00",
+      "left_sec": 1179,
       "phase": "Q4",
       "phase_name": "Continuation / Reversal",
       "phase_why": "It extends or it turns. The handover."
+    },
+    {
+      "level": "Nano",
+      "q": 0,
+      "span": "5.625 min",
+      "start": "2026-12-31T23:37:30-05:00",
+      "end": "2026-12-31T23:43:07.500000-05:00",
+      "left_sec": 167,
+      "phase": "Q1",
+      "phase_name": "Accumulation",
+      "phase_why": "Range builds. The market is loading, not going anywhere."
     }
   ],
-  "chains": [],
+  "chains": [
+    [
+      "Daily",
+      "90 minute",
+      "Micro",
+      "Nano"
+    ]
+  ],
   "true_opens": [
     {
       "code": "TMO",
@@ -204,16 +211,16 @@
       },
       "shape": "AMD-X",
       "shape_why": "no data for Q1 - assuming the ordinary order",
-      "quarter": "Q3",
-      "job": "Distribution",
-      "start": "2026-12-31T23:15:00-05:00",
-      "end": "2026-12-31T23:37:30-05:00"
+      "quarter": "Q4",
+      "job": "X - continuation / reversal",
+      "start": "2026-12-31T23:37:30-05:00",
+      "end": "2027-01-01T00:00:00-05:00"
     }
   },
   "gb": {
-    "on": true,
-    "minute": 35,
-    "next_in_min": 0
+    "on": false,
+    "minute": 40,
+    "next_in_min": 49
   },
   "checklist": [
     {
@@ -237,8 +244,8 @@
     {
       "n": 4,
       "step": "GB time anchor (:29 / :35)",
-      "ok": true,
-      "detail": "on the anchor now"
+      "ok": false,
+      "detail": "next one in 49 min"
     },
     {
       "n": 5,
